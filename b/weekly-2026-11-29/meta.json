@@ -1,0 +1,298 @@
+{
+ "id": "weekly-2026-11-29",
+ "date": "2026-11-29",
+ "kind": "weekly",
+ "title": "전략기획팀 Weekly Report | 2026-11-29",
+ "pages": [
+  {
+   "file": "p1.png",
+   "w": 720,
+   "h": 691,
+   "ref": false
+  },
+  {
+   "file": "p2.png",
+   "w": 720,
+   "h": 687,
+   "ref": false
+  },
+  {
+   "file": "p3.png",
+   "w": 720,
+   "h": 929,
+   "ref": false
+  }
+ ],
+ "terms": [
+  {
+   "term": "505(b)(2) 허가 경로",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "개량신약 가산(Price Premium for Incremental Modified Drugs)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "거래계획보고서(Pre-trade Disclosure Report (Trading Plan))",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "계단식 약가제도(Tiered Generic Pricing)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "공동조달(Joint Procurement)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "공모가 할인율(IPO Discount)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "관계인집회",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "규제 자료 보호기간(Regulatory Data Protection (RDP))",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "동전주(Penny Stock)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "매출 시너지(Revenue Synergy)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "매출원가율(Cost of Sales Ratio)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "벌크딜",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "볼라 예외(Bolar Exemption)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "블록딜 할인율(Block Trade Discount)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "사모대출(Private Credit (Direct Lending))",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "수요예측(Book Building)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "스토킹호스 입찰(Stalking Horse Bid)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "실적 가이던스(Earnings Guidance)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "액면병합",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "약가 산정률(Generic Price Calculation Rate)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "연평균성장률(CAGR, Compound Annual Growth Rate)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "열린 구조 입찰(Structure-agnostic Sale Process)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "외국인투자 안보심사(Foreign Direct Investment (FDI) Screening)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "외화환산손실(Foreign Currency Translation Loss)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "장외매도(Off-market (OTC) Sale)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "주주간계약(Shareholders' Agreement (SHA))",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "중요성(Materiality)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "지역 판권 계약(Territorial License)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "지연손해금(Default Interest (Late Payment Damages))",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "최대주주 변경(Change of Largest Shareholder)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "콜옵션(CB)(Call Option (Issuer Call))",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "표면이자율(Coupon Rate)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "합병 차익거래 스프레드(Merger Arbitrage Spread)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "합병기일(Merger Effective Date)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "회생계획 인가",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  }
+ ],
+ "insight": "Exit/M&A: 맥쿼리의 뷰티 ODM 인수와 SK팜테코 후보 거론 → Exit 시나리오에 플랫폼 결합 후 매각 추가. Exit: Quotient 매출 약 5.5배(산출), SK팜테코 매출 배수 경쟁 → 당사는 EBITDA 배수 비교군 + IPO 시 공모 할인(마더스 26.7~44.4%)과 블록 할인(Piramal -7%) 반영 총 회수액으로 매각안과 비교. 사업/투자: 펜믹스 68% 가산, 엠파가드 국내 생산 요건으로 국내 주사제 위탁 수요 근거 → 원료비 연동 조항 점검, 증설 심의는 증액 20~35%/6개월 지연 시나리오 기본.",
+ "headlines": [
+  {
+   "who": "SK㈜",
+   "act": "열린 구조 매각",
+   "target": "SK팜테코 (후보 맥쿼리/베인/한앤)",
+   "cond": "희망 EV 4조원+ (보도 기준)",
+   "meaning": "맥쿼리가 같은 날 뷰티 ODM 2곳도 인수, 대주주의 국내 제조 플랫폼 확장 국면 → 당사 Exit 시나리오에 플랫폼 결합안 추가"
+  },
+  {
+   "who": "IQVIA",
+   "act": "인수 완료",
+   "target": "Quotient Sciences (Permira 보유)",
+   "cond": "비공개, $1.1B 보도 기준",
+   "meaning": "PE 보유 CDMO가 CRO형 전략적 매수자에게 매각 → 맥쿼리 Exit 매수자 풀에 CRO/통합서비스 SI 포함"
+  },
+  {
+   "who": "칼라일",
+   "act": "블록 회수",
+   "target": "Piramal Pharma 7.41% (17.93%→10.52%)",
+   "cond": "₹2,212 crore",
+   "meaning": "상장 CDMO의 PE 회수는 분할 매각 + 블록 할인 반복 → IPO 경로는 공모/블록 할인을 넣은 총 회수액으로 비교"
+  }
+ ],
+ "publishedAt": "2026-11-30T07:08+09:00"
+}
