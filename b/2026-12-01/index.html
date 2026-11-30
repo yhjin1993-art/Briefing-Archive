@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta name="robots" content="noindex,nofollow"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>전략기획팀 Daily Briefing | 2026-12-01</title>
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
+:root{
+  --ink:#111827; --sub:#6b7280; --line:#e5e7eb; --bg:#fff; --soft:#f9fafb;
+  --navy:#0f3b66; --navy-soft:#e8f0f8;
+  --c1:#1d4ed8; --c1s:#e8eefc;   /* PE/Deal (섹션 2) */
+  --c2:#0f766e; --c2s:#e3f3f1;   /* 국내 (섹션 1) */
+  --c3:#6d28d9; --c3s:#efe9fb;   /* 리포트 (섹션 3) */
+  --c4:#b45309; --c4s:#fdf1e0;   /* 글로벌 (섹션 4) */
+  --hl:#fff3b0; --warn:#92400e; --warn-soft:#fef3c7;
+}
+*{box-sizing:border-box}
+.nb{white-space:nowrap}
+html,body{margin:0;background:#eef0f3;color:var(--ink);
+  font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:10.5pt;line-height:1.5;letter-spacing:-0.01em;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit;text-decoration:none;border-bottom:1px solid #cbd5e1}
+a:hover{border-color:var(--navy)}
+.page{background:var(--bg);width:210mm;margin:14px auto;padding:12mm 14mm 12mm;position:relative}
+.page section+section{margin-top:22px;padding-top:16px;border-top:2px solid var(--line)}
+.mini{display:flex;justify-content:space-between;font-size:8pt;color:var(--sub);border-bottom:1px solid var(--line);padding-bottom:4px;margin-bottom:12px}
+.mini b{color:var(--ink)}
+
+/* 헤더 */
+.hd{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:12px}
+.hd h1{margin:0;font-size:20pt;font-weight:800;letter-spacing:-0.03em}
+.hd .sub{font-size:9pt;color:var(--sub);margin-top:2px}
+.hd .date{text-align:right}
+.hd .date b{display:block;font-size:16pt;font-weight:800}
+.hd .date span{font-size:9pt;color:var(--sub)}
+.note{font-size:8.5pt;color:var(--warn);background:var(--warn-soft);padding:5px 10px;border-radius:6px;margin-bottom:12px}
+
+/* 오늘 한눈에 - 누가 → 누구를 → 어떻게 */
+.headlines{border:1.5px solid var(--ink);border-radius:10px;padding:8px 12px 6px;margin-bottom:16px}
+.hl-title{font-size:8.5pt;font-weight:800;color:var(--sub);letter-spacing:.02em;margin-bottom:4px}
+.hl{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:6px 0;border-top:1px solid var(--line)}
+.hl:first-of-type{border-top:none}
+.hl-main{font-size:11.5pt;font-weight:800;letter-spacing:-0.02em;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.hl-main .act{font-size:9pt;font-weight:700;color:#fff;background:var(--navy);padding:1px 7px;border-radius:4px}
+.hl.s1 .act{background:var(--c1)} .hl.s2 .act{background:var(--c2)} .hl.s4 .act{background:var(--c4)} .hl.s3 .act{background:var(--c3)}
+.hl-cond{font-size:9.5pt;font-weight:700;color:var(--navy);white-space:nowrap;text-align:right}
+.hl-mean{grid-column:1/-1;font-size:9.5pt;color:#374151;text-wrap:pretty}
+/* 경영/금융 용어 표시 */
+.kw{border-bottom:1.5px dotted var(--navy);cursor:pointer;padding-bottom:0;white-space:nowrap;color:var(--navy);font-weight:600}
+.kw:hover{background:var(--navy-soft)}
+.bt:target{border-color:var(--navy);box-shadow:0 0 0 3px var(--navy-soft);background:#fffdf0}
+.fab{position:fixed;right:18px;z-index:50;background:var(--navy);color:#fff;font-size:9.5pt;font-weight:700;padding:8px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.18);cursor:pointer;user-select:none}
+.fab.top{bottom:18px}
+.fab.ret{bottom:60px;display:none;background:#b45309}
+sup.fn{white-space:nowrap}
+/* 각주 */
+sup.fn{font-size:7pt;color:var(--navy);font-weight:800;margin-left:1px}
+.footnotes{margin:6px 0 0;padding:6px 10px 6px 24px;background:var(--soft);border-radius:6px;font-size:8.5pt;color:#4b5563}
+.footnotes li{margin:1px 0}
+.footnotes b{color:var(--ink)}
+
+/* 한눈에 보기 */
+.glance{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.tile{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.tile .k{font-size:8pt;color:var(--sub);font-weight:600;letter-spacing:0}
+.tile .v{font-size:15pt;font-weight:800;letter-spacing:-0.03em;line-height:1.15;margin:2px 0}
+.tile .d{font-size:8pt;color:var(--sub)}
+
+/* 섹션 */
+section{margin-bottom:16px}
+.sh{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.sh .n{width:22px;height:22px;border-radius:6px;color:#fff;font-weight:800;font-size:10pt;display:flex;align-items:center;justify-content:center}
+.sh h2{margin:0;font-size:12.5pt;font-weight:800;letter-spacing:-0.02em}
+.sh small{font-size:8.5pt;color:var(--sub);font-weight:500;margin-left:2px}
+.s1 .n{background:var(--c1)} .s2 .n{background:var(--c2)} .s3 .n{background:var(--c3)} .s4 .n{background:var(--c4)}
+.s1 .tag{background:var(--c1s);color:var(--c1)} .s2 .tag{background:var(--c2s);color:var(--c2)}
+.s3 .tag{background:var(--c3s);color:var(--c3)} .s4 .tag{background:var(--c4s);color:var(--c4)}
+
+/* 기사 카드 */
+.item{display:grid;grid-template-columns:62px 1fr;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:none}
+.tag{font-size:8pt;font-weight:700;padding:3px 0;border-radius:5px;text-align:center;height:fit-content;letter-spacing:0}
+.tag.manual{background:var(--warn-soft);color:var(--warn)}
+.tag.ref{background:#f3f4f6;color:#6b7280}
+.item .t{font-size:11pt;font-weight:700;line-height:1.35;margin-bottom:3px;letter-spacing:-0.02em;text-wrap:balance}
+.item ul{margin:0 0 4px;padding-left:14px;color:#374151}
+.item li{margin:1px 0;text-wrap:pretty}
+.arr{color:var(--navy);font-weight:800}
+.item .src{font-size:8.5pt;color:var(--sub)}
+.item .src a{border:none;color:var(--navy)}
+.num{background:var(--hl);padding:0 3px;border-radius:3px;font-weight:700;color:var(--ink)}
+.empty{font-size:9pt;color:var(--sub);background:var(--soft);padding:6px 10px;border-radius:6px}
+
+/* 오늘의 딜 */
+.deal{border:1.5px solid var(--navy);border-radius:10px;overflow:hidden}
+.deal .dh{background:var(--navy);color:#fff;padding:8px 12px;font-weight:800;font-size:12pt;letter-spacing:-0.02em}
+.deal .dh small{display:block;font-weight:500;font-size:8.5pt;opacity:.85;margin-top:1px}
+.deal .db{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.deal .facts{padding:10px 12px;border-right:1px solid var(--line)}
+.deal .facts dl{margin:0;display:grid;grid-template-columns:52px 1fr;gap:3px 8px}
+.deal .facts dt{font-weight:800;color:var(--navy);font-size:9.5pt}
+.deal .facts dd{margin:0;font-size:9.5pt}
+.deal .flow{padding:10px 12px;background:var(--soft)}
+.deal .flow h4{margin:0 0 6px;font-size:9pt;color:var(--sub);font-weight:700}
+.node{background:#fff;border:1.5px solid var(--navy);border-radius:7px;padding:5px 8px;font-size:9pt;font-weight:700;text-align:center}
+.node small{display:block;font-weight:500;color:var(--sub);font-size:8pt}
+.arrow{display:flex;align-items:center;gap:6px;margin:4px 0 4px 18px;font-size:8.5pt;color:#374151}
+.arrow i{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:8px solid var(--navy)}
+.arrow b{color:var(--navy)}
+.steps{margin:8px 0 0;padding-left:16px;font-size:9pt}
+.steps li{margin:2px 0}
+.deal .point{grid-column:1/-1;background:var(--navy-soft);padding:8px 12px;font-size:9.5pt;border-top:1px solid var(--line)}
+.deal .point b{color:var(--navy)}
+.deal .src{grid-column:1/-1;font-size:8.5pt;color:var(--sub);padding:4px 12px 8px}
+
+/* 용어 */
+.terms{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.term{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.term .k{font-weight:800;font-size:10.5pt;letter-spacing:-0.02em}
+.term .k span{font-weight:500;color:var(--sub);font-size:9pt}
+.term .d{font-size:9.5pt;color:#374151;margin-top:2px}
+.term .ex{font-size:9pt;color:var(--navy);margin-top:3px;background:#fff;border-left:3px solid var(--navy);padding:2px 6px}
+
+/* 시사점 */
+.insight{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;border-left:4px solid var(--navy);background:var(--navy-soft);padding:10px 12px;border-radius:0 8px 8px 0}
+.insight .link{font-size:8.5pt;font-weight:800;color:var(--navy);white-space:nowrap;padding-top:2px}
+.insight .link em{display:block;font-style:normal;font-weight:500;color:var(--sub)}
+.insight ol{margin:0;padding-left:16px}
+.insight li{margin:2px 0}
+
+.refband{font-size:8.5pt;font-weight:700;color:#6b7280;background:#f3f4f6;border-radius:6px;padding:4px 10px;margin-bottom:12px;letter-spacing:.02em}
+/* 오늘 등장한 회사 */
+.cotab{border-collapse:collapse;width:100%;font-size:9pt;table-layout:fixed}
+.cotab col.c1{width:17%}.cotab col.c2{width:37%}.cotab col.c3{width:15%}.cotab col.c4{width:16%}.cotab col.c5{width:15%}
+.cotab th,.cotab td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.cotab tr:first-child th{background:var(--soft);color:var(--sub);font-size:8.5pt;font-weight:700}
+.cotab th .cn{font-weight:800;font-size:10pt;letter-spacing:-0.02em}
+.cotab th .cm{font-weight:500;color:var(--sub);font-size:8pt;margin-top:1px}
+.cotab td.sz{color:#374151}
+.cotab .szsrc{font-size:7.5pt;color:var(--sub);margin-top:2px}
+.cotab .szsrc.ok{color:var(--c2)}
+.rel{display:inline-block;font-size:8pt;font-weight:700;padding:2px 7px;border-radius:999px}
+.rel.cust{background:var(--c2s);color:var(--c2)} .rel.comp{background:var(--c4s);color:var(--c4)} .rel.pe{background:var(--c1s);color:var(--c1)} .rel.ref{background:#f3f4f6;color:#6b7280}
+.colegend{font-size:8pt;color:var(--sub);margin-top:6px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+
+/* 기본 개념 - 용어 정리 */
+.bh{margin:10px 0 6px;font-size:10pt;color:#4b5563;font-weight:800}
+.bterms{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.bt{background:#fff;border:1px solid var(--line);border-radius:7px;padding:6px 9px}
+.bt .k{font-weight:800;font-size:10pt;letter-spacing:-0.02em}
+.bt .k span{font-weight:500;color:var(--sub);font-size:8.5pt}
+.bt .d{font-size:9pt;color:#374151;margin-top:1px;text-wrap:pretty}
+.bt .u{font-size:8.5pt;color:var(--navy);margin-top:2px}
+.bt .ex{font-size:8.5pt;color:#374151;margin-top:2px;background:var(--soft);padding:2px 6px;border-radius:4px}
+
+/* 경영 기초 - 의도적으로 톤 다운(회색) */
+.sh.basic .n{background:#9ca3af}
+.sh.basic h2{color:#4b5563;font-weight:700}
+.sh.basic .skip{margin-left:auto;font-size:8pt;color:#6b7280;border:1px solid #d1d5db;border-radius:999px;padding:1px 8px}
+.basic-intro{font-size:9pt;color:#6b7280;margin:-2px 0 8px;padding-left:30px}
+.concept{border-color:#e5e7eb;background:#fcfcfd}
+.concept .ch{background:#f3f4f6}
+.concept .ch b{color:#374151}
+.concept h5{color:#4b5563}
+.concept .fam tr:first-child th{background:#f3f4f6;color:#4b5563}
+/* 오늘의 개념 */
+.concepts{display:grid;grid-template-columns:1fr;gap:10px}
+.concept{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.concept .ch{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--soft);padding:8px 12px;border-bottom:1px solid var(--line)}
+.concept .time{flex:none;font-size:8.5pt;color:#6b7280;border:1px solid #d1d5db;border-radius:999px;padding:2px 9px}
+.concept .quote{font-size:8.5pt;color:#4b5563;margin-top:2px;font-style:italic}
+.concept .quote em{color:var(--sub);font-style:normal}
+.concept .quiz summary{list-style:none;cursor:pointer;display:inline-block;margin-top:3px}
+.concept .quiz summary::-webkit-details-marker{display:none}
+.concept .btn{font-size:8.5pt;font-weight:700;color:#fff;background:#4b5563;border-radius:999px;padding:3px 11px}
+.concept details[open] .btn{background:#9ca3af}
+.concept .ch b{font-size:11.5pt;letter-spacing:-0.02em}
+.concept .ch b span{font-weight:500;color:var(--sub);font-size:9pt;margin-left:4px}
+.concept .cb{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.concept .col{padding:8px 12px;font-size:9.5pt}
+.concept .col+.col{border-left:1px solid var(--line)}
+.concept h5{margin:0 0 2px;font-size:8.5pt;color:var(--navy);font-weight:800;letter-spacing:0}
+.concept p{margin:0 0 6px}
+.concept .formula{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:9pt;background:#f3f4f6;padding:4px 8px;border-radius:5px;margin:2px 0 6px;display:inline-block}
+.concept .calc{background:var(--hl);padding:4px 8px;border-radius:5px;margin:2px 0 6px;font-size:9pt}
+.concept .uses{margin:0;padding-left:14px}
+.concept .fam{grid-column:1/-1;border-top:1px solid var(--line);padding:8px 12px}
+.concept .fam table{border-collapse:collapse;width:100%;font-size:9pt}
+.concept .fam th,.concept .fam td{border:1px solid var(--line);padding:4px 7px;text-align:left;vertical-align:top}
+.concept .fam tr:first-child th{background:var(--navy-soft);color:var(--navy);font-size:8.5pt}
+.concept .fam th{background:var(--soft);white-space:nowrap;font-weight:800}
+.concept .fam td.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:8.5pt;white-space:nowrap}
+.concept .fam td.lim{color:var(--sub)}
+/* ①-1 계산 예시 (Worked Example) */
+.concept .example{grid-column:1/-1;border-top:1px solid var(--line);padding:8px 12px;background:#f7fbf9}
+.concept .example h5{color:var(--c2)}
+.concept .example .exnote{font-size:8.5pt;color:var(--sub);margin:0 0 4px}
+.concept .example table{border-collapse:collapse;width:100%;font-size:9pt}
+.concept .example th,.concept .example td{border:1px solid var(--line);padding:4px 7px;text-align:left;vertical-align:top}
+.concept .example tr:first-child th{background:var(--c2s);color:var(--c2);font-size:8.5pt;white-space:nowrap}
+.concept .example td.st{font-weight:800;white-space:nowrap}
+.concept .example td.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:8.5pt}
+.concept .example td.r{font-weight:800;color:var(--navy);white-space:nowrap;background:#fff}
+.concept .example tr.total td{background:var(--hl)}
+.concept .example .inputs{margin:6px 0 0;padding:5px 8px;background:#fff;border:1px dashed #cbd5e1;border-radius:5px;font-size:9pt}
+.concept .example .inputs b{color:var(--c2)}
+.concept .example .inputs ul{margin:2px 0 0;padding-left:14px}
+.concept .quiz{grid-column:1/-1;border-top:1px dashed var(--line);padding:7px 12px;font-size:9.5pt;background:#fffdf5}
+.concept .quiz.q2{background:#f4f8fb}
+.concept .quiz.q2 b{color:var(--acc,#1f5f8b)}
+.concept .quiz .q{margin:4px 0 8px}
+.concept .quiz b{color:var(--warn)}
+.concept .quiz details{margin-top:3px}
+.concept .quiz .ans{margin-top:3px;padding:5px 8px;background:#fff;border:1px solid var(--line);border-radius:5px}
+
+/* 용어집 복붙 */
+.glossary-add{margin-top:14px;padding:8px 10px;background:#fafafa;border:1px dashed #d1d5db;border-radius:6px}
+.glossary-add summary{font-size:8.5pt;color:var(--sub);cursor:pointer;font-weight:600}
+.glossary-add pre{margin-top:6px}
+.glossary-add pre{margin:0;white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:7.5pt;color:#4b5563;line-height:1.35}
+.ft{margin-top:12px;padding-top:6px;border-top:1px solid var(--line);font-size:8pt;color:var(--sub)}
+
+/* 별지 */
+.theme{padding:8px 0;border-top:1px solid var(--line)}
+.theme .t{font-weight:800;font-size:11pt}
+.theme .ours{margin-top:3px;font-size:9.5pt;background:var(--navy-soft);padding:4px 8px;border-radius:5px}
+
+@media print{
+  details{display:block} details summary{list-style:none} details pre{display:block}
+  html,body{background:#fff;font-size:9.5pt;line-height:1.4}
+  .page{width:auto;min-height:auto;margin:0;padding:0 6mm;break-before:page}
+  .page:first-child{break-before:auto}
+  section{margin-bottom:12px}
+  .item,.deal,.term,.insight,.tile,.glossary-add,.concept,.bt,.hl,.cotab tr,.concept .example tr{break-inside:avoid}
+  section{break-inside:avoid}  /* 섹션이 한 페이지에 안 들어가면 통째로 다음 페이지. 8·9처럼 한 페이지 넘는 섹션만 내부 분할 */
+  section.co,section.long{break-inside:auto}
+  .sh,.bh,.hl-title,.cotab tr:first-child{break-after:avoid}
+  .headlines{break-inside:avoid}
+  .cotab{font-size:8.5pt} .cotab th,.cotab td{padding:4px 6px}
+  .colegend{break-before:avoid}
+  .concept .quiz details{display:block} .concept .quiz summary{display:none} .concept .quiz .ans{display:block}
+  .concept .btn{display:none}
+  .fab{display:none!important}
+  .kw{color:inherit;font-weight:inherit}
+  a{border:none}
+}
+</style></head><body><!--bnav--><style>.bnav{position:sticky;top:0;z-index:50;display:flex;gap:4px;align-items:center;flex-wrap:wrap;padding:8px 12px;background:#fff;border-bottom:1px solid #e5e7eb;font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:13px}.bnav a{padding:5px 12px;border-radius:999px;border:none!important;box-shadow:none!important;background:none;text-decoration:none;color:#374151;font-weight:700}.bnav a:hover{background:#f3f4f6}.bnav a.on{background:#0f3b66!important;color:#fff!important}.bnav .home{color:#111827;font-weight:800;margin-right:6px}.bnav .sp{flex:1}.bnav .td{color:#0f3b66}.bnav form{margin:0 4px 0 8px}.bnav input{font:inherit;font-size:13px;width:220px;max-width:46vw;padding:6px 12px;border:1px solid #d1d5db;border-radius:999px;background:#f9fafb;color:#111827;outline:none}.bnav input:focus{border-color:#0f3b66;background:#fff}@media print{.bnav{display:none!important}}</style><nav class="bnav"><a class="home" href="../../">Briefing Archive</a><a class="on" href="../../#daily">일간</a><a class="" href="../../#weekly">주간</a><a class="" href="../../#monthly">월간</a><a class="" href="../../#quarterly">분기</a><a class="" href="../../#annual">연간</a><a class="" href="../../glossary.html">용어집</a><form action="../../search.html" method="get"><input name="q" type="search" placeholder="지난 브리핑 검색" autocomplete="off"></form><span class="sp"></span><a class="td" href="../../latest/">오늘 브리핑</a></nav><!--/bnav-->
+<div class="page">
+  <div class="hd">
+    <div><h1>전략기획팀 Daily Briefing</h1><div class="sub">수집 범위: 최근 24시간, 전략기획팀</div></div>
+    <div class="date"><b>2026-12-01</b><span>화요일</span></div>
+  </div>
+<div class="headlines"><div class="hl-title">오늘 한눈에</div><div class="hl s1"><div class="hl-main"><b>Balchem</b><span class="act">인수</span><b>RoundTable 보유 Everwell</b></div><div class="hl-cond">$725M + 최대 $85M</div><div class="hl-mean">PE가 원료사를 상장 SI에 팔면서 가격 이견을 실적 연동 대금(어닝아웃)으로 메운 Exit.</div></div><div class="hl s2"><div class="hl-main"><b>삼일제약</b><span class="act">국내 허가</span><b>베트남 생산 점안제</b></div><div class="hl-cond">연 3.3억개</div><div class="hl-mean">해외 저원가 점안제 공장이 국내 허가를 받고 <span class="nb">수탁(CDMO)</span> 영업을 본격화.</div></div><div class="hl s2"><div class="hl-main"><b>유한양행</b><span class="act">증설</span><b>오송 고형제 신공장</b></div><div class="hl-cond">최대 7억정/년</div><div class="hl-mean">대형 제약사의 자체 생산 확대로 위탁 물량이 줄 수 있는 신호.</div></div><div class="hl s4"><div class="hl-main"><b>WuXi AppTec</b><span class="act">가동 개시</span><b>미국 델라웨어 공장</b></div><div class="hl-cond">174만 sq ft</div><div class="hl-mean">중국계 CDMO의 미국 현지 완제 생산 확대, 미국향 수탁 경쟁 심화.</div></div></div>
+  <section class="s2">
+    <div class="sh"><div class="n">1</div><h2>국내 제약, 바이오</h2><small>경쟁사, 고객사, 약가, DART 공시</small></div>
+    <div class="item"><div class="tag ">CDMO</div><div>
+      <div class="t">삼일제약 베트남 점안제, 국내 허가로 CDMO 본격화</div><ul><li>호치민 사이공하이테크파크 점안제 <span class="nb">공장(S1)</span>에서 만든 레바미피드 일회용 점안액이 <span class="nb">KGMP<sup class="fn">1</sup></span> 평가를 거쳐 국내 허가를 받았다.</li><li>공장은 연면적 약 2.1만㎡, <span class="nb">BFS<sup class="fn">2</sup></span>와 다회용 충전 라인을 갖췄고 연 생산능력은 <span class="num">약 3.3억개</span>다.</li><li>회사는 FDA, EU GMP 대응과 유휴부지 증설을 검토하며 추가 CDMO/CMO 협의를 진행 중이라고 밝혔다<br><span class="arr">→</span> 해외 저원가 공장이 국내 수탁 시장에 들어오는 경로.</li></ul>
+      <div class="src"><a href="https://www.hitnews.co.kr/news/articleView.html?idxno=81206">히트뉴스</a>, 2026-11-30 08:24</div></div></div>
+    <div class="item"><div class="tag ">설비</div><div>
+      <div class="t">유한양행 오송 고형제 신공장, 이달 완공 목표</div><ul><li>유한양행이 오송 제2생명과학단지에 짓는 경구 고형제 공장(연면적 약 1.66만㎡)이 이달 완공을 목표로 하고 있다.</li><li>완공 시 연간 생산능력이 <span class="num">최대 7억정</span> 늘어날 것으로 보도됐다(보도 기준).</li><li>대형 제약사의 자체 생산 확대 → 위탁 물량 내재화 가능성, 당사 CMO사업부 고형제 수요 점검 대상.</li></ul>
+      <div class="src"><a href="https://daily.hankooki.com/news/articleView.html?idxno=1430496">데일리한국 (12월 일정 종합)</a>, 2026-12-01 06:00</div></div></div>
+    <div class="item"><div class="tag ">IPO</div><div>
+      <div class="t">마더스제약, 3일까지 수요예측 후 8~9일 청약</div><ul><li>마더스제약이 12/3까지 기관 <a class="kw" href="#t-bookbuilding" title="공모가를 정하기 위해 기관 수요를 받는 절차 - 클릭하면 기본 개념으로 이동">수요예측</a>을 진행하고 12/8~9 일반청약을 받는다.</li><li>AI 신약개발사 이노보테라퓨틱스도 12/2까지 수요예측, 12/7~8 청약 후 코스닥에 상장한다.</li><li>전일 브리핑의 바이오 IPO 철회 흐름 속 제약사 공모 결과<br><span class="arr">→</span> 맥쿼리 IPO Exit 경로의 시장 온도계.</li></ul>
+      <div class="src"><a href="https://daily.hankooki.com/news/articleView.html?idxno=1430496">데일리한국 (12월 일정 종합)</a>, 2026-12-01 06:00</div></div></div>
+    <div class="item"><div class="tag ">공시</div><div>
+      <div class="t">HLB바이오스텝, 자회사 HLB바이오코드 흡수합병</div><ul><li>HLB바이오스텝이 지분 66.36%를 가진 비상장 자회사를 <a class="kw" href="#t-small-merger" title="신주가 발행주식의 10% 이하면 이사회 결의로 하는 합병 - 클릭하면 기본 개념으로 이동">소규모 합병</a>으로 흡수한다.</li><li>합병비율 1:0.4385700, 신주 614,360주(발행주식의 3.52%), 합병기일은 2027-02-02다.</li><li>HLB도 HLB생명과학 소규모 합병 반대 의사 통지를 12/4~18 받으며, 반대가 20% 미만이면 주총 없이 진행된다<br><span class="arr">→</span> 그룹 내 구조 단순화 흐름.</li></ul>
+      <div class="src"><a href="https://www.hitnews.co.kr/news/articleView.html?idxno=81234">히트뉴스 / 데일리한국</a>, 2026-11-30 18:09</div></div></div>
+<ol class="footnotes"><li><b>KGMP</b> 국내 의약품 제조·품질관리 기준. 해외 공장도 식약처 평가를 통과해야 국내 허가 가능</li><li><b>BFS</b> Blow-Fill-Seal. 용기 성형, 충전, 밀봉을 한 장비에서 무균으로 끝내는 일회용 점안제/주사제 공정</li></ol>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-01</span></div>
+  <section class="s1">
+    <div class="sh"><div class="n">2</div><h2>PE / Deal</h2><small>헬스케어 PE 투자, 회수, 인수금융 (Exit 최우선)</small></div>
+    <div class="item"><div class="tag ">Exit</div><div>
+      <div class="t">Balchem, RoundTable 보유 Everwell을 $725M에 인수</div><ul><li>미국 상장 원료사 Balchem이 PE RoundTable Healthcare Partners가 최대주주인 기능성 원료사 Everwell Health 인수 계약을 맺었다.</li><li>대금은 종결 시 현금 <span class="num">$725M</span>에 2027년 실적 연동 <a class="kw" href="#t-earn-out" title="실적 조건부로 나중에 주는 추가 대금(어닝아웃) - 클릭하면 기본 개념으로 이동">Contingent Consideration</a> 최대 $85M이 붙는다.</li><li>자금은 기존 <a class="kw" href="#t-credit-facility" title="은행 신용공여 약정 - 클릭하면 기본 개념으로 이동">Credit Facility</a>를 개정해 신규 <a class="kw" href="#t-tla" title="은행 인수 분할상환형 기간대출 - 클릭하면 기본 개념으로 이동">Term Loan A</a>로 조달하며, 연내 종결 예정<br><span class="arr">→</span> PE의 <a class="kw" href="#t-trade-sale" title="전략적 매수자에게 매각 - 클릭하면 기본 개념으로 이동">트레이드 세일</a> Exit.</li></ul>
+      <div class="src"><a href="https://www.sec.gov/Archives/edgar/data/0000009326/000114036126046095/ef20086760_ex99-1.htm">Balchem 보도자료 (SEC 8-K Ex.99.1)</a>, 2026-11-30 (미 동부)</div></div></div>
+    <div class="item"><div class="tag ">M&A</div><div>
+      <div class="t">삼성바이오, 폴리펩타이드 인수 연말~1분기 종결</div><ul><li>삼성바이오로직스의 스위스 펩타이드 CDMO 폴리펩타이드그룹 인수(최대 2.7조원 규모, 보도 기준)가 연말 또는 내년 1분기에 종결될 예정이다.</li><li><a class="kw" href="#t-tender-offer" title="정해진 가격/기간으로 전 주주에게 매수 제안 - 클릭하면 기본 개념으로 이동">공개매수</a> 응모율은 대상 주식의 <span class="num">97.98%</span>로 보도됐다.</li><li>GLP-1 비만/대사질환 펩타이드 CDMO 진입이 목적<br><span class="arr">→</span> 국내 대형 CDMO의 해외 케미컬(합성) 역량 인수 사례.</li></ul>
+      <div class="src"><a href="https://daily.hankooki.com/news/articleView.html?idxno=1430496">데일리한국 (12월 일정 종합)</a>, 2026-12-01 06:00</div></div></div>
+    <div class="item"><div class="tag ">M&A</div><div>
+      <div class="t">Silence, Merck KGaA 인수 연계 임원 보너스 $4.2M</div><ul><li>Merck KGaA가 <a class="kw" href="#t-scheme" title="영국식 주총 특별결의 + 법원 인가로 100% 인수 - 클릭하면 기본 개념으로 이동">Scheme of Arrangement</a>로 인수하는 Silence Therapeutics가 임원 <a class="kw" href="#t-transaction-bonus" title="거래 종결 시 주는 현금 보너스 - 클릭하면 기본 개념으로 이동">Transaction Bonus</a> 배정을 공시했다.</li><li>프로그램 한도 $8.0M, 1인 한도 $1.5M 중 3명에게 합계 <span class="num">$4.2M</span>을 배정했다.</li><li>종결 시점 재직자에게만 종결 후 30일 내 지급<br><span class="arr">→</span> 매각 과정의 핵심 인력 이탈 방지 장치.</li></ul>
+      <div class="src"><a href="https://www.datatooza.com/article/20261201061021632952ef3b8b8b_80">데이터투자뉴스</a>, 2026-12-01 06:10</div></div></div>
+  </section>
+  <section class="s3">
+    <div class="sh"><div class="n">3</div><h2>컨설팅 / IB 리포트</h2><small>MBB, Big 4, IQVIA 등 (발행일 명시)</small></div>
+    <div class="empty">해당 없음: 최근 1~2주(11/17~12/1) 신규 발행 MBB/Big 4/IQVIA 헬스케어·PE 리포트를 확인하지 못함(McKinsey 페이지 접근 권한 미응답, Bain 목록 로딩 실패). 11/19 McKinsey 리포트는 11/30 브리핑에 기수록.</div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-01</span></div>
+  <section class="s4">
+    <div class="sh"><div class="n">4</div><h2>글로벌 트렌드</h2><small>케미컬 CDMO, 제네릭, 주사제 / 화장품 / 건기식</small></div>
+    <div class="item"><div class="tag ">CDMO</div><div>
+      <div class="t">WuXi AppTec, 미국 최대 델라웨어 공장 가동 개시</div><ul><li>WuXi AppTec이 델라웨어 미들타운의 미국 내 최대 의약품 생산시설 가동을 시작했다고 11/30 발표했다(보도자료 본문 미확인, 제목 기준).</li><li>회사 5월 발표 기준 시설은 <span class="num">174만 sq ft</span>, 경구 고형제는 2026년 4분기, 무균 주사제는 2027년 4분기 가동 예정이다.</li><li>중국계 CDMO가 미국 현지 완제 생산을 확대<br><span class="arr">→</span> 미국향 고형제/주사제 수탁 경쟁 심화, 공급망 현지화 수요의 기준점.</li></ul>
+      <div class="src"><a href="https://www.manilatimes.net/2026/11/30/tmt-newswire/pr-newswire/wuxi-apptec-begins-operations-at-its-largest-us-pharmaceutical-manufacturing-facility-in-delaware/2479983">PR Newswire (Manila Times 전재)</a>, 2026-11-30</div></div></div>
+    <div class="item"><div class="tag ">건기식</div><div>
+      <div class="t">Balchem, Innophos 영양원료 사업부 인수 완료</div><ul><li>Balchem이 Innophos Holdings의 Nutraceutical Ingredients 사업부를 <a class="kw" href="#t-ev" title="기업가치 - 클릭하면 기본 개념으로 이동">EV</a> <span class="num">$200M</span> 현금으로 인수 완료했다(직원 약 130명, 유타 공장).</li><li>자금은 보유 현금과 기존 신용한도 차입으로 댔다<br><span class="arr">→</span> 원료 대기업의 사업부 <a class="kw" href="#t-carve-out" title="사업부를 떼어내 매각 - 클릭하면 기본 개념으로 이동">카브아웃</a> 사례.</li><li>Everwell 건과 합친 종결 시 대가 $925M은 2026년 예상 EBITDA 대비 약 15.4배라고 회사가 밝혔다<br><span class="arr">→</span> 건기식 원료 딜 <a class="kw" href="#t-multiple" title="EV/EBITDA 배수 - 클릭하면 기본 개념으로 이동">멀티플</a> 참고치.</li></ul>
+      <div class="src"><a href="https://www.sec.gov/Archives/edgar/data/0000009326/000114036126046095/ef20086760_ex99-1.htm">Balchem 보도자료 (SEC 8-K Ex.99.1)</a>, 2026-11-30 (미 동부)</div></div></div>
+  </section>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">5</div><h2>오늘의 딜</h2><small>누가, 무엇을, 왜, 어떤 구조로</small></div>
+    <div class="deal">
+      <div class="dh">Balchem ← Everwell Health (RoundTable 보유)<small>PE Exit / 상장 전략적 매수자 / 확정 $725M + 어닝아웃 최대 $85M</small></div>
+      <div class="db">
+        <div class="facts"><dl>
+          <dt>누가</dt><dd>Balchem(美 NASDAQ: BCPC, 영양/식품 원료) / 매도자 RoundTable Healthcare Partners(헬스케어 PE, 최대주주)</dd>
+          <dt>무엇을</dt><dd>Everwell Health(뉴저지, 특허 보유 브랜드 기능성 원료 개발/판매) 지분 100%</dd>
+          <dt>왜</dt><dd>브랜드 원료로 건기식 원료 포트폴리오 고부가화. 같은 날 Innophos 영양원료 사업부($200M) 인수도 완료</dd>
+        </dl>
+        <ol class="steps"><li>계약 서명(2026-11-30) → 규제 승인 → 연내 종결 목표.</li><li>종결 시 현금 $725M 지급, 2027년 Everwell 실적에 따라 최대 $85M 추가 지급(조건부).</li><li>최대 총대가 $810M 중 조건부 비중 약 10.5%(계산치).</li><li>Innophos <span class="nb">건($200M)</span> 포함 종결 시 대가 $925M, 2026E EBITDA 대비 약 15.4배(회사 발표)<br><span class="arr">→</span> 합산 EBITDA 약 $60M(계산치).</li></ol></div>
+        <div class="flow"><h4>거래 구조</h4><div class="node">RoundTable Healthcare Partners<small>매도 PE (최대주주)</small></div><div class="arrow"><i></i><span>지분 매각 → 현금 회수(Exit)</span></div><div class="node">Everwell Health<small>타깃: 기능성 원료</small></div><div class="arrow"><i></i><span>확정 $725M + 2027 실적 연동 최대 $85M</span></div><div class="node">Balchem<small>매수 SI</small></div><div class="arrow"><i></i><span>신용약정 개정, 신규 Term Loan A</span></div><div class="node">대주단(은행)<small>인수 자금 대여</small></div></div>
+        <div class="point"><b>포인트</b> PE가 SI에 팔면서 가격 이견을 어닝아웃으로 메운 전형. 확정분 비중 89.5%로 매도자 회수 확실성이 높다. 맥쿼리 Exit에서 SI 매수자가 같은 구조를 제안할 때의 비교 기준.</div>
+        <div class="src"><a href="https://www.sec.gov/Archives/edgar/data/0000009326/000114036126046095/ef20086760_ex99-1.htm">Balchem 보도자료 (SEC 8-K Ex.99.1), 2026-11-30</a></div>
+      </div>
+    </div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-01</span></div>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">6</div><h2>오늘의 용어</h2><small>glossary.md 미수록 용어만, 예시 1줄 포함</small></div>
+    <div class="terms"><div class="term"><div class="k">텀론 A <span>Term Loan A (TLA)</span></div><div class="d">은행이 주로 인수하는 선순위 기간대출. 만기 동안 원금을 나눠 갚고(분할상환) 금리가 낮다. 기관투자자가 사고 만기에 대부분 갚는 Term Loan B(TLB)와 구분된다.</div><div class="ex">예: Balchem은 Everwell $725M 인수를 위해 신용약정을 개정해 신규 TLA를 추가할 예정</div></div><div class="term"><div class="k">합산 멀티플 <span>Blended Multiple</span></div><div class="d">여러 건 인수를 묶어 합계 가격을 합계 EBITDA로 나눈 배수. 개별 건 배수가 높아도 싼 건과 섞으면 낮아 보인다.</div><div class="ex">예: Balchem: $925M ÷ 15.4배 = 2026E 합산 EBITDA 약 $60M(계산치)</div></div><div class="term"><div class="k">거래 보너스 <span>Transaction Bonus (Change-in-Control Bonus)</span></div><div class="d">회사 매각이 종결되면 핵심 임직원에게 주는 일회성 현금 보너스. 보통 종결 시점 재직을 조건으로 해 매각 과정의 이탈을 막는다. 비용은 매도자가 사실상 부담한다.</div><div class="ex">예: Silence: 한도 $8.0M, 1인 $1.5M, 3명 합계 $4.2M, 종결 후 30일 내 지급</div></div><div class="term"><div class="k">응모율 <span>Tender Acceptance Rate</span></div><div class="d">공개매수 대상 주식 중 실제로 응모한 주식의 비율. 최소 응모 조건을 넘었는지, 스퀴즈아웃 가능 비율에 닿았는지를 보여준다.</div><div class="ex">예: 삼성바이오로직스의 폴리펩타이드 공개매수 응모율 97.98%(보도 기준)</div></div></div>
+  </section>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">7</div><h2>제뉴원 시사점</h2></div>
+    <div class="insight"><div class="link">연결 항목<em>Exit / 투자(설비) / M&A</em></div><ol><li><b>Exit</b>: PE(RoundTable)가 원료사를 상장 SI(Balchem)에 확정 $725M + 실적 연동 최대 $85M으로 매각. 맥쿼리가 SI에 팔 때 밸류 갭은 어닝아웃으로 좁히되, 확정분 비중(이번 89.5%)과 측정 지표(EBITDA 정의)를 먼저 지키는 것이 회수 확실성의 핵심.</li><li><b>투자/CMO</b>: 삼일제약 베트남 점안제 공장(연 3.3억개) 국내 허가, 유한양행 고형제 7억정 증설로 국내 수탁 생산능력이 늘어남. 당사 CMO사업부 가동률과 수탁 단가 방어를 위해 무균/동결건조 등 차별 공정 중심 수주를 점검.</li></ol></div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-01</span></div>
+<div class="refband">여기부터 참조 (8 언급 기업, 9 기본 개념)</div>  <section class="co">
+    <div class="sh"><div class="n" style="background:#6b7280">8</div><h2>언급 기업</h2><small>참조</small></div>
+    <table class="cotab"><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup><tr><th>회사명</th><th>사업군</th><th>규모</th><th>출현 배경</th><th>당사 관계</th></tr><tr><th><div class="cn">Balchem</div><div class="cm">미국, NASDAQ: BCPC, 영양/식품 원료</div></th><td>인간영양/헬스, 식품, 동물영양 원료 제조. 콜린, 미네랄 킬레이트 등. 이번에 브랜드 기능성 원료로 확장</td><td class="sz">미확인<div class="szsrc">공시 원천 조회 실패(권한 미응답) (SEC EDGAR)</div></td><td>2 PE/Deal, 4 글로벌, 5 오늘의 딜: Everwell 인수, Innophos 사업부 인수 완료</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">Everwell Health</div><div class="cm">미국, 비상장, 기능성 원료</div></th><td>뉴저지 소재. 특허 보유 브랜드 기능성 원료 개발/마케팅</td><td class="sz">비공개<div class="szsrc">회사 IR 수치 없음</div></td><td>5 오늘의 딜 타깃</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">RoundTable Healthcare Partners</div><div class="cm">미국, PE</div></th><td>헬스케어 산업 특화 PE. Everwell 최대주주로 이번 매각으로 회수</td><td class="sz">미확인<div class="szsrc">운용사 사이트 AUM 미조회</div></td><td>5 오늘의 딜 매도자(Exit)</td><td><span class="rel pe">PE/투자자</span></td></tr><tr><th><div class="cn">Innophos (영양원료 사업부)</div><div class="cm">미국, 비상장(사업부), 원료</div></th><td>인산염/영양 원료사 Innophos의 Nutraceutical Ingredients 사업부. 유타 공장, 약 130명</td><td class="sz">EV $200M<div class="szsrc">Balchem 발표치(공시 아님)</div></td><td>4 글로벌: 카브아웃 매각</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">삼성바이오로직스</div><div class="cm">한국, KOSPI 207940, 바이오 CDMO</div></th><td>항체 중심 바이오의약품 CDMO. 폴리펩타이드 인수로 펩타이드(합성) CDMO 진입</td><td class="sz">미확인<div class="szsrc">DART(00877059) 공시 원천 조회 실패(권한 미응답)</div></td><td>2 PE/Deal: 폴리펩타이드 인수 종결 일정</td><td><span class="rel comp">경쟁/비교</span></td></tr><tr><th><div class="cn">PolyPeptide Group</div><div class="cm">스위스, SIX 상장, 펩타이드 CDMO</div></th><td>펩타이드 원료의약품(API) 위탁개발생산. GLP-1 계열 수요 수혜</td><td class="sz">미확인<div class="szsrc">회사 IR 미조회</div></td><td>2 PE/Deal: 삼성바이오 공개매수 대상</td><td><span class="rel comp">경쟁/비교</span></td></tr><tr><th><div class="cn">Silence Therapeutics</div><div class="cm">영국, NASDAQ: SLN, RNAi 신약</div></th><td>siRNA 기반 신약개발사. Merck KGaA가 Scheme으로 인수 중</td><td class="sz">미확인<div class="szsrc">SEC EDGAR 공시 원천 조회 실패(권한 미응답)</div></td><td>2 PE/Deal: 거래 보너스 공시</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">Merck KGaA</div><div class="cm">독일, 프랑크푸르트 상장, 제약/소재</div></th><td>헬스케어, 라이프사이언스, 전자소재 그룹</td><td class="sz">미확인<div class="szsrc">회사 IR 미조회</div></td><td>2 PE/Deal: Silence 인수자</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">삼일제약</div><div class="cm">한국, KOSPI, 안과/전문의약품</div></th><td>안과 전문 제약사. 베트남 호치민 점안제 CDMO 공장(S1) 보유</td><td class="sz">미확인<div class="szsrc">DART 코드 미등록</div></td><td>1 국내: 베트남 공장 생산 점안제 국내 허가</td><td><span class="rel comp">경쟁/비교</span></td></tr><tr><th><div class="cn">유한양행</div><div class="cm">한국, KOSPI 000100, 제약</div></th><td>국내 상위 제약사. 오송 제2생명과학단지 고형제 신공장 건설</td><td class="sz">미확인<div class="szsrc">DART 코드 미등록</div></td><td>1 국내: 고형제 7억정 증설</td><td><span class="rel cust">고객/잠재고객</span></td></tr><tr><th><div class="cn">마더스제약</div><div class="cm">한국, 비상장(코스닥 상장 추진), 제약</div></th><td>전문의약품 제약사. 12월 공모 진행</td><td class="sz">미확인<div class="szsrc">DART 코드 미등록</div></td><td>1 국내: IPO 수요예측</td><td><span class="rel cust">고객/잠재고객</span></td></tr><tr><th><div class="cn">WuXi AppTec</div><div class="cm">중국, 상하이/홍콩 상장, CRDMO</div></th><td>합성 신약 원료/완제 CRDMO. 미국 델라웨어 완제 공장 가동</td><td class="sz">미확인<div class="szsrc">회사 IR 미조회</div></td><td>4 글로벌: 미국 공장 가동</td><td><span class="rel comp">경쟁/비교</span></td></tr></table>
+    <div class="colegend"><span class="rel cust">고객/잠재고객</span><span class="rel comp">경쟁/비교대상</span><span class="rel pe">PE/투자자</span><span class="rel ref">참고</span>, 규모는 공시 원천(DART 사업/분기보고서 / SEC 10-K/10-Q / 회사 IR)에서만 수집. 원천 없으면 "비공개". 기사/증권사 수치 사용 안 함</div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-01</span></div>
+    <section class="long">
+    <div class="sh basic"><div class="n">9</div><h2>기본 개념</h2><small>금일 브리핑에 사용된 경영/금융 용어 · 선택</small></div>
+    <div class="basic-intro">A. 금일 용어 정리(정의, 주요 용례, 예시) → B. 심화(정의, 계산 예시 표, 동일 계열 개념 비교, 적용, 문제 - 정답은 버튼). 업계/기술 용어는 각 섹션 하단 각주.</div>
+    <h4 class="bh">A. 용어 정리 <small style="font-weight:500;color:var(--sub)">본문 용어 클릭 시 이동</small></h4>
+    <div class="bterms"><div class="bt" id="t-earn-out"><div class="k">어닝아웃 / 조건부 대가 <span>Earn-out / Contingent Consideration</span></div><div class="d">인수 대금 일부를 거래 후 실적 목표 달성 시에만 추가로 주는 조건. 오늘 Balchem이 Everwell에 2027 실적 연동 최대 $85M을 걸었다.</div><div class="u">▸ 매도자와 매수자의 가격 이견(밸류 갭)이 클 때</div><div class="ex">예: 확정 $725M + 목표 달성 시 $85M → 최대 $810M</div></div><div class="bt" id="t-credit-facility"><div class="k">신용약정 <span>Credit Facility</span></div><div class="d">은행(대주단)이 정해진 한도와 조건으로 돈을 빌려주기로 한 약정. 오늘 Balchem은 이를 개정해 인수 자금을 마련한다.</div><div class="u">▸ 기업 인수금융, 운전자본 조달</div><div class="ex">예: 한도 $1B 약정에 $400M 텀론 추가 → 총 차입 여력 확대(가정)</div></div><div class="bt" id="t-tla"><div class="k">텀론 A <span>Term Loan A</span></div><div class="d">은행이 인수하는 분할상환형 선순위 기간대출. 오늘 Balchem의 Everwell 인수 재원.</div><div class="u">▸ 상장 기업의 인수 자금</div><div class="ex">예: $400M, 5년, 매년 10% 상환이면 만기에 $200M 상환(가정)</div></div><div class="bt" id="t-trade-sale"><div class="k">트레이드 세일 <span>Trade Sale</span></div><div class="d">PE가 보유 회사를 같은 업종의 사업회사(전략적 매수자)에 파는 Exit. 오늘 RoundTable → Balchem.</div><div class="u">▸ PE Exit 경로 중 매각</div><div class="ex">예: SI가 시너지 반영해 EBITDA 15배, FI는 12배 제시(가정)</div></div><div class="bt" id="t-tender-offer"><div class="k">공개매수 <span>Tender Offer</span></div><div class="d">정해진 가격/기간에 전 주주에게서 주식을 사겠다고 공개 제안. 오늘 삼성바이오의 폴리펩타이드 인수.</div><div class="u">▸ 상장사 경영권 인수, 상장폐지</div><div class="ex">예: 대상 1,000만주 중 979.8만주 응모 = 97.98%</div></div><div class="bt" id="t-scheme"><div class="k">스킴 오브 어레인지먼트 <span>Scheme of Arrangement</span></div><div class="d">주총 특별결의와 법원 인가로 지분 100%를 한 번에 넘기는 영연방식 인수 절차. 오늘 Merck KGaA의 Silence 인수 방식.</div><div class="u">▸ 영국/홍콩/케이맨 법인 인수</div><div class="ex">예: 출석 주식 75% 찬성 + 법원 인가 → 반대 주주 포함 100% 이전</div></div><div class="bt" id="t-transaction-bonus"><div class="k">거래 보너스 <span>Transaction Bonus</span></div><div class="d">매각 종결 시 핵심 임직원에게 주는 일회성 현금 보너스. 오늘 Silence가 3명에게 $4.2M 배정.</div><div class="u">▸ 매각 기간 인력 리텐션</div><div class="ex">예: EV 5,000억 매각에 경영진 보너스 25억(0.5%, 가정)</div></div><div class="bt" id="t-ev"><div class="k">기업가치 <span>Enterprise Value (EV)</span></div><div class="d">시가총액(지분가치) + 순차입금. 오늘 Innophos 사업부 매각가가 EV $200M으로 표시.</div><div class="u">▸ 인수가격, 멀티플 산정</div><div class="ex">예: 지분가치 3,000억 + 순차입금 1,000억 = EV 4,000억</div></div><div class="bt" id="t-carve-out"><div class="k">카브아웃 <span>Carve-out</span></div><div class="d">기업이 사업부 하나를 떼어 파는 것. 오늘 Innophos가 영양원료 사업부를 Balchem에 매각.</div><div class="u">▸ 대기업 비핵심 사업 정리, CDMO 공장 매물</div><div class="ex">예: 본사 매출 1조 중 1,500억 사업부 분리 매각(가정)</div></div><div class="bt" id="t-multiple"><div class="k">멀티플 <span>EV/EBITDA Multiple</span></div><div class="d">기업가치가 EBITDA의 몇 배인지. 오늘 Balchem은 두 건 합산 약 15.4배라고 밝혔다.</div><div class="u">▸ 딜 가격 비교의 기본 잣대</div><div class="ex">예: EV 925 ÷ EBITDA 60 = 15.4배</div></div><div class="bt" id="t-bookbuilding"><div class="k">수요예측 <span>Book Building</span></div><div class="d">IPO 공모가를 정하려고 기관 수요(가격/수량)를 모으는 절차. 오늘 마더스제약, 이노보테라퓨틱스 일정.</div><div class="u">▸ IPO 공모가 확정</div><div class="ex">예: 밴드 1만~1.2만원, 기관 80%가 상단 이상 제시 → 1.2만원 확정(가정)</div></div><div class="bt" id="t-small-merger"><div class="k">소규모 합병 <span>Small-scale Merger</span></div><div class="d">합병 신주가 발행주식의 10% 이하면 주총 대신 이사회 결의로 하는 합병. 오늘 HLB바이오스텝(신주 3.52%).</div><div class="u">▸ 자회사 흡수, 그룹 구조 정리</div><div class="ex">예: 발행주식 1,000만주 회사가 신주 35만주 발행 → 3.5%로 해당</div></div></div>
+    <h4 class="bh">B. 심화</h4>
+<div class="concepts"><div class="concept">
+      <div class="ch"><div><b>어닝아웃<span>Earn-out (Contingent Consideration)</span></b><div class="quote">"plus up to $85 million in contingent consideration based on Everwell's 2027 performance" <em>- Balchem 보도자료, 2026-11-30</em></div></div><span class="time">약 15분</span></div>
+      <div class="cb">
+        <div class="col"><h5>① 정의</h5><p>인수 대금을 "지금 확정해서 주는 돈"과 "거래 후 목표 실적을 달성해야 주는 돈"으로 나누는 조건. 매도자는 미래 성장을 가격에 반영받고, 매수자는 성장이 안 나오면 덜 낸다.</p><h5>계산식</h5><div class="formula">총대가 = 확정 대금 + Σ(조건 충족 시 추가 지급액)</div><h5>오늘 수치로</h5><div class="calc">Everwell: 확정 $725M + 최대 $85M = 최대 $810M. 조건부 비중 85 ÷ 810 = 10.5%(계산치)</div></div>
+        <div class="col"><h5>③ 많이 쓰는 곳, 당사 적용</h5><ul class="uses"><li>맥쿼리 Exit: SI 매수자가 "확정 + 어닝아웃"을 제시할 때 확정분 비중과 측정 지표를 먼저 협상</li><li>볼트온 인수(매수자 입장): 소형 주사제 CDMO의 증설 효과를 어닝아웃으로 지급해 과지급 방지</li><li>입찰 비교: 헤드라인이 아닌 기대 현재가치(①-1의 ⑧)로 제안 비교</li></ul></div>
+        <div class="example"><h5>①-1 계산 예시: Everwell형 어닝아웃 기대값 산정 (선형 지급 구간 가정)</h5><div class="exnote">Balchem은 구체적 목표치를 공개하지 않았으므로 하한/상한 EBITDA와 확률은 전부 가정. 설명용 단순화 모델.</div>
+          <table><tr><th>단계</th><th>입력값(가정)</th><th>계산</th><th>결과</th><th>설명</th></tr><tr><td class="st">① 확정 대금</td><td>$725M</td><td class="f">종결 시 현금</td><td class="r">$725M</td><td>실적과 무관하게 받는 몫</td></tr><tr><td class="st">② 조건 설정</td><td>하한 EBITDA $40M, 상한 $50M, 최대 $85M</td><td class="f">하한~상한 사이 선형</td><td class="r">-</td><td>하한 미만 0, 상한 이상 전액(가정)</td></tr><tr><td class="st">③ 시나리오 A</td><td>2027 EBITDA $38M</td><td class="f">38 < 40</td><td class="r">$0</td><td>목표 미달</td></tr><tr><td class="st">④ 시나리오 B</td><td>2027 EBITDA $45M</td><td class="f">(45-40)÷(50-40)×85</td><td class="r">$42.5M</td><td>구간 중간</td></tr><tr><td class="st">⑤ 시나리오 C</td><td>2027 EBITDA $52M</td><td class="f">52 ≥ 50 → 상한</td><td class="r">$85M</td><td>전액 지급</td></tr><tr><td class="st">⑥ 확률 가중</td><td>A 30% / B 40% / C 30%</td><td class="f">0×0.3+42.5×0.4+85×0.3</td><td class="r">$42.5M</td><td>기대 지급액</td></tr><tr><td class="st">⑦ 현재가치</td><td>할인율 10%, 1.5년 후 지급</td><td class="f">42.5 ÷ 1.1^1.5</td><td class="r">$36.8M</td><td>늦게 받는 시간가치 + 매수자 신용</td></tr><tr class="total"><td class="st">⑧ 매도자 기대 총대가</td><td>①+⑦</td><td class="f">725 + 36.8</td><td class="r">$761.8M</td><td>헤드라인 $810M보다 약 $48M 낮음</td></tr></table><div class="inputs"><b>당사에 적용할 때 바꿔 넣을 입력값</b><ul><li>당사 기준 EBITDA 하한/상한(예: 2027년 사업계획의 90%/110%)</li><li>측정 연도와 EBITDA 정의(일회성, 매수자 통합비용 제외 여부)</li><li>할인율 = 매수자 신용도 + 지급 시점</li></ul></div></div>
+        <div class="fam"><h5>② 개념 맵: 인수 대가 지급 구조</h5>
+          <table><tr><th>지표</th><th>공식</th><th>언제 쓰나</th><th>한계</th></tr><tr><th>어닝아웃</th><td class="f">확정 + 실적 연동 추가분</td><td>비상장 매각, 밸류 갭 클 때</td><td class="lim">측정 지표 분쟁, 매수자 통제하 실적</td></tr><tr><th>CVR</th><td class="f">상장사 주주에게 조건부 권리 배분</td><td>상장사 인수</td><td class="lim">양도 불가, 달성 불확실</td></tr><tr><th>이연 지급 대가</th><td class="f">정해진 날 확정액 지급</td><td>현금 부담 분산</td><td class="lim">매수자 신용위험</td></tr><tr><th>에스크로</th><td class="f">대금 일부를 제3자 예치</td><td>진술/보장 위반 대비</td><td class="lim">회수 지연</td></tr><tr><th>롤오버 지분</th><td class="f">지분 일부를 새 구조에 재투자</td><td>PE 세컨더리, 경영진 잔류</td><td class="lim">유동성 없음, 다음 Exit 의존</td></tr></table></div>
+        <div class="quiz"><h5>④ 개념 확인 (기초 → 응용 → 당사 적용), 풀어본 뒤 정답 확인</h5><div class="q"><b>Q1.</b> ①-1 표에서 2027 EBITDA가 $48M이면 어닝아웃 지급액은?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">(48-40)÷(50-40)×85 = <b>$68M</b>. 총대가 $725M + $68M = $793M.</div></details></div><div class="q"><b>Q2.</b> A안: 확정 $760M(어닝아웃 없음), B안: Everwell형(①-1 기대 현재가치 $761.8M). 매도자는 무엇을 택할까?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">기대값은 비슷($760M vs $761.8M)하지만 B안은 실적/측정/매수자 신용 위험을 매도자가 짐. 위험 회피적 매도자(펀드 만기 임박 PE)는 <b>A안</b>. 실적 자신이 크고 상한 달성 확률이 높다고 보면 B안.</div></details></div><div class="q"><b>Q3.</b> 당사 가정: 확정 4,000억 + 최대 600억, 2027 EBITDA 하한 450억 상한 550억(선형), 당사 예상 500억, 할인율 8%로 1년 후 지급. 기대 총대가는?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">지급액 (500-450)÷(550-450)×600 = 300억. 현재가치 300 ÷ 1.08 = 277.8억. 총 <b>약 4,277.8억</b>(가정).</div></details></div></div><div class="quiz q2"><h5>⑤ 실무 적용 (당사 업무 상황에서 이 개념을 쓰는 법), 모범답안 + 체크포인트</h5><div class="q"><b>P1.</b> 맥쿼리 Exit에서 SI 매수자가 확정 4,000억 + 2027 EBITDA 연동 최대 600억을 제안했다(가정). 매도자 측 전략기획팀이 먼저 확인할 것은?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">모범답안: EBITDA 정의와 측정 주체, 매수자 통합 후 당사 실적이 분리 측정되는지. 체크포인트: ① 매수자의 단가/물량 조정권 제한 ② 일회성 비용(통합비) 제외 조항 ③ 지급 보증 또는 에스크로 여부</div></details></div><div class="q"><b>P2.</b> 당사가 동결건조 라인을 증설 중인 소형 주사제 CDMO를 인수(가정)한다. 매도자는 증설 완료 후 가동률 기준 가격을 원한다. 어떻게 설계?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">모범답안: 현재 실적 기준 확정 대금 + 증설 라인 램프업 후 EBITDA(또는 가동률) 연동 어닝아웃. 체크포인트: ① 측정 시점은 램프업 완료(1~2년) 이후 ② 당사가 수주 배정을 통제하므로 분쟁 방지 위해 객관 지표(외부 고객 매출) 사용 ③ 상한 설정</div></details></div><div class="q"><b>P3.</b> 고객사가 신제품 수탁 단가를 깎으며 "판매가 잘 되면 물량으로 보상"을 제안했다(가정). 어닝아웃 개념으로 어떻게 대응?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">모범답안: 물량 구간별 단가(볼륨 티어) 또는 판매 목표 달성 시 단가 환급 축소 등 조건부 보상을 계약서에 명시. 체크포인트: ① 최소 구매 물량(Take-or-pay) ② 측정 데이터(고객 판매량) 접근권 ③ 기간과 상한</div></details></div></div>
+      </div></div></div>
+  </section>
+  <details class="glossary-add"><summary>■ 오늘 추가된 용어 (glossary.md 누적 형식, 생성 작업이 자동 반영)</summary>
+<pre>### 2026-12-01
+| 용어 | 풀이 | 당사 관점 |
+|---|---|---|
+| 텀론 A(Term Loan A (TLA)) | 은행이 주로 인수하는 선순위 기간대출. 만기 동안 원금을 나눠 갚고(분할상환) 금리가 낮다. 기관투자자가 사고 만기에 대부분 갚는 Term Loan B(TLB)와 구분된다. | 상장 SI 매수자는 TLA로 싸게 조달 → PE 매수자(TLB, 사모대출)보다 가격 여력이 생길 수 있음. 당사 볼트온 재원 비교 기준 |
+| 합산 멀티플(Blended Multiple) | 여러 건 인수를 묶어 합계 가격을 합계 EBITDA로 나눈 배수. 개별 건 배수가 높아도 싼 건과 섞으면 낮아 보인다. | 매수자가 "합산 몇 배"로 설명하면 개별 건 배수를 따로 역산해 비교 딜 DB에 넣어야 함 |
+| 거래 보너스(Transaction Bonus (Change-in-Control Bonus)) | 회사 매각이 종결되면 핵심 임직원에게 주는 일회성 현금 보너스. 보통 종결 시점 재직을 조건으로 해 매각 과정의 이탈을 막는다. 비용은 매도자가 사실상 부담한다. | 맥쿼리 Exit 시 핵심 인력 리텐션 설계 항목. 매수자 실사에서 종결 비용(Transaction Cost)으로 차감 |
+| 응모율(Tender Acceptance Rate) | 공개매수 대상 주식 중 실제로 응모한 주식의 비율. 최소 응모 조건을 넘었는지, 스퀴즈아웃 가능 비율에 닿았는지를 보여준다. | 상장사 인수 시 응모율이 100% 확보까지 남은 비용/기간을 결정 |
+</pre></details>
+  <div class="ft">※ 요약/링크만 제공, 원문 복사 없음. <b>계산치</b>=기사 수치로 작성자가 산출, <b>추정/보도 기준</b>=미확인. 더벨/인베스트조선/마켓인사이트/링크드인은 사용자 수동 입력분만 반영. 별지(주간 글로벌 트렌드)는 월요일에만 포함.</div>
+</div>
+<div class="fab ret" id="retbtn" onclick="goBack()">↩ 원문으로</div><div class="fab top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ 맨 위</div>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest('a.kw');if(!a)return;sessionStorage.setItem('retY',String(window.scrollY));document.getElementById('retbtn').style.display='block';});
+function goBack(){var y=sessionStorage.getItem('retY');if(y!==null){history.replaceState(null,'',location.pathname);window.scrollTo({top:parseInt(y,10),behavior:'smooth'});}document.getElementById('retbtn').style.display='none';}
+</script>
+</body></html>
