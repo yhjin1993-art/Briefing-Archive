@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta name="robots" content="noindex,nofollow"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>전략기획팀 Daily Briefing | 2026-12-10</title>
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
+:root{
+  --ink:#111827; --sub:#6b7280; --line:#e5e7eb; --bg:#fff; --soft:#f9fafb;
+  --navy:#0f3b66; --navy-soft:#e8f0f8;
+  --c1:#1d4ed8; --c1s:#e8eefc;   /* PE/Deal (섹션 2) */
+  --c2:#0f766e; --c2s:#e3f3f1;   /* 국내 (섹션 1) */
+  --c3:#6d28d9; --c3s:#efe9fb;   /* 리포트 (섹션 3) */
+  --c4:#b45309; --c4s:#fdf1e0;   /* 글로벌 (섹션 4) */
+  --hl:#fff3b0; --warn:#92400e; --warn-soft:#fef3c7;
+}
+*{box-sizing:border-box}
+.nb{white-space:nowrap}
+html,body{margin:0;background:#eef0f3;color:var(--ink);
+  font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:10.5pt;line-height:1.5;letter-spacing:-0.01em;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit;text-decoration:none;border-bottom:1px solid #cbd5e1}
+a:hover{border-color:var(--navy)}
+.page{background:var(--bg);width:210mm;margin:14px auto;padding:12mm 14mm 12mm;position:relative}
+.page section+section{margin-top:22px;padding-top:16px;border-top:2px solid var(--line)}
+.mini{display:flex;justify-content:space-between;font-size:8pt;color:var(--sub);border-bottom:1px solid var(--line);padding-bottom:4px;margin-bottom:12px}
+.mini b{color:var(--ink)}
+
+/* 헤더 */
+.hd{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:12px}
+.hd h1{margin:0;font-size:20pt;font-weight:800;letter-spacing:-0.03em}
+.hd .sub{font-size:9pt;color:var(--sub);margin-top:2px}
+.hd .date{text-align:right}
+.hd .date b{display:block;font-size:16pt;font-weight:800}
+.hd .date span{font-size:9pt;color:var(--sub)}
+.note{font-size:8.5pt;color:var(--warn);background:var(--warn-soft);padding:5px 10px;border-radius:6px;margin-bottom:12px}
+
+/* 오늘 한눈에 - 누가 → 누구를 → 어떻게 */
+.headlines{border:1.5px solid var(--ink);border-radius:10px;padding:8px 12px 6px;margin-bottom:16px}
+.hl-title{font-size:8.5pt;font-weight:800;color:var(--sub);letter-spacing:.02em;margin-bottom:4px}
+.hl{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:6px 0;border-top:1px solid var(--line)}
+.hl:first-of-type{border-top:none}
+.hl-main{font-size:11.5pt;font-weight:800;letter-spacing:-0.02em;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.hl-main .act{font-size:9pt;font-weight:700;color:#fff;background:var(--navy);padding:1px 7px;border-radius:4px}
+.hl.s1 .act{background:var(--c1)} .hl.s2 .act{background:var(--c2)} .hl.s4 .act{background:var(--c4)} .hl.s3 .act{background:var(--c3)}
+.hl-cond{font-size:9.5pt;font-weight:700;color:var(--navy);white-space:nowrap;text-align:right}
+.hl-mean{grid-column:1/-1;font-size:9.5pt;color:#374151;text-wrap:pretty}
+/* 경영/금융 용어 표시 */
+.kw{border-bottom:1.5px dotted var(--navy);cursor:pointer;padding-bottom:0;white-space:nowrap;color:var(--navy);font-weight:600}
+.kw:hover{background:var(--navy-soft)}
+.bt:target{border-color:var(--navy);box-shadow:0 0 0 3px var(--navy-soft);background:#fffdf0}
+.fab{position:fixed;right:18px;z-index:50;background:var(--navy);color:#fff;font-size:9.5pt;font-weight:700;padding:8px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.18);cursor:pointer;user-select:none}
+.fab.top{bottom:18px}
+.fab.ret{bottom:60px;display:none;background:#b45309}
+sup.fn{white-space:nowrap}
+/* 각주 */
+sup.fn{font-size:7pt;color:var(--navy);font-weight:800;margin-left:1px}
+.footnotes{margin:6px 0 0;padding:6px 10px 6px 24px;background:var(--soft);border-radius:6px;font-size:8.5pt;color:#4b5563}
+.footnotes li{margin:1px 0}
+.footnotes b{color:var(--ink)}
+
+/* 한눈에 보기 */
+.glance{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.tile{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.tile .k{font-size:8pt;color:var(--sub);font-weight:600;letter-spacing:0}
+.tile .v{font-size:15pt;font-weight:800;letter-spacing:-0.03em;line-height:1.15;margin:2px 0}
+.tile .d{font-size:8pt;color:var(--sub)}
+
+/* 섹션 */
+section{margin-bottom:16px}
+.sh{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.sh .n{width:22px;height:22px;border-radius:6px;color:#fff;font-weight:800;font-size:10pt;display:flex;align-items:center;justify-content:center}
+.sh h2{margin:0;font-size:12.5pt;font-weight:800;letter-spacing:-0.02em}
+.sh small{font-size:8.5pt;color:var(--sub);font-weight:500;margin-left:2px}
+.s1 .n{background:var(--c1)} .s2 .n{background:var(--c2)} .s3 .n{background:var(--c3)} .s4 .n{background:var(--c4)}
+.s1 .tag{background:var(--c1s);color:var(--c1)} .s2 .tag{background:var(--c2s);color:var(--c2)}
+.s3 .tag{background:var(--c3s);color:var(--c3)} .s4 .tag{background:var(--c4s);color:var(--c4)}
+
+/* 기사 카드 */
+.item{display:grid;grid-template-columns:62px 1fr;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:none}
+.tag{font-size:8pt;font-weight:700;padding:3px 0;border-radius:5px;text-align:center;height:fit-content;letter-spacing:0}
+.tag.manual{background:var(--warn-soft);color:var(--warn)}
+.tag.ref{background:#f3f4f6;color:#6b7280}
+.item .t{font-size:11pt;font-weight:700;line-height:1.35;margin-bottom:3px;letter-spacing:-0.02em;text-wrap:balance}
+.item ul{margin:0 0 4px;padding-left:14px;color:#374151}
+.item li{margin:1px 0;text-wrap:pretty}
+.arr{color:var(--navy);font-weight:800}
+.item .src{font-size:8.5pt;color:var(--sub)}
+.item .src a{border:none;color:var(--navy)}
+.num{background:var(--hl);padding:0 3px;border-radius:3px;font-weight:700;color:var(--ink)}
+.empty{font-size:9pt;color:var(--sub);background:var(--soft);padding:6px 10px;border-radius:6px}
+
+/* 오늘의 딜 */
+.deal{border:1.5px solid var(--navy);border-radius:10px;overflow:hidden}
+.deal .dh{background:var(--navy);color:#fff;padding:8px 12px;font-weight:800;font-size:12pt;letter-spacing:-0.02em}
+.deal .dh small{display:block;font-weight:500;font-size:8.5pt;opacity:.85;margin-top:1px}
+.deal .db{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.deal .facts{padding:10px 12px;border-right:1px solid var(--line)}
+.deal .facts dl{margin:0;display:grid;grid-template-columns:52px 1fr;gap:3px 8px}
+.deal .facts dt{font-weight:800;color:var(--navy);font-size:9.5pt}
+.deal .facts dd{margin:0;font-size:9.5pt}
+.deal .flow{padding:10px 12px;background:var(--soft)}
+.deal .flow h4{margin:0 0 6px;font-size:9pt;color:var(--sub);font-weight:700}
+.node{background:#fff;border:1.5px solid var(--navy);border-radius:7px;padding:5px 8px;font-size:9pt;font-weight:700;text-align:center}
+.node small{display:block;font-weight:500;color:var(--sub);font-size:8pt}
+.arrow{display:flex;align-items:center;gap:6px;margin:4px 0 4px 18px;font-size:8.5pt;color:#374151}
+.arrow i{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:8px solid var(--navy)}
+.arrow b{color:var(--navy)}
+.steps{margin:8px 0 0;padding-left:16px;font-size:9pt}
+.steps li{margin:2px 0}
+.deal .point{grid-column:1/-1;background:var(--navy-soft);padding:8px 12px;font-size:9.5pt;border-top:1px solid var(--line)}
+.deal .point b{color:var(--navy)}
+.deal .src{grid-column:1/-1;font-size:8.5pt;color:var(--sub);padding:4px 12px 8px}
+
+/* 용어 */
+.terms{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.term{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.term .k{font-weight:800;font-size:10.5pt;letter-spacing:-0.02em}
+.term .k span{font-weight:500;color:var(--sub);font-size:9pt}
+.term .d{font-size:9.5pt;color:#374151;margin-top:2px}
+.term .ex{font-size:9pt;color:var(--navy);margin-top:3px;background:#fff;border-left:3px solid var(--navy);padding:2px 6px}
+
+/* 시사점 */
+.insight{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;border-left:4px solid var(--navy);background:var(--navy-soft);padding:10px 12px;border-radius:0 8px 8px 0}
+.insight .link{font-size:8.5pt;font-weight:800;color:var(--navy);white-space:nowrap;padding-top:2px}
+.insight .link em{display:block;font-style:normal;font-weight:500;color:var(--sub)}
+.insight ol{margin:0;padding-left:16px}
+.insight li{margin:2px 0}
+
+.refband{font-size:8.5pt;font-weight:700;color:#6b7280;background:#f3f4f6;border-radius:6px;padding:4px 10px;margin-bottom:12px;letter-spacing:.02em}
+/* 오늘 등장한 회사 */
+.cotab{border-collapse:collapse;width:100%;font-size:9pt;table-layout:fixed}
+.cotab col.c1{width:17%}.cotab col.c2{width:37%}.cotab col.c3{width:15%}.cotab col.c4{width:16%}.cotab col.c5{width:15%}
+.cotab th,.cotab td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.cotab tr:first-child th{background:var(--soft);color:var(--sub);font-size:8.5pt;font-weight:700}
+.cotab th .cn{font-weight:800;font-size:10pt;letter-spacing:-0.02em}
+.cotab th .cm{font-weight:500;color:var(--sub);font-size:8pt;margin-top:1px}
+.cotab td.sz{color:#374151}
+.cotab .szsrc{font-size:7.5pt;color:var(--sub);margin-top:2px}
+.cotab .szsrc.ok{color:var(--c2)}
+.rel{display:inline-block;font-size:8pt;font-weight:700;padding:2px 7px;border-radius:999px}
+.rel.cust{background:var(--c2s);color:var(--c2)} .rel.comp{background:var(--c4s);color:var(--c4)} .rel.pe{background:var(--c1s);color:var(--c1)} .rel.ref{background:#f3f4f6;color:#6b7280}
+.colegend{font-size:8pt;color:var(--sub);margin-top:6px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+
+/* 기본 개념 - 용어 정리 */
+.bh{margin:10px 0 6px;font-size:10pt;color:#4b5563;font-weight:800}
+.bterms{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.bt{background:#fff;border:1px solid var(--line);border-radius:7px;padding:6px 9px}
+.bt .k{font-weight:800;font-size:10pt;letter-spacing:-0.02em}
+.bt .k span{font-weight:500;color:var(--sub);font-size:8.5pt}
+.bt .d{font-size:9pt;color:#374151;margin-top:1px;text-wrap:pretty}
+.bt .u{font-size:8.5pt;color:var(--navy);margin-top:2px}
+.bt .ex{font-size:8.5pt;color:#374151;margin-top:2px;background:var(--soft);padding:2px 6px;border-radius:4px}
+
+/* 경영 기초 - 의도적으로 톤 다운(회색) */
+.sh.basic .n{background:#9ca3af}
+.sh.basic h2{color:#4b5563;font-weight:700}
+.sh.basic .skip{margin-left:auto;font-size:8pt;color:#6b7280;border:1px solid #d1d5db;border-radius:999px;padding:1px 8px}
+.basic-intro{font-size:9pt;color:#6b7280;margin:-2px 0 8px;padding-left:30px}
+.concept{border-color:#e5e7eb;background:#fcfcfd}
+.concept .ch{background:#f3f4f6}
+.concept .ch b{color:#374151}
+.concept h5{color:#4b5563}
+.concept .fam tr:first-child th{background:#f3f4f6;color:#4b5563}
+/* 오늘의 개념 */
+.concepts{display:grid;grid-template-columns:1fr;gap:10px}
+.concept{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.concept .ch{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--soft);padding:8px 12px;border-bottom:1px solid var(--line)}
+.concept .time{flex:none;font-size:8.5pt;color:#6b7280;border:1px solid #d1d5db;border-radius:999px;padding:2px 9px}
+.concept .quote{font-size:8.5pt;color:#4b5563;margin-top:2px;font-style:italic}
+.concept .quote em{color:var(--sub);font-style:normal}
+.concept .quiz summary{list-style:none;cursor:pointer;display:inline-block;margin-top:3px}
+.concept .quiz summary::-webkit-details-marker{display:none}
+.concept .btn{font-size:8.5pt;font-weight:700;color:#fff;background:#4b5563;border-radius:999px;padding:3px 11px}
+.concept details[open] .btn{background:#9ca3af}
+.concept .ch b{font-size:11.5pt;letter-spacing:-0.02em}
+.concept .ch b span{font-weight:500;color:var(--sub);font-size:9pt;margin-left:4px}
+.concept .cb{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.concept .col{padding:8px 12px;font-size:9.5pt}
+.concept .col+.col{border-left:1px solid var(--line)}
+.concept h5{margin:0 0 2px;font-size:8.5pt;color:var(--navy);font-weight:800;letter-spacing:0}
+.concept p{margin:0 0 6px}
+.concept .formula{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:9pt;background:#f3f4f6;padding:4px 8px;border-radius:5px;margin:2px 0 6px;display:inline-block}
+.concept .calc{background:var(--hl);padding:4px 8px;border-radius:5px;margin:2px 0 6px;font-size:9pt}
+.concept .uses{margin:0;padding-left:14px}
+.concept .fam{grid-column:1/-1;border-top:1px solid var(--line);padding:8px 12px}
+.concept .fam table{border-collapse:collapse;width:100%;font-size:9pt}
+.concept .fam th,.concept .fam td{border:1px solid var(--line);padding:4px 7px;text-align:left;vertical-align:top}
+.concept .fam tr:first-child th{background:var(--navy-soft);color:var(--navy);font-size:8.5pt}
+.concept .fam th{background:var(--soft);white-space:nowrap;font-weight:800}
+.concept .fam td.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:8.5pt;white-space:nowrap}
+.concept .fam td.lim{color:var(--sub)}
+/* ①-1 계산 예시 (Worked Example) */
+.concept .example{grid-column:1/-1;border-top:1px solid var(--line);padding:8px 12px;background:#f7fbf9}
+.concept .example h5{color:var(--c2)}
+.concept .example .exnote{font-size:8.5pt;color:var(--sub);margin:0 0 4px}
+.concept .example table{border-collapse:collapse;width:100%;font-size:9pt}
+.concept .example th,.concept .example td{border:1px solid var(--line);padding:4px 7px;text-align:left;vertical-align:top}
+.concept .example tr:first-child th{background:var(--c2s);color:var(--c2);font-size:8.5pt;white-space:nowrap}
+.concept .example td.st{font-weight:800;white-space:nowrap}
+.concept .example td.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:8.5pt}
+.concept .example td.r{font-weight:800;color:var(--navy);white-space:nowrap;background:#fff}
+.concept .example tr.total td{background:var(--hl)}
+.concept .example .inputs{margin:6px 0 0;padding:5px 8px;background:#fff;border:1px dashed #cbd5e1;border-radius:5px;font-size:9pt}
+.concept .example .inputs b{color:var(--c2)}
+.concept .example .inputs ul{margin:2px 0 0;padding-left:14px}
+.concept .quiz{grid-column:1/-1;border-top:1px dashed var(--line);padding:7px 12px;font-size:9.5pt;background:#fffdf5}
+.concept .quiz.q2{background:#f4f8fb}
+.concept .quiz.q2 b{color:var(--acc,#1f5f8b)}
+.concept .quiz .q{margin:4px 0 8px}
+.concept .quiz b{color:var(--warn)}
+.concept .quiz details{margin-top:3px}
+.concept .quiz .ans{margin-top:3px;padding:5px 8px;background:#fff;border:1px solid var(--line);border-radius:5px}
+
+/* 용어집 복붙 */
+.glossary-add{margin-top:14px;padding:8px 10px;background:#fafafa;border:1px dashed #d1d5db;border-radius:6px}
+.glossary-add summary{font-size:8.5pt;color:var(--sub);cursor:pointer;font-weight:600}
+.glossary-add pre{margin-top:6px}
+.glossary-add pre{margin:0;white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:7.5pt;color:#4b5563;line-height:1.35}
+.ft{margin-top:12px;padding-top:6px;border-top:1px solid var(--line);font-size:8pt;color:var(--sub)}
+
+/* 별지 */
+.theme{padding:8px 0;border-top:1px solid var(--line)}
+.theme .t{font-weight:800;font-size:11pt}
+.theme .ours{margin-top:3px;font-size:9.5pt;background:var(--navy-soft);padding:4px 8px;border-radius:5px}
+
+@media print{
+  details{display:block} details summary{list-style:none} details pre{display:block}
+  html,body{background:#fff;font-size:9.5pt;line-height:1.4}
+  .page{width:auto;min-height:auto;margin:0;padding:0 6mm;break-before:page}
+  .page:first-child{break-before:auto}
+  section{margin-bottom:12px}
+  .item,.deal,.term,.insight,.tile,.glossary-add,.concept,.bt,.hl,.cotab tr,.concept .example tr{break-inside:avoid}
+  section{break-inside:avoid}  /* 섹션이 한 페이지에 안 들어가면 통째로 다음 페이지. 8·9처럼 한 페이지 넘는 섹션만 내부 분할 */
+  section.co,section.long{break-inside:auto}
+  .sh,.bh,.hl-title,.cotab tr:first-child{break-after:avoid}
+  .headlines{break-inside:avoid}
+  .cotab{font-size:8.5pt} .cotab th,.cotab td{padding:4px 6px}
+  .colegend{break-before:avoid}
+  .concept .quiz details{display:block} .concept .quiz summary{display:none} .concept .quiz .ans{display:block}
+  .concept .btn{display:none}
+  .fab{display:none!important}
+  .kw{color:inherit;font-weight:inherit}
+  a{border:none}
+}
+</style></head><body><!--bnav--><style>.bnav{position:sticky;top:0;z-index:50;display:flex;gap:4px;align-items:center;flex-wrap:wrap;padding:8px 12px;background:#fff;border-bottom:1px solid #e5e7eb;font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:13px}.bnav a{padding:5px 12px;border-radius:999px;border:none!important;box-shadow:none!important;background:none;text-decoration:none;color:#374151;font-weight:700}.bnav a:hover{background:#f3f4f6}.bnav a.on{background:#0f3b66!important;color:#fff!important}.bnav .home{color:#111827;font-weight:800;margin-right:6px}.bnav .sp{flex:1}.bnav .td{color:#0f3b66}.bnav form{margin:0 4px 0 8px}.bnav input{font:inherit;font-size:13px;width:220px;max-width:46vw;padding:6px 12px;border:1px solid #d1d5db;border-radius:999px;background:#f9fafb;color:#111827;outline:none}.bnav input:focus{border-color:#0f3b66;background:#fff}@media print{.bnav{display:none!important}}</style><nav class="bnav"><a class="home" href="../../">Briefing Archive</a><a class="on" href="../../#daily">일간</a><a class="" href="../../#weekly">주간</a><a class="" href="../../#monthly">월간</a><a class="" href="../../#quarterly">분기</a><a class="" href="../../#annual">연간</a><a class="" href="../../glossary.html">용어집</a><form action="../../search.html" method="get"><input name="q" type="search" placeholder="지난 브리핑 검색" autocomplete="off"></form><span class="sp"></span><a class="td" href="../../latest/">오늘 브리핑</a></nav><!--/bnav-->
+<div class="page">
+  <div class="hd">
+    <div><h1>전략기획팀 Daily Briefing</h1><div class="sub">수집 범위: 최근 24시간, 전략기획팀</div></div>
+    <div class="date"><b>2026-12-10</b><span>목요일</span></div>
+  </div>
+<div class="note">수집 창 2026-12-09 06:30 ~ 2026-12-10 06:30 KST(24시간). 국내 4건, PE/Deal 2건만 창 안에서 확인. 리포트(최근 1~2주)와 글로벌(케미컬 CDMO/제네릭/주사제/화장품/건기식) 신규 건은 이번 실행에서 발행일/본문 확인이 안 돼 "해당 없음". 언급 기업 규모: OpenDART 호출 권한 미응답으로 금일 재조회 못함(삼성바이오로직스만 이전 실행 DART 조회값), 나머지는 corp_code 미등록/비상장으로 "미조회" 또는 "비공개".</div>
+<div class="headlines"><div class="hl-title">오늘 한눈에</div><div class="hl s1"><div class="hl-main"><b>KL앤파트너스</b><span class="act">매각 본입찰 예정</span><b>맘스터치</b></div><div class="hl-cond">EV 1조 안팎(보도 기준)</div><div class="hl-mean">PE가 리캡 3번으로 현금을 먼저 빼고 마지막에 회사를 파는 전형적인 Exit 순서. 이달 본입찰.</div></div><div class="hl s2"><div class="hl-main"><b>코오롱</b><span class="act">3자배정 전량 인수</span><b>코오롱티슈진</b></div><div class="hl-cond">1,000억</div><div class="hl-mean">3상 실패 직후 대주주가 할인 없이 증자 대금 전부를 대는 구조. 추가 3상 준비 자금.</div></div><div class="hl s2"><div class="hl-main"><b>KB증권</b><span class="act">목표가 하향</span><b>삼성바이오로직스</b></div><div class="hl-cond">189만 → 180만원</div><div class="hl-mean">2.67조 유상증자 희석과 6공장 착공 지연을 반영. 폴리펩타이드 공개매수 응모 약 98%.</div></div><div class="hl s1"><div class="hl-main"><b>한앤컴퍼니</b><span class="act">올해 회수</span><b>대한항공C&D 등 4건+</b></div><div class="hl-cond">약 4조(보도 기준)</div><div class="hl-mean">회수 가뭄 속 대형 PE의 매각 실적. 매수자 대부분이 전략적 <span class="nb">매수자(SI)</span>.</div></div></div>
+  <section class="s2">
+    <div class="sh"><div class="n">1</div><h2>국내 제약, 바이오</h2><small>경쟁사, 고객사, 약가, DART 공시</small></div>
+    <div class="item"><div class="tag ">증자</div><div>
+      <div class="t">코오롱티슈진, 코오롱 대상 1,000억 3자배정</div><ul><li>이사회가 신주 229만주를 주당 43,655원에 발행하는 <a class="kw" href="#t-3pa" title="특정인에게 신주를 배정하는 증자 - 클릭하면 기본 개념으로 이동">제3자배정 유상증자</a>를 결의했고 ㈜코오롱이 <span class="num">1,000억</span> 전량을 인수한다.</li><li><a class="kw" href="#t-refprice" title="발행가 산정의 기준이 되는 주가 - 클릭하면 기본 개념으로 이동">기준주가</a> 대비 할인 없이 발행하고, 신주는 1년 <a class="kw" href="#t-lockup" title="일정 기간 매도 금지 - 클릭하면 기본 개념으로 이동">보호예수</a>, 발행주식은 13.5% 늘어난다.</li><li>자금은 <span class="nb">TG-C(인보사)<sup class="fn">1</sup></span> 추가 3상 준비에 쓰이며 2027년 약 750억 집행 계획<br><span class="arr">→</span> 3상 실패 직후 대주주가 위험을 떠안는 구조, 코오롱은 3월에도 600억 투입.</li></ul>
+      <div class="src"><a href="https://dailypharm.com/user/news/345540">데일리팜</a>, 2026-12-09 11:23</div></div></div>
+    <div class="item"><div class="tag ">IB</div><div>
+      <div class="t">삼성바이오, KB 목표가 180만원으로 하향</div><ul><li>KB증권은 약 2.67조 <a class="kw" href="#t-rights" title="신주 발행으로 자본 조달 - 클릭하면 기본 개념으로 이동">유상증자</a> 희석과 6공장 착공 지연을 반영해 <a class="kw" href="#t-tp" title="증권사가 제시하는 적정 주가 - 클릭하면 기본 개념으로 이동">목표주가</a>를 189만원에서 <span class="num">180만원</span>으로 낮췄다(매수 유지).</li><li>폴리펩타이드 <a class="kw" href="#t-tender" title="정해진 가격/기간으로 주식 매입 제안 - 클릭하면 기본 개념으로 이동">공개매수</a> 응모율은 약 98%로 요건을 넘었고 종결은 연말~내년 1분기 예상.</li><li>2027년 인수 효과 제외 매출 6.17조, 영업이익 2.85조 전망(보도 기준), 5공장 <a class="kw" href="#t-rampup" title="신규 공장 가동률을 올리는 구간 - 클릭하면 기본 개념으로 이동">램프업</a>이 주도<br><span class="arr">→</span> 대형 CDMO도 증자/M&A 국면에서는 주당 가치 희석을 시장이 먼저 반영.</li></ul>
+      <div class="src"><a href="https://www.hankyung.com/article/2026120979546">한국경제</a>, 2026-12-09 07:39</div></div></div>
+    <div class="item"><div class="tag ">공시</div><div>
+      <div class="t">디티앤씨알오, 일반공모 증자 청약률 96.85%</div><ul><li><span class="nb">CRO<sup class="fn">2</sup></span> 디티앤씨알오가 <a class="kw" href="#t-gpo" title="불특정 다수에게 신주를 파는 증자 - 클릭하면 기본 개념으로 이동">일반공모 유상증자</a> 청약 결과 청약률 <span class="num">96.85%</span>를 공시했다.</li><li>조달 금액과 사용처는 기사에 나오지 않아 공시 본문 확인이 필요하다.</li><li>100%에 못 미친 3.15%는 <a class="kw" href="#t-forfeit" title="청약되지 않아 남은 신주 - 클릭하면 기본 개념으로 이동">실권주</a>로 남는다<br><span class="arr">→</span> 바이오 서비스 업종의 증자 수요가 간신히 소화되는 수준.</li></ul>
+      <div class="src"><a href="https://m.sedaily.com/article/20124701">서울경제 기업공시</a>, 2026-12-09 15:34</div></div></div>
+    <div class="item"><div class="tag ref">공시</div><div>
+      <div class="t">프레스티지바이오파마, 15억 단일판매 계약</div><ul><li>Pharmapark LLC와 15억원 규모 <a class="kw" href="#t-supply" title="매출 대비 일정 비율 이상 단일 계약 공시 - 클릭하면 기본 개념으로 이동">단일판매ㆍ공급계약</a>을 체결했다고 공시했다.</li><li>계약금액은 최근 매출액의 5.8%이며 품목과 계약기간은 공시 원문 확인 필요.</li><li>전일 브리핑의 캐나다 JAMP 15년 계약에 이은 해외 공급 공시<br><span class="arr">→</span> <span class="nb">바이오시밀러<sup class="fn">3</sup></span> 회사로 당사 사업과 직접 겹치지 않아 참고용.</li></ul>
+      <div class="src"><a href="https://www.chickstockfi.com/disclosures/20261209800203">치킨스탁(DART 공시 요약)</a>, 2026-12-09</div></div></div>
+<ol class="footnotes"><li><b>TG-C(인보사)</b> 무릎 골관절염 세포유전자치료제</li><li><b>CRO</b> 임상/비임상 시험 위탁연구기관</li><li><b>바이오시밀러</b> 특허 만료 바이오의약품의 복제약</li></ol>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-10</span></div>
+  <section class="s1">
+    <div class="sh"><div class="n">2</div><h2>PE / Deal</h2><small>헬스케어 PE 투자, 회수, 인수금융 (Exit 최우선)</small></div>
+    <div class="item"><div class="tag ">Exit</div><div>
+      <div class="t">맘스터치 매각 본입찰 임박, EV 1조 기대</div><ul><li>KL앤파트너스가 코리아에프앤비홀딩스를 통해 보유한 맘스터치 지분 100% 매각이 2~3곳 숏리스트로 좁혀졌고 이달 <a class="kw" href="#t-bid" title="최종 구속력 있는 가격 제출 단계 - 클릭하면 기본 개념으로 이동">본입찰</a>이 예정됐다.</li><li>매도자 기대 <a class="kw" href="#t-ev" title="시가총액+순차입금 - 클릭하면 기본 개념으로 이동">EV</a>는 <span class="num">1조 안팎</span>(보도 기준)이며 <a class="kw" href="#t-advisor" title="매도자를 대리하는 자문사 - 클릭하면 기본 개념으로 이동">매각 주관사</a>는 씨티글로벌마켓증권.</li><li>지난해 신한투자증권 <a class="kw" href="#t-arranger" title="대출단을 모아 조건을 짜는 역할 - 클릭하면 기본 개념으로 이동">주선</a>으로 5,600억 <a class="kw" href="#t-recap" title="새 차입으로 주주에 현금 회수 - 클릭하면 기본 개념으로 이동">리캡</a>을 마쳤고 2023~2025년 배당/<a class="kw" href="#t-capred" title="자본을 줄이며 주주에게 현금 지급 - 클릭하면 기본 개념으로 이동">유상감자</a>로 1,856억을 지주사로 올렸다<br><span class="arr">→</span> 매각 전 단계적 회수의 교과서적 사례.</li></ul>
+      <div class="src"><a href="https://www.ddaily.co.kr/page/view/2026120910004766145">디지털데일리</a>, 2026-12-09 10:19</div></div></div>
+    <div class="item"><div class="tag ">회수</div><div>
+      <div class="t">한앤코, 올해 회수 약 4조(보도 기준)</div><ul><li>한앤컴퍼니의 올해 <a class="kw" href="#t-exit" title="투자 회수 - 클릭하면 기본 개념으로 이동">Exit</a> 관련 거래 규모가 약 <span class="num">4조</span>에 근접했다고 보도됐다.</li><li>대한항공C&<span class="nb">D(EV 약 1.7조, 11/4 종결)</span>, 케이카+<span class="nb">케이카캐피탈(EV 약 1.2조, KG 컨소시엄)</span>, SK해운 VLCC 사업(9,737억, 팬오션)이 대표 건이다.</li><li>매수자 대부분이 사업회사(<a class="kw" href="#t-si" title="전략적 투자자 - 클릭하면 기본 개념으로 이동">SI</a>)였다<br><span class="arr">→</span> 회수 시장이 얼어붙은 해에도 시너지 매수자를 찾은 건은 거래가 성사됨, 당사 Exit 매수자 풀 설계 참고.</li></ul>
+      <div class="src"><a href="https://www.hankyung.com/article/2026120901021">한국경제</a>, 2026-12-09 18:03</div></div></div>
+    <div class="empty">헬스케어 PE의 창 안 신규 투자/회수 건은 이번 실행에서 확인되지 않음(Option Care Health 인수 측 HSR 재신고 보도는 본문/일자 확인 실패로 제외).</div>
+  </section>
+  <section class="s3">
+    <div class="sh"><div class="n">3</div><h2>컨설팅 / IB 리포트</h2><small>MBB, Big 4, IQVIA 등 (발행일 명시)</small></div>
+    <div class="empty">해당 없음: 최근 1~2주 내 MBB/Big 4/IQVIA 신규 헬스케어/PE 리포트의 발행일을 이번 실행에서 확인하지 못함(IQVIA Institute 목록 최신분은 2026년 상반기 발행).</div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-10</span></div>
+  <section class="s4">
+    <div class="sh"><div class="n">4</div><h2>글로벌 트렌드</h2><small>케미컬 CDMO, 제네릭, 주사제 / 화장품 / 건기식</small></div>
+    <div class="empty">해당 없음: 창 안(12/9) 기사로는 Schreiner MediPharm/Morpho 프리필드시린지 바늘보호 공정 제휴, Kindeva/Solstice 저탄소 흡입기 추진제 제휴 헤드라인만 확인되고 본문 확인 실패. 케미컬 CDMO/제네릭/화장품/건기식 신규 M&A·증설은 창 안 확인 건 없음.</div>
+  </section>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">5</div><h2>오늘의 딜</h2><small>누가, 무엇을, 왜, 어떤 구조로</small></div>
+    <div class="deal">
+      <div class="dh">KL앤파트너스, 맘스터치 매각 본입찰 앞둬<small>리캡 3회(3,100억 → 4,000억 → 5,600억) 후 지분 100% 매각, 기대 EV 1조 안팎(보도 기준)</small></div>
+      <div class="db">
+        <div class="facts"><dl>
+          <dt>누가</dt><dd>KL앤파트너스(매도 PE), 2~3곳 숏리스트(대형 유통사, FI 포함 보도)</dd>
+          <dt>무엇을</dt><dd>코리아에프앤비홀딩스(지주 SPC)가 보유한 맘스터치 지분 100%</dd>
+          <dt>왜</dt><dd>보유 기간 동안 리캡과 배당/유상감자로 투자금 일부를 먼저 회수했고, 남은 지분가치를 경영권 매각으로 확정하려는 것</dd>
+        </dl>
+        <ol class="steps"><li>2022년 상장폐지 후 3,100억 리캡, 2024년 4,000억(금리 6.5%), 2025년 5,600억으로 차입을 3번 늘렸다(전년 대비 40% 증액).</li><li>차입은 운영사가 아니라 지주 SPC(홀드코)가 지고, 운영사가 배당/유상감자로 현금을 올려 이자와 원금을 갚는 구조.</li><li>매각 시 매수자가 내는 EV에서 홀드코 차입을 갚고 남는 금액이 KL앤파트너스의 최종 회수액이 된다.</li><li>매각 대금 기대치 1조 안팎 대비 리캡 차입 5,600억<br><span class="arr">→</span> 차입 비중이 클수록 매각가 1% 변화가 지분 회수액을 더 크게 흔든다(레버리지 효과).</li></ol></div>
+        <div class="flow"><h4>거래 구조</h4><div class="node">KL앤파트너스 펀드<small>매도자, 지분 투자</small></div><div class="arrow"><i></i><span>100% 보유</span></div><div class="node">코리아에프앤비홀딩스<small>지주 SPC, 차입 주체</small></div><div class="arrow"><i></i><span>신한투자증권 주선 5,600억 리캡(2025)</span></div><div class="node">맘스터치(운영사)<small>배당/유상감자 1,856억 상향(2023~2025)</small></div><div class="arrow"><i></i><span>이달 본입찰 → SPA</span></div><div class="node">매수자(SI 또는 FI)<small>EV 1조 안팎 - 홀드코 차입 상환 = 지분 대금</small></div></div>
+        <div class="point"><b>포인트</b> 맥쿼리도 같은 경로를 쓸 수 있다: 보유 중 EBITDA가 늘면 리캡으로 중간 회수하고, 마지막 매각가에서 차입을 차감. 리캡을 늘릴수록 매수자 입장에서는 "남은 지분이 작고 차입이 큰" 매물이라 순레버리지/커버넌트 실사가 깐깐해진다.</div>
+        <div class="src"><a href="https://www.ddaily.co.kr/page/view/2026120910004766145">디지털데일리 2026-12-09 10:19 (리캡 이력, 배당/감자 금액, 기대 EV 모두 보도 기준)</a></div>
+      </div>
+    </div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-10</span></div>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">6</div><h2>오늘의 용어</h2><small>glossary.md 미수록 용어만, 예시 1줄 포함</small></div>
+    <div class="terms"><div class="term"><div class="k">유상감자 <span>Capital Reduction with Consideration</span></div><div class="d">회사가 자본금을 줄이면서 줄어든 주식 대가로 주주에게 현금을 돌려주는 것. 배당가능이익이 부족해도 쓸 수 있어 PE가 투자금을 중간 회수할 때 배당과 함께 쓴다.</div><div class="ex">예: 맘스터치는 2023~2025년 배당과 유상감자로 1,856억을 지주사로 올림(보도 기준)</div></div><div class="term"><div class="k">대표 주선기관 <span>Mandated Lead Arranger (MLA)</span></div><div class="d">인수금융, 리캡 대출에서 차입자와 조건(금리, 만기, 약정)을 협상하고 다른 금융사를 대주단으로 모으는 대표 금융사. 주선 수수료를 받고 일부를 직접 대출한다.</div><div class="ex">예: 신한투자증권이 맘스터치 5,600억 리캡을 주선, 대신증권이 대주단 참여</div></div><div class="term"><div class="k">기준주가 <span>Reference Share Price</span></div><div class="d">유상증자 발행가를 정할 때 기준이 되는 주가. 국내 상장사 3자배정은 보통 이사회 결의일 전 1개월/1주/최근일 평균 등을 산술평균해 정하고, 여기에 최대 10% 할인을 적용할 수 있다.</div><div class="ex">예: 코오롱티슈진은 기준주가 대비 할인 0%로 주당 43,655원 발행</div></div><div class="term"><div class="k">목표주가 <span>Target Price</span></div><div class="d">증권사 애널리스트가 향후 12개월 내 적정하다고 보는 주가. 예상 이익에 적정 배수를 곱하거나 DCF로 산출하며, 증자 희석/일정 지연이 생기면 주당 가치가 내려가 하향된다.</div><div class="ex">예: KB증권이 삼성바이오로직스 목표가를 189만 → 180만원(약 -5%)으로 조정</div></div><div class="term"><div class="k">일반공모 유상증자 <span>General Public Offering (Rights Issue)</span></div><div class="d">기존 주주에게 우선권을 주지 않고 불특정 다수 투자자에게 신주를 파는 증자. 주주배정보다 발행가 할인 한도(최대 30%)가 크고, 청약률이 100%에 못 미치면 실권주가 생긴다.</div><div class="ex">예: 디티앤씨알오 일반공모 청약률 96.85% → 3.15%가 실권</div></div></div>
+  </section>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">7</div><h2>제뉴원 시사점</h2></div>
+    <div class="insight"><div class="link">연결 항목<em>Exit(맥쿼리 리캡/매각 경로) · 투자(증설 자금 조달)</em></div><ol><li>맘스터치는 "리캡 3회 + 배당/유상감자 → 경영권 매각" 순서로 PE가 보유 중 현금을 먼저 회수하는 전형. 당사 Exit 시나리오에서 리캡 규모를 정할 때 매각 시 매수자가 보는 순레버리지(차입/EBITDA)와 함께 설계해야 매각가가 깎이지 않는다.</li><li>삼성바이오 목표가 하향, 코오롱티슈진 할인 없는 3자배정은 같은 메시지: 증자와 일정 지연은 주당 가치를 바로 깎는다. 당사 동결건조 증설 재원을 증자로 조달할 경우 희석과 착공/램프업 일정을 함께 제시해야 한다.</li></ol></div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-10</span></div>
+<div class="refband">여기부터 참조 (8 언급 기업, 9 기본 개념)</div>
+  <section class="co">
+    <div class="sh"><div class="n" style="background:#6b7280">8</div><h2>언급 기업</h2><small>참조</small></div>
+    <table class="cotab"><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup><tr><th>회사명</th><th>사업군</th><th>규모</th><th>출현 배경</th><th>당사 관계</th></tr><tr><th><div class="cn">맘스터치</div><div class="cm">한국, 비상장(2022 상폐), 외식 프랜차이즈</div></th><td>버거/치킨 프랜차이즈. 2019년 KL앤파트너스 인수, 2022년 자진 상장폐지 후 지주 SPC를 통해 100% 보유.</td><td class="sz">비공개<div class="szsrc">비상장, 공식 IR 수치 미확인(이번 실행)</div></td><td>2 PE/Deal, 5 오늘의 딜: 매각 본입찰, 리캡 이력</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">KL앤파트너스</div><div class="cm">한국, PE 운용사</div></th><td>국내 중견 PE. 맘스터치 인수 후 리캡 3회로 중간 회수, 현재 매각 진행.</td><td class="sz">공식 AUM 미확인<div class="szsrc">운용사 공식 사이트 이번 실행 미조회</div></td><td>2, 5: 맘스터치 매도자</td><td><span class="rel pe">PE/투자자</span></td></tr><tr><th><div class="cn">신한투자증권</div><div class="cm">한국, 증권사</div></th><td>신한금융 계열 증권사. 인수금융/리캡 주선 실적 다수.</td><td class="sz">미조회<div class="szsrc">신한지주 DART 공시, 이번 실행 미조회(코드 미등록)</div></td><td>2, 5: 맘스터치 5,600억 리캡 대표 주선</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">한앤컴퍼니</div><div class="cm">한국, PE 운용사</div></th><td>국내 대형 PE. 2026년 대한항공C&D, 케이카, SK해운 VLCC 사업 등 매각.</td><td class="sz">공식 AUM 미확인<div class="szsrc">운용사 공식 사이트 이번 실행 미조회</div></td><td>2 PE/Deal: 올해 회수 약 4조 보도</td><td><span class="rel pe">PE/투자자</span></td></tr><tr><th><div class="cn">코오롱티슈진</div><div class="cm">미국 법인, 코스닥 상장, 세포유전자치료제</div></th><td>골관절염 치료제 TG-C(인보사) 개발사. 2026년 미국 3상 2건 1차 지표 미충족.</td><td class="sz">미조회<div class="szsrc">DART corp_code 미등록(dart_corpcodes.md)</div></td><td>1 국내: 1,000억 3자배정</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">㈜코오롱</div><div class="cm">한국, 유가증권 상장, 지주회사</div></th><td>코오롱그룹 지주사. 코오롱티슈진 최대주주로 3월 600억에 이어 1,000억 증자 전량 인수.</td><td class="sz">미조회<div class="szsrc">DART corp_code 미등록</div></td><td>1 국내: 3자배정 인수자</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">삼성바이오로직스</div><div class="cm">한국, 유가증권 상장, 바이오 CDMO</div></th><td>세계 최대급 바이오의약품 CMO/CDMO. 2026년 유상증자, 스위스 펩타이드 CDMO 폴리펩타이드 공개매수 진행.</td><td class="sz">2025 연결 매출 4조5,570억, 영업이익 2조692억<div class="szsrc">DART 사업보고서 rcept 20260515001658, 이전 실행 조회값(금일 재조회 못함)</div></td><td>1 국내: KB 목표가 하향</td><td><span class="rel comp">경쟁/비교대상</span></td></tr><tr><th><div class="cn">Polypeptide Group</div><div class="cm">스위스, SIX 상장, 펩타이드 CDMO</div></th><td>GLP-1 등 펩타이드 원료(API) 위탁생산 전문. 삼성바이오로직스가 공개매수로 인수 중.</td><td class="sz">미조회<div class="szsrc">회사 IR 연차보고서 이번 실행 미조회</div></td><td>1 국내: 공개매수 응모 약 98%</td><td><span class="rel comp">경쟁/비교대상</span></td></tr><tr><th><div class="cn">디티앤씨알오</div><div class="cm">한국, 코스닥 상장, CRO</div></th><td>비임상/임상 시험 위탁연구기관.</td><td class="sz">미조회<div class="szsrc">DART corp_code 미등록</div></td><td>1 국내: 일반공모 청약률 96.85%</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">프레스티지바이오파마</div><div class="cm">싱가포르 법인, 코스닥 상장, 바이오시밀러</div></th><td>항체 바이오시밀러 개발/생산사. 해외 공급계약 공시 연속.</td><td class="sz">미조회<div class="szsrc">한국 상장 외국기업, DART corp_code 미등록</div></td><td>1 국내: Pharmapark LLC 15억 공급계약</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">KB증권</div><div class="cm">한국, 증권사</div></th><td>KB금융 계열 증권사. 리서치센터가 삼성바이오로직스 커버.</td><td class="sz">미조회<div class="szsrc">KB금융 DART 공시, 이번 실행 미조회(코드 미등록)</div></td><td>1 국내: 목표가 하향 리포트</td><td><span class="rel ref">참고</span></td></tr></table>
+    <div class="colegend"><span class="rel cust">고객/잠재고객</span><span class="rel comp">경쟁/비교대상</span><span class="rel pe">PE/투자자</span><span class="rel ref">참고</span>, 규모는 공시 원천(DART 사업/분기보고서 / SEC 10-K/10-Q / 회사 IR)에서만 수집. 원천 없으면 "비공개". 기사/증권사 수치 사용 안 함</div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-10</span></div>
+    <section class="long">
+    <div class="sh basic"><div class="n">9</div><h2>기본 개념</h2><small>금일 브리핑에 사용된 경영/금융 용어 · 선택</small></div>
+    <div class="basic-intro">A. 금일 용어 정리(정의, 주요 용례, 예시) → B. 심화(정의, 계산 예시 표, 동일 계열 개념 비교, 적용, 문제 - 정답은 버튼). 업계/기술 용어는 각 섹션 하단 각주.</div>
+    <h4 class="bh">A. 용어 정리 <small style="font-weight:500;color:var(--sub)">본문 용어 클릭 시 이동</small></h4>
+    <div class="bterms"><div class="bt" id="t-3pa"><div class="k">제3자배정 유상증자 <span>Third-party Allotment</span></div><div class="d">기존 주주가 아닌 특정인에게 신주를 배정하는 증자. 오늘 1번 코오롱티슈진이 최대주주 ㈜코오롱에 1,000억을 배정.</div><div class="u">▸ 대주주 지원, 전략투자자 유치</div><div class="ex">예: 신주 229만주 × 43,655원 ≈ 1,000억</div></div><div class="bt" id="t-refprice"><div class="k">기준주가 <span>Reference Share Price</span></div><div class="d">증자 발행가를 정하는 기준 주가. 1번 코오롱티슈진은 할인 0%로 발행.</div><div class="u">▸ 상장사 증자/CB 발행가 산정</div><div class="ex">예: 기준주가 50,000원에 10% 할인이면 발행가 45,000원</div></div><div class="bt" id="t-lockup"><div class="k">보호예수(락업) <span>Lock-up</span></div><div class="d">신주나 대주주 지분을 일정 기간 팔지 못하게 맡겨두는 것. 1번 신주 1년 보호예수.</div><div class="u">▸ IPO, 3자배정 신주</div><div class="ex">예: 1년 보호예수면 2028년 1월까지 매도 불가</div></div><div class="bt" id="t-rights"><div class="k">유상증자 <span>Paid-in Capital Increase</span></div><div class="d">신주를 발행해 돈을 받고 자본을 늘리는 것. 1번 삼성바이오 약 2.67조 증자.</div><div class="u">▸ 설비투자, M&A 재원</div><div class="ex">예: 발행주식 1억주에 1,000만주 증자면 희석 약 9.1%</div></div><div class="bt" id="t-tp"><div class="k">목표주가 <span>Target Price</span></div><div class="d">증권사가 제시하는 12개월 적정 주가. 1번 KB증권이 180만원으로 하향.</div><div class="u">▸ IPO 후 주가 기준선</div><div class="ex">예: 예상 EPS 3만원 × 적정 PER 60배 = 180만원</div></div><div class="bt" id="t-tender"><div class="k">공개매수 <span>Tender Offer</span></div><div class="d">정해진 가격/기간에 주주 전체에게 주식을 사겠다고 공개 제안. 1번 폴리펩타이드 응모 약 98%.</div><div class="u">▸ 상장사 인수, 상장폐지</div><div class="ex">예: 응모 98%면 남은 2%는 스퀴즈아웃 대상</div></div><div class="bt" id="t-rampup"><div class="k">램프업 <span>Ramp-up</span></div><div class="d">새 공장 가동률을 단계적으로 올리는 구간. 1번 삼성바이오 5공장이 2027년 실적을 주도.</div><div class="u">▸ 증설 투자 회수 계산</div><div class="ex">예: 1년차 30%, 2년차 60%, 3년차 85% 가동 가정</div></div><div class="bt" id="t-gpo"><div class="k">일반공모 유상증자 <span>General Public Offering</span></div><div class="d">불특정 다수에게 신주를 파는 증자. 1번 디티앤씨알오 청약률 96.85%.</div><div class="u">▸ 상장사 자금 조달</div><div class="ex">예: 100억 공모에 96.85억 청약이면 3.15억 실권</div></div><div class="bt" id="t-forfeit"><div class="k">실권주 <span>Forfeited Shares</span></div><div class="d">청약되지 않아 남은 신주. 1번 디티앤씨알오 3.15%.</div><div class="u">▸ 증자 흥행 판단</div><div class="ex">예: 실권분은 주관사 잔액인수 또는 발행 취소</div></div><div class="bt" id="t-supply"><div class="k">단일판매ㆍ공급계약 <span>Single Sales/Supply Contract</span></div><div class="d">매출 대비 일정 비율 이상 단일 계약 공시. 1번 프레스티지 15억(매출 대비 5.8%).</div><div class="u">▸ 고객사/경쟁사 수주 추적</div><div class="ex">예: 매출 260억 회사의 15억 계약 = 5.8%</div></div><div class="bt" id="t-bid"><div class="k">본입찰 <span>Binding Bid</span></div><div class="d">예비입찰, 실사 후 최종 가격과 조건을 내는 단계. 2번 맘스터치 이달 예정.</div><div class="u">▸ 경쟁 매각 절차</div><div class="ex">예: 본입찰 최고가 1조 → 우선협상대상자 선정</div></div><div class="bt" id="t-ev"><div class="k">EV(기업가치) <span>Enterprise Value</span></div><div class="d">시가총액(지분가치) + 순차입금. 2번 맘스터치 기대 EV 1조 안팎.</div><div class="u">▸ 매각가, 멀티플 비교</div><div class="ex">예: EV 1조 - 순차입금 5,600억 = 지분가치 4,400억</div></div><div class="bt" id="t-advisor"><div class="k">매각 주관사 <span>Sell-side Advisor</span></div><div class="d">매도자를 대리해 입찰을 운영하는 자문사. 2번 씨티글로벌마켓증권.</div><div class="u">▸ PE Exit 절차</div><div class="ex">예: 보수는 거래액의 1% 안팎이 일반적(가정)</div></div><div class="bt" id="t-arranger"><div class="k">주선 <span>Arrangement</span></div><div class="d">대출 조건을 짜고 대주단을 모으는 역할. 2번 신한투자증권이 5,600억 리캡 주선.</div><div class="u">▸ 인수금융, 리캡</div><div class="ex">예: 주선 수수료 1%면 5,600억 × 1% = 56억(가정)</div></div><div class="bt" id="t-recap"><div class="k">리캡 <span>Recapitalization</span></div><div class="d">새 차입으로 주주에게 현금을 돌려주는 자본 재구성. 2번 맘스터치 3회(3,100억 → 4,000억 → 5,600억).</div><div class="u">▸ PE 중간 회수</div><div class="ex">예: EBITDA 800억 × 5.5배 = 차입 한도 4,400억</div></div><div class="bt" id="t-capred"><div class="k">유상감자 <span>Capital Reduction with Consideration</span></div><div class="d">자본을 줄이며 주주에게 현금 지급. 2번 맘스터치가 배당과 함께 1,856억 상향.</div><div class="u">▸ PE 중간 회수</div><div class="ex">예: 감자 300억이면 같은 금액이 지주사로 이동</div></div><div class="bt" id="t-exit"><div class="k">Exit(투자 회수) <span>Exit</span></div><div class="d">PE가 지분을 팔아 투자금을 돌려받는 것. 2번 한앤코 올해 약 4조.</div><div class="u">▸ PE 성과 평가</div><div class="ex">예: 3,000억 투자 → 5,200억 회수면 MOIC 1.73배</div></div><div class="bt" id="t-si"><div class="k">SI(전략적 투자자) <span>Strategic Investor</span></div><div class="d">사업 시너지를 노리고 인수하는 사업회사. 2번 한앤코 매수자 대부분.</div><div class="u">▸ Exit 매수자 풀</div><div class="ex">예: 대한항공이 대한항공C&D 인수 = SI 매수</div></div></div>
+    <h4 class="bh">B. 심화</h4>
+    <div class="concepts"><div class="concept">
+      <div class="ch"><div><b>리캡(배당 리캡)<span>Dividend Recapitalization</span></b><div class="quote">"지난해 신한투자증권 주선으로 5,600억원 규모 리캡을 마쳤다(요지)" <em>- 디지털데일리 2026-12-09</em></div></div><span class="time">약 15분</span></div>
+      <div class="cb">
+        <div class="col"><h5>① 정의</h5><p>회사의 현금흐름(EBITDA)이 늘어난 만큼 차입을 추가로 일으켜 그 돈을 배당/유상감자로 주주(PE)에게 돌려주는 것. 회사 가치를 새로 만드는 것이 아니라, 미래 매각 대금 일부를 지금 당겨 받는 대신 회사의 빚을 늘리는 거래.</p><h5>계산식</h5><div class="formula">리캡 회수액 = 신규 차입 한도(EBITDA × 허용 배수) - 기존 차입 잔액 - 비용</div><h5>오늘 수치로</h5><div class="calc">맘스터치: 리캡 차입 3,100억(2022) → 4,000억(2024) → 5,600억(2025), 2023~2025 배당/감자 1,856억(보도 기준)</div></div>
+        <div class="col"><h5>③ 많이 쓰는 곳, 당사 적용</h5><ul class="uses"><li>Exit: 맥쿼리가 매각 전 리캡으로 중간 회수할 수 있는 한도를 EBITDA 기준으로 미리 산정</li><li>Exit: 리캡 후 매각 시 매수자 실사는 순레버리지, 커버넌트, 배당 이력을 먼저 본다</li><li>투자: 리캡으로 차입이 커지면 동결건조 증설 Capex 여력(FCF)이 줄어든다 → 증설 일정과 충돌 여부 점검</li><li>M&A: 볼트온 대상이 리캡 이력이 있으면 인수 후 차환 비용까지 가격에 반영</li></ul></div>
+        <div class="example"><h5>①-1 계산 예시: EBITDA 600억 회사를 PE가 사서 3년차 리캡, 5년차 매각</h5><div class="exnote">수치는 전부 가정. 이자비용, 세금, 수수료, 중간 원금상환을 무시하고 EBITDA는 3년차 이후 일정하다고 단순화한 모델.</div>
+          <table><tr><th>단계</th><th>입력값(가정)</th><th>계산</th><th>결과</th><th>설명</th></tr><tr><td class="st">① 인수</td><td>EBITDA 600억, 멀티플 10배, 인수금융 5.0배</td><td class="f">600 × 10 / 600 × 5.0</td><td class="r">EV 6,000억, 차입 3,000억, 지분 3,000억</td><td>PE 출자 3,000억</td></tr><tr><td class="st">② 3년차 실적</td><td>EBITDA 800억, 차입 잔액 2,800억</td><td class="f">상환 200억 가정</td><td class="r">순레버리지 3.5배</td><td>2,800 ÷ 800</td></tr><tr><td class="st">③ 리캡 한도</td><td>대주단 허용 5.5배</td><td class="f">800 × 5.5</td><td class="r">신규 차입 4,400억</td><td>주선기관이 대주단 구성</td></tr><tr><td class="st">④ 리캡 회수</td><td>기존 차입 상환</td><td class="f">4,400 - 2,800</td><td class="r">배당/감자 1,600억</td><td>3년차 중간 회수</td></tr><tr><td class="st">⑤ 5년차 매각</td><td>EBITDA 800억, 멀티플 10배</td><td class="f">800 × 10</td><td class="r">EV 8,000억</td><td>매수자 지불액</td></tr><tr><td class="st">⑥ 지분 대금</td><td>순차입금 4,400억</td><td class="f">8,000 - 4,400</td><td class="r">지분가치 3,600억</td><td>차입 상환 후 PE 몫</td></tr><tr class="total"><td class="st">⑦ 총 회수(리캡 O)</td><td>1,600(3년) + 3,600(5년)</td><td class="f">5,200 ÷ 3,000</td><td class="r">MOIC 1.73배, IRR 약 13.5%</td><td>현금을 일찍 받아 IRR 상승</td></tr><tr><td class="st">⑧ 비교(리캡 X)</td><td>5년차 매각만</td><td class="f">(8,000 - 2,800) ÷ 3,000</td><td class="r">MOIC 1.73배, IRR 약 11.6%</td><td>회수 총액 같고 시점만 다름</td></tr></table><div class="inputs"><b>당사에 적용할 때 바꿔 넣을 입력값</b><ul><li>당사 EBITDA(최근 12개월, 조정 기준)와 현재 인수금융 잔액</li><li>대주단이 허용할 순레버리지 배수(헬스케어/CDMO 시장 조건)</li><li>예상 매각 시점과 멀티플(동종 CDMO 거래 배수)</li></ul></div></div>
+        <div class="fam"><h5>② 개념 맵: PE 중간 회수 수단 비교</h5>
+          <table><tr><th>지표</th><th>공식</th><th>언제 쓰나</th><th>한계</th></tr><tr><th>배당 리캡</th><td class="f">신규 차입 - 기존 차입</td><td>EBITDA가 늘어 차입 여력이 생겼을 때</td><td class="lim">빚 증가, 금리 상승기 이자 부담</td></tr><tr><th>유상감자</th><td class="f">감자액 = 주주 지급액</td><td>배당가능이익이 부족할 때</td><td class="lim">채권자 보호 절차, 대주단 동의</td></tr><tr><th>부분 매각/IPO 구주매출</th><td class="f">매각 지분 × 가격</td><td>시장 밸류가 좋을 때</td><td class="lim">경영권 프리미엄 없음, 오버행</td></tr><tr><th>주식담보대출(홀드코)</th><td class="f">지분가치 × LTV</td><td>상장 후 잔여 지분</td><td class="lim">주가 하락 시 마진콜</td></tr><tr><th>컨티뉴에이션 펀드</th><td class="f">신규 LP 자금으로 기존 LP 회수</td><td>보유 연장이 유리할 때</td><td class="lim">가격 공정성 검증 필요</td></tr></table></div>
+        <div class="quiz"><h5>④ 개념 확인 (기초 → 응용 → 당사 적용), 풀어본 뒤 정답 확인</h5><div class="q"><b>Q1.</b> 예시 표에서 3년차 EBITDA가 800억이 아니라 700억이면, 허용 배수 5.5배 기준 리캡 회수액은 얼마인가?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">700 × 5.5 = 3,850억, 3,850 - 2,800 = <b>1,050억</b>. EBITDA 100억 차이가 회수액 550억(= 100 × 5.5) 차이로 커진다.</div></details></div><div class="q"><b>Q2.</b> 리캡 O/X 두 경우 MOIC는 같은데 IRR이 다른 이유는? 리캡이 실제로 가치를 만들었나?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">같은 총액(5,200억)을 일부 3년차에 먼저 받아 시간가치상 IRR이 높아진다(약 13.5% vs 11.6%). 가치를 새로 만든 것은 아니며, 이자비용을 넣으면 리캡 쪽 총 회수액은 오히려 줄어든다. IRR로 평가받는 PE에게 유리할 뿐.</div></details></div><div class="q"><b>Q3.</b> 당사 가정: EBITDA 500억, 인수금융 잔액 2,000억, 허용 배수 5.0배. 리캡 가능액과 리캡 직후 순레버리지는?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">500 × 5.0 = 2,500억, 2,500 - 2,000 = <b>500억</b> 회수 가능. 직후 순레버리지 2,500 ÷ 500 = <b>5.0배</b>(현금 무시). 매각 시 매수자는 이 5.0배를 그대로 승계하거나 차환해야 한다.</div></details></div></div><div class="quiz q2"><h5>⑤ 실무 적용 (당사 업무 상황에서 이 개념을 쓰는 법), 모범답안 + 체크포인트</h5><div class="q"><b>P1.</b> [Exit 준비, 가정] 맥쿼리가 매각 1년 전 리캡을 검토한다. 예시 표 수치(EBITDA 800억, 기존 차입 2,800억)에서 리캡을 하면 매각 시 매수자가 볼 숫자 중 무엇이 바뀌고, 당사 전략기획팀은 무엇을 준비해야 하나?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">바뀌는 것: 순차입금 2,800 → 4,400억, 순레버리지 3.5 → 5.5배, 지분가치(EV 8,000 기준) 5,200 → 3,600억. EV 자체는 그대로. 준비: ① 조정 EBITDA 근거(QoE)를 리캡 전에 확정해 대주단/매수자 양쪽에 같은 숫자 제시 ② 리캡 차입의 중도상환 수수료, 지배권 변경 조항 확인 ③ 증설 Capex 계획과 커버넌트(최소 이자보상배율) 충돌 여부. <b>체크포인트</b>: 매각 시점에 차입을 매수자가 승계하는지 상환하는지, 리캡 비용이 회수액을 얼마나 깎는지, 증설 일정 연기 위험.</div></details></div><div class="q"><b>P2.</b> [투자 심의, 가정] 리캡 직후(순레버리지 5.5배) 동결건조 라인 증설 500억을 해야 한다. 재원 선택지(추가 차입 / 증자 / 고객 선급금)를 레버리지 관점에서 비교하라.<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">추가 차입: 4,900 ÷ 800 = 6.1배로 대주단 한도(5.5배) 초과 → 약정 위반 위험, 사실상 불가. 증자: 레버리지는 유지되나 맥쿼리 추가 출자 필요(Exit 앞두고 꺼림). 고객 선급금/설비 펀딩: 레버리지 영향 최소, 대신 단가/물량 조건 양보. <b>체크포인트</b>: 리캡 규모를 정할 때 향후 2년 Capex를 차입 한도에서 먼저 떼어둘 것, 램프업 기간 EBITDA 공백을 반영, 대주단의 Capex 바스켓(허용 한도) 조항 확인.</div></details></div><div class="q"><b>P3.</b> [M&A, 가정] 볼트온 후보(EBITDA 100억)가 PE 보유 중 리캡을 해 차입 450억이 있다. 매도자는 EV 900억(9배)을 요구한다. 지분 대금과 인수 후 당사 연결 레버리지 영향은?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">지분 대금 = 900 - 450 = <b>450억</b>. 인수 후 대상 차입 450억은 당사 연결로 들어오며 대상 단독 순레버리지 4.5배. 당사 EBITDA 800억, 차입 2,800억 가정 시 합산 (2,800+450+450(인수대금 차입 시)) ÷ 900 = 약 4.1배. <b>체크포인트</b>: 대상 차입의 지배권 변경 시 즉시 상환 조항, 리캡 배당으로 빠진 현금(운전자본 부족) 여부, 차환 금리 차이를 가격에서 차감.</div></details></div></div>
+      </div></div></div>
+  </section>
+  <details class="glossary-add"><summary>■ 오늘 추가된 용어 (glossary.md 누적 형식, 생성 작업이 자동 반영)</summary>
+<pre>### 2026-12-10
+| 용어 | 풀이 | 당사 관점 |
+|---|---|---|
+| 유상감자(Capital Reduction with Consideration) | 회사가 자본금을 줄이면서 줄어든 주식 대가로 주주에게 현금을 돌려주는 것. 배당가능이익이 부족해도 쓸 수 있어 PE가 투자금을 중간 회수할 때 배당과 함께 쓴다. | 맥쿼리 중간 회수 수단 후보. 채권자 보호 절차(이의제출 기간)와 대주단 동의가 필요해 일정에 1~2개월 추가 |
+| 대표 주선기관(Mandated Lead Arranger (MLA)) | 인수금융, 리캡 대출에서 차입자와 조건(금리, 만기, 약정)을 협상하고 다른 금융사를 대주단으로 모으는 대표 금융사. 주선 수수료를 받고 일부를 직접 대출한다. | 당사 인수금융 리파이낸싱/리캡 시 주선기관의 인수(언더라이팅) 확약 여부가 일정 확실성을 좌우 |
+| 기준주가(Reference Share Price) | 유상증자 발행가를 정할 때 기준이 되는 주가. 국내 상장사 3자배정은 보통 이사회 결의일 전 1개월/1주/최근일 평균 등을 산술평균해 정하고, 여기에 최대 10% 할인을 적용할 수 있다. | 당사 상장 후 전략투자자 3자배정 시 할인율이 기존 주주(맥쿼리) 희석 폭을 정함 |
+| 목표주가(Target Price) | 증권사 애널리스트가 향후 12개월 내 적정하다고 보는 주가. 예상 이익에 적정 배수를 곱하거나 DCF로 산출하며, 증자 희석/일정 지연이 생기면 주당 가치가 내려가 하향된다. | IPO 후 커버리지 애널리스트의 목표가와 근거(가동률, 증설 일정)가 당사 주가와 맥쿼리 잔여지분 매각가의 기준선 |
+| 일반공모 유상증자(General Public Offering (Rights Issue)) | 기존 주주에게 우선권을 주지 않고 불특정 다수 투자자에게 신주를 파는 증자. 주주배정보다 발행가 할인 한도(최대 30%)가 크고, 청약률이 100%에 못 미치면 실권주가 생긴다. | 상장 후 대규모 증설 자금 조달 수단 중 하나. 청약률이 흥행 지표라 대주주 참여 없이도 시장 수요를 확인 가능 |
+</pre></details>
+  <div class="ft">※ 요약/링크만 제공, 원문 복사 없음. <b>계산치</b>=기사 수치로 작성자가 산출, <b>추정/보도 기준</b>=미확인. 더벨/인베스트조선/마켓인사이트/링크드인은 사용자 수동 입력분만 반영. 별지(주간 글로벌 트렌드)는 월요일에만 포함.</div>
+</div>
+<div class="fab ret" id="retbtn" onclick="goBack()">↩ 원문으로</div><div class="fab top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ 맨 위</div>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest('a.kw');if(!a)return;sessionStorage.setItem('retY',String(window.scrollY));document.getElementById('retbtn').style.display='block';});
+function goBack(){var y=sessionStorage.getItem('retY');if(y!==null){history.replaceState(null,'',location.pathname);window.scrollTo({top:parseInt(y,10),behavior:'smooth'});}document.getElementById('retbtn').style.display='none';}
+</script>
+</body></html>
