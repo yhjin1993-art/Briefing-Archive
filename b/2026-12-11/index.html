@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta name="robots" content="noindex,nofollow"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>전략기획팀 Daily Briefing | 2026-12-11</title>
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
+:root{
+  --ink:#111827; --sub:#6b7280; --line:#e5e7eb; --bg:#fff; --soft:#f9fafb;
+  --navy:#0f3b66; --navy-soft:#e8f0f8;
+  --c1:#1d4ed8; --c1s:#e8eefc;
+  --c2:#0f766e; --c2s:#e3f3f1;
+  --c3:#6d28d9; --c3s:#efe9fb;
+  --c4:#b45309; --c4s:#fdf1e0;
+  --hl:#fff3b0; --warn:#92400e; --warn-soft:#fef3c7;
+}
+*{box-sizing:border-box}
+.nb{white-space:nowrap}
+html,body{margin:0;background:#eef0f3;color:var(--ink);
+  font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:10.5pt;line-height:1.5;letter-spacing:-0.01em;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit;text-decoration:none;border-bottom:1px solid #cbd5e1}
+a:hover{border-color:var(--navy)}
+.page{background:var(--bg);width:210mm;margin:14px auto;padding:12mm 14mm 12mm;position:relative}
+.page section+section{margin-top:22px;padding-top:16px;border-top:2px solid var(--line)}
+.mini{display:flex;justify-content:space-between;font-size:8pt;color:var(--sub);border-bottom:1px solid var(--line);padding-bottom:4px;margin-bottom:12px}
+.mini b{color:var(--ink)}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:12px}
+.hd h1{margin:0;font-size:20pt;font-weight:800;letter-spacing:-0.03em}
+.hd .sub{font-size:9pt;color:var(--sub);margin-top:2px}
+.hd .date{text-align:right}
+.hd .date b{display:block;font-size:16pt;font-weight:800}
+.hd .date span{font-size:9pt;color:var(--sub)}
+.note{font-size:8.5pt;color:var(--warn);background:var(--warn-soft);padding:5px 10px;border-radius:6px;margin-bottom:12px}
+.headlines{border:1.5px solid var(--ink);border-radius:10px;padding:8px 12px 6px;margin-bottom:16px}
+.hl-title{font-size:8.5pt;font-weight:800;color:var(--sub);letter-spacing:.02em;margin-bottom:4px}
+.hl{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:6px 0;border-top:1px solid var(--line)}
+.hl:first-of-type{border-top:none}
+.hl-main{font-size:11.5pt;font-weight:800;letter-spacing:-0.02em;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.hl-main .act{font-size:9pt;font-weight:700;color:#fff;background:var(--navy);padding:1px 7px;border-radius:4px}
+.hl.s1 .act{background:var(--c1)} .hl.s2 .act{background:var(--c2)} .hl.s4 .act{background:var(--c4)} .hl.s3 .act{background:var(--c3)}
+.hl-cond{font-size:9.5pt;font-weight:700;color:var(--navy);white-space:nowrap;text-align:right}
+.hl-mean{grid-column:1/-1;font-size:9.5pt;color:#374151;text-wrap:pretty}
+.kw{border-bottom:1.5px dotted var(--navy);cursor:pointer;padding-bottom:0;white-space:nowrap;color:var(--navy);font-weight:600}
+.kw:hover{background:var(--navy-soft)}
+.bt:target{border-color:var(--navy);box-shadow:0 0 0 3px var(--navy-soft);background:#fffdf0}
+.fab{position:fixed;right:18px;z-index:50;background:var(--navy);color:#fff;font-size:9.5pt;font-weight:700;padding:8px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.18);cursor:pointer;user-select:none}
+.fab.top{bottom:18px}
+.fab.ret{bottom:60px;display:none;background:#b45309}
+sup.fn{white-space:nowrap}
+sup.fn{font-size:7pt;color:var(--navy);font-weight:800;margin-left:1px}
+.footnotes{margin:6px 0 0;padding:6px 10px 6px 24px;background:var(--soft);border-radius:6px;font-size:8.5pt;color:#4b5563}
+.footnotes li{margin:1px 0}
+.footnotes b{color:var(--ink)}
+.glance{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.tile{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.tile .k{font-size:8pt;color:var(--sub);font-weight:600;letter-spacing:0}
+.tile .v{font-size:15pt;font-weight:800;letter-spacing:-0.03em;line-height:1.15;margin:2px 0}
+.tile .d{font-size:8pt;color:var(--sub)}
+section{margin-bottom:16px}
+.sh{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.sh .n{width:22px;height:22px;border-radius:6px;color:#fff;font-weight:800;font-size:10pt;display:flex;align-items:center;justify-content:center}
+.sh h2{margin:0;font-size:12.5pt;font-weight:800;letter-spacing:-0.02em}
+.sh small{font-size:8.5pt;color:var(--sub);font-weight:500;margin-left:2px}
+.s1 .n{background:var(--c1)} .s2 .n{background:var(--c2)} .s3 .n{background:var(--c3)} .s4 .n{background:var(--c4)}
+.s1 .tag{background:var(--c1s);color:var(--c1)} .s2 .tag{background:var(--c2s);color:var(--c2)}
+.s3 .tag{background:var(--c3s);color:var(--c3)} .s4 .tag{background:var(--c4s);color:var(--c4)}
+.item{display:grid;grid-template-columns:62px 1fr;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:none}
+.tag{font-size:8pt;font-weight:700;padding:3px 0;border-radius:5px;text-align:center;height:fit-content;letter-spacing:0}
+.tag.manual{background:var(--warn-soft);color:var(--warn)}
+.tag.ref{background:#f3f4f6;color:#6b7280}
+.item .t{font-size:11pt;font-weight:700;line-height:1.35;margin-bottom:3px;letter-spacing:-0.02em;text-wrap:balance}
+.item ul{margin:0 0 4px;padding-left:14px;color:#374151}
+.item li{margin:1px 0;text-wrap:pretty}
+.arr{color:var(--navy);font-weight:800}
+.item .src{font-size:8.5pt;color:var(--sub)}
+.item .src a{border:none;color:var(--navy)}
+.num{background:var(--hl);padding:0 3px;border-radius:3px;font-weight:700;color:var(--ink)}
+.empty{font-size:9pt;color:var(--sub);background:var(--soft);padding:6px 10px;border-radius:6px}
+.deal{border:1.5px solid var(--navy);border-radius:10px;overflow:hidden}
+.deal .dh{background:var(--navy);color:#fff;padding:8px 12px;font-weight:800;font-size:12pt;letter-spacing:-0.02em}
+.deal .dh small{display:block;font-weight:500;font-size:8.5pt;opacity:.85;margin-top:1px}
+.deal .db{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.deal .facts{padding:10px 12px;border-right:1px solid var(--line)}
+.deal .facts dl{margin:0;display:grid;grid-template-columns:52px 1fr;gap:3px 8px}
+.deal .facts dt{font-weight:800;color:var(--navy);font-size:9.5pt}
+.deal .facts dd{margin:0;font-size:9.5pt}
+.deal .flow{padding:10px 12px;background:var(--soft)}
+.deal .flow h4{margin:0 0 6px;font-size:9pt;color:var(--sub);font-weight:700}
+.node{background:#fff;border:1.5px solid var(--navy);border-radius:7px;padding:5px 8px;font-size:9pt;font-weight:700;text-align:center}
+.node small{display:block;font-weight:500;color:var(--sub);font-size:8pt}
+.arrow{display:flex;align-items:center;gap:6px;margin:4px 0 4px 18px;font-size:8.5pt;color:#374151}
+.arrow i{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:8px solid var(--navy)}
+.arrow b{color:var(--navy)}
+.steps{margin:8px 0 0;padding-left:16px;font-size:9pt}
+.steps li{margin:2px 0}
+.deal .point{grid-column:1/-1;background:var(--navy-soft);padding:8px 12px;font-size:9.5pt;border-top:1px solid var(--line)}
+.deal .point b{color:var(--navy)}
+.deal .src{grid-column:1/-1;font-size:8.5pt;color:var(--sub);padding:4px 12px 8px}
+.terms{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.term{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.term .k{font-weight:800;font-size:10.5pt;letter-spacing:-0.02em}
+.term .k span{font-weight:500;color:var(--sub);font-size:9pt}
+.term .d{font-size:9.5pt;color:#374151;margin-top:2px}
+.term .ex{font-size:9pt;color:var(--navy);margin-top:3px;background:#fff;border-left:3px solid var(--navy);padding:2px 6px}
+.insight{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;border-left:4px solid var(--navy);background:var(--navy-soft);padding:10px 12px;border-radius:0 8px 8px 0}
+.insight .link{font-size:8.5pt;font-weight:800;color:var(--navy);white-space:nowrap;padding-top:2px}
+.insight .link em{display:block;font-style:normal;font-weight:500;color:var(--sub)}
+.insight ol{margin:0;padding-left:16px}
+.insight li{margin:2px 0}
+.refband{font-size:8.5pt;font-weight:700;color:#6b7280;background:#f3f4f6;border-radius:6px;padding:4px 10px;margin-bottom:12px;letter-spacing:.02em}
+.cotab{border-collapse:collapse;width:100%;font-size:9pt;table-layout:fixed}
+.cotab col.c1{width:17%}.cotab col.c2{width:37%}.cotab col.c3{width:15%}.cotab col.c4{width:16%}.cotab col.c5{width:15%}
+.cotab th,.cotab td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.cotab tr:first-child th{background:var(--soft);color:var(--sub);font-size:8.5pt;font-weight:700}
+.cotab th .cn{font-weight:800;font-size:10pt;letter-spacing:-0.02em}
+.cotab th .cm{font-weight:500;color:var(--sub);font-size:8pt;margin-top:1px}
+.cotab td.sz{color:#374151}
+.cotab .szsrc{font-size:7.5pt;color:var(--sub);margin-top:2px}
+.cotab .szsrc.ok{color:var(--c2)}
+.rel{display:inline-block;font-size:8pt;font-weight:700;padding:2px 7px;border-radius:999px}
+.rel.cust{background:var(--c2s);color:var(--c2)} .rel.comp{background:var(--c4s);color:var(--c4)} .rel.pe{background:var(--c1s);color:var(--c1)} .rel.ref{background:#f3f4f6;color:#6b7280}
+.colegend{font-size:8pt;color:var(--sub);margin-top:6px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.bh{margin:10px 0 6px;font-size:10pt;color:#4b5563;font-weight:800}
+.bterms{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.bt{background:#fff;border:1px solid var(--line);border-radius:7px;padding:6px 9px}
+.bt .k{font-weight:800;font-size:10pt;letter-spacing:-0.02em}
+.bt .k span{font-weight:500;color:var(--sub);font-size:8.5pt}
+.bt .d{font-size:9pt;color:#374151;margin-top:1px;text-wrap:pretty}
+.bt .u{font-size:8.5pt;color:var(--navy);margin-top:2px}
+.bt .ex{font-size:8.5pt;color:#374151;margin-top:2px;background:var(--soft);padding:2px 6px;border-radius:4px}
+.sh.basic .n{background:#9ca3af}
+.sh.basic h2{color:#4b5563;font-weight:700}
+.sh.basic .skip{margin-left:auto;font-size:8pt;color:#6b7280;border:1px solid #d1d5db;border-radius:999px;padding:1px 8px}
+.basic-intro{font-size:9pt;color:#6b7280;margin:-2px 0 8px;padding-left:30px}
+.concept{border-color:#e5e7eb;background:#fcfcfd}
+.concept .ch{background:#f3f4f6}
+.concept .ch b{color:#374151}
+.concept h5{color:#4b5563}
+.concept .fam tr:first-child th{background:#f3f4f6;color:#4b5563}
+.concepts{display:grid;grid-template-columns:1fr;gap:10px}
+.concept{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.concept .ch{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--soft);padding:8px 12px;border-bottom:1px solid var(--line)}
+.concept .time{flex:none;font-size:8.5pt;color:#6b7280;border:1px solid #d1d5db;border-radius:999px;padding:2px 9px}
+.concept .quote{font-size:8.5pt;color:#4b5563;margin-top:2px;font-style:italic}
+.concept .quote em{color:var(--sub);font-style:normal}
+.concept .quiz summary{list-style:none;cursor:pointer;display:inline-block;margin-top:3px}
+.concept .quiz summary::-webkit-details-marker{display:none}
+.concept .btn{font-size:8.5pt;font-weight:700;color:#fff;background:#4b5563;border-radius:999px;padding:3px 11px}
+.concept details[open] .btn{background:#9ca3af}
+.concept .ch b{font-size:11.5pt;letter-spacing:-0.02em}
+.concept .ch b span{font-weight:500;color:var(--sub);font-size:9pt;margin-left:4px}
+.concept .cb{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.concept .col{padding:8px 12px;font-size:9.5pt}
+.concept .col+.col{border-left:1px solid var(--line)}
+.concept h5{margin:0 0 2px;font-size:8.5pt;color:var(--navy);font-weight:800;letter-spacing:0}
+.concept p{margin:0 0 6px}
+.concept .formula{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:9pt;background:#f3f4f6;padding:4px 8px;border-radius:5px;margin:2px 0 6px;display:inline-block}
+.concept .calc{background:var(--hl);padding:4px 8px;border-radius:5px;margin:2px 0 6px;font-size:9pt}
+.concept .uses{margin:0;padding-left:14px}
+.concept .fam{grid-column:1/-1;border-top:1px solid var(--line);padding:8px 12px}
+.concept .fam table{border-collapse:collapse;width:100%;font-size:9pt}
+.concept .fam th,.concept .fam td{border:1px solid var(--line);padding:4px 7px;text-align:left;vertical-align:top}
+.concept .fam tr:first-child th{background:var(--navy-soft);color:var(--navy);font-size:8.5pt}
+.concept .fam th{background:var(--soft);white-space:nowrap;font-weight:800}
+.concept .fam td.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:8.5pt;white-space:nowrap}
+.concept .fam td.lim{color:var(--sub)}
+.concept .example{grid-column:1/-1;border-top:1px solid var(--line);padding:8px 12px;background:#f7fbf9}
+.concept .example h5{color:var(--c2)}
+.concept .example .exnote{font-size:8.5pt;color:var(--sub);margin:0 0 4px}
+.concept .example table{border-collapse:collapse;width:100%;font-size:9pt}
+.concept .example th,.concept .example td{border:1px solid var(--line);padding:4px 7px;text-align:left;vertical-align:top}
+.concept .example tr:first-child th{background:var(--c2s);color:var(--c2);font-size:8.5pt;white-space:nowrap}
+.concept .example td.st{font-weight:800;white-space:nowrap}
+.concept .example td.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:8.5pt}
+.concept .example td.r{font-weight:800;color:var(--navy);white-space:nowrap;background:#fff}
+.concept .example tr.total td{background:var(--hl)}
+.concept .example .inputs{margin:6px 0 0;padding:5px 8px;background:#fff;border:1px dashed #cbd5e1;border-radius:5px;font-size:9pt}
+.concept .example .inputs b{color:var(--c2)}
+.concept .example .inputs ul{margin:2px 0 0;padding-left:14px}
+.concept .quiz{grid-column:1/-1;border-top:1px dashed var(--line);padding:7px 12px;font-size:9.5pt;background:#fffdf5}
+.concept .quiz.q2{background:#f4f8fb}
+.concept .quiz.q2 b{color:var(--acc,#1f5f8b)}
+.concept .quiz .q{margin:4px 0 8px}
+.concept .quiz b{color:var(--warn)}
+.concept .quiz details{margin-top:3px}
+.concept .quiz .ans{margin-top:3px;padding:5px 8px;background:#fff;border:1px solid var(--line);border-radius:5px}
+.glossary-add{margin-top:14px;padding:8px 10px;background:#fafafa;border:1px dashed #d1d5db;border-radius:6px}
+.glossary-add summary{font-size:8.5pt;color:var(--sub);cursor:pointer;font-weight:600}
+.glossary-add pre{margin-top:6px}
+.glossary-add pre{margin:0;white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:7.5pt;color:#4b5563;line-height:1.35}
+.ft{margin-top:12px;padding-top:6px;border-top:1px solid var(--line);font-size:8pt;color:var(--sub)}
+.theme{padding:8px 0;border-top:1px solid var(--line)}
+.theme .t{font-weight:800;font-size:11pt}
+.theme .ours{margin-top:3px;font-size:9.5pt;background:var(--navy-soft);padding:4px 8px;border-radius:5px}
+@media print{
+  details{display:block} details summary{list-style:none} details pre{display:block}
+  html,body{background:#fff;font-size:9.5pt;line-height:1.4}
+  .page{width:auto;min-height:auto;margin:0;padding:0 6mm;break-before:page}
+  .page:first-child{break-before:auto}
+  section{margin-bottom:12px}
+  .item,.deal,.term,.insight,.tile,.glossary-add,.concept,.bt,.hl,.cotab tr,.concept .example tr{break-inside:avoid}
+  section{break-inside:avoid}
+  section.co,section.long{break-inside:auto}
+  .sh,.bh,.hl-title,.cotab tr:first-child{break-after:avoid}
+  .headlines{break-inside:avoid}
+  .cotab{font-size:8.5pt} .cotab th,.cotab td{padding:4px 6px}
+  .colegend{break-before:avoid}
+  .concept .quiz details{display:block} .concept .quiz summary{display:none} .concept .quiz .ans{display:block}
+  .concept .btn{display:none}
+  .fab{display:none!important}
+  .kw{color:inherit;font-weight:inherit}
+  a{border:none}
+}
+</style></head><body><!--bnav--><style>.bnav{position:sticky;top:0;z-index:50;display:flex;gap:4px;align-items:center;flex-wrap:wrap;padding:8px 12px;background:#fff;border-bottom:1px solid #e5e7eb;font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:13px}.bnav a{padding:5px 12px;border-radius:999px;border:none!important;box-shadow:none!important;background:none;text-decoration:none;color:#374151;font-weight:700}.bnav a:hover{background:#f3f4f6}.bnav a.on{background:#0f3b66!important;color:#fff!important}.bnav .home{color:#111827;font-weight:800;margin-right:6px}.bnav .sp{flex:1}.bnav .td{color:#0f3b66}.bnav form{margin:0 4px 0 8px}.bnav input{font:inherit;font-size:13px;width:220px;max-width:46vw;padding:6px 12px;border:1px solid #d1d5db;border-radius:999px;background:#f9fafb;color:#111827;outline:none}.bnav input:focus{border-color:#0f3b66;background:#fff}@media print{.bnav{display:none!important}}</style><nav class="bnav"><a class="home" href="../../">Briefing Archive</a><a class="on" href="../../#daily">일간</a><a class="" href="../../#weekly">주간</a><a class="" href="../../#monthly">월간</a><a class="" href="../../#quarterly">분기</a><a class="" href="../../#annual">연간</a><a class="" href="../../glossary.html">용어집</a><form action="../../search.html" method="get"><input name="q" type="search" placeholder="지난 브리핑 검색" autocomplete="off"></form><span class="sp"></span><a class="td" href="../../latest/">오늘 브리핑</a></nav><!--/bnav-->
+<div class="page">
+  <div class="hd">
+    <div><h1>전략기획팀 Daily Briefing</h1><div class="sub">수집 범위: 최근 24시간, 전략기획팀</div></div>
+    <div class="date"><b>2026-12-11</b><span>금요일</span></div>
+  </div>
+<div class="note">수집 창 2026-12-10 06:30 ~ 2026-12-11 06:30 KST. 수집 부족: 2 PE/Deal 2건(국내 헬스케어 PE 신규 보도 없음), 3 리포트 해당 없음, 4 글로벌 1건. 언급 기업 규모는 금일 공시 원천 미조회.</div><div class="headlines"><div class="hl-title">오늘 한눈에</div><div class="hl s2"><div class="hl-main"><b>케이메디허브</b><span class="act">추가</span><b>액상 바이알 주사제 라인</b></div><div class="hl-cond">2028 GMP 목표</div><div class="hl-mean">공공 재단이 소량 주사제 생산 라인을 늘린다. 국내 주사제 수탁 시장에 비교 대상이 하나 추가.</div></div><div class="hl s1"><div class="hl-main"><b>Bausch Health</b><span class="act">인수 제안</span><b>Vanda Pharmaceuticals</b></div><div class="hl-cond">주당 $7.00, +66%</div><div class="hl-mean">답이 없자 제안을 공개해 이사회를 압박. 금융조달 조건이 없다는 점을 가격만큼 앞세웠다.</div></div><div class="hl s1"><div class="hl-main"><b>한화갤러리아</b><span class="act">경영권 매각</span><b>FG코리아(파이브가이즈)</b></div><div class="hl-cond">약 350억, 9% 잔류</div><div class="hl-mean">매도자가 일부 지분을 남기고 PE가 구주 + <span class="nb">신주(CPS)</span>를 함께 사는 구조.</div></div><div class="hl s4"><div class="hl-main"><b>BMS</b><span class="act">인수</span><b>Halia Therapeutics</b></div><div class="hl-cond">$1.8B + CVR</div><div class="hl-mean">빅파마가 경구 저분자 후보를 사며 성공 조건부 <span class="nb">대금(CVR)</span>을 붙였다.</div></div></div>
+  <section class="s2">
+    <div class="sh"><div class="n">1</div><h2>국내 제약, 바이오</h2><small>경쟁사, 고객사, 약가, DART 공시</small></div>
+    <div class="item"><div class="tag ">공공 CMO</div><div>
+      <div class="t">케이메디허브, 액상 바이알 주사제 라인 추가</div><ul><li>대구 첨복단지 케이메디허브가 의약품 스마트공장에 <span class="nb">액상 바이알 주사제<sup class="fn">1</sup></span> 일반주사제 생산라인을 추가하고 있다.</li><li>현재 설비/공정 검증 단계이며 <span class="num">2028년</span> GMP 인증이 목표다.</li><li>공공 재단의 소량 주사제 시생산, 위탁 능력이 늘어난다<br><span class="arr">→</span> 국내 소규모 주사제 수탁 시장의 비교 대상이 하나 추가</li></ul>
+      <div class="src"><a href="https://www.medifonews.com/news/article.html?no=220338">메디포뉴스</a>, 2026-12-10 18:03</div></div></div>
+    <div class="item"><div class="tag ">주사제 공급</div><div>
+      <div class="t">유나이티드제약 조비락스주, 품절 박락스 대체</div><ul><li>용인세브란스병원이 11월 <span class="nb">원내 처방목록(DC, Drug Committee) 등재<sup class="fn">2</sup></span>에서 한국유나이티드제약 아시클로버 주사제 '조비락스주 250mg'을 새로 올렸다.</li><li>같은 성분 '박락스'의 일시 품절에 따른 대체 등재다.</li><li>주사제 한 품목의 품절이 곧바로 경쟁 품목의 병원 진입으로 이어진 사례<br><span class="arr">→</span> 주사제는 공급 안정성이 영업 무기</li></ul>
+      <div class="src"><a href="https://www.medifonews.com/news/article.html?no=220338">메디포뉴스</a>, 2026-12-10 18:03</div></div></div>
+    <div class="item"><div class="tag ">내재화</div><div>
+      <div class="t">시지메드텍, 의정부 신공장 자체 생산 전환</div><ul><li>시지메드텍이 경추 유합용 케이지의 식약처 변경허가를 받아 의정부 신공장 자체 생산품을 국내에 공급할 수 있게 됐다.</li><li>회사는 자체 생산 전환으로 제조원가를 <span class="num">40~60%</span> 절감할 것으로 전망한다(회사 전망치).</li><li>외주에서 자체 생산으로 돌아선 <a class="kw" href="#t-makebuy" title="자체생산/외주 결정 - 클릭하면 기본 개념으로 이동">Make-or-Buy</a> 사례<br><span class="arr">→</span> 위탁 고객 이탈 논리를 거꾸로 보여줌</li></ul>
+      <div class="src"><a href="https://www.goodkyung.com/news/articleView.html?idxno=294372">굿모닝경제</a>, 2026-12-10 10:48</div></div></div>
+    <div class="item"><div class="tag ">수출 허가</div><div>
+      <div class="t">종근당바이오 톡신 '티엠버스', 인니 허가</div><ul><li>종근당바이오가 인도네시아 BPOM에서 보툴리눔 톡신 '티엠버스'의 미간주름 적응증 품목허가를 받았다.</li><li>독일 도입 균주 기반 A형 톡신이며 <span class="nb">HSA-Free<sup class="fn">3</sup></span> 제형이다.</li><li>톡신 제제 첫 할랄 인증을 내세워 무슬림 시장을 노린다<br><span class="arr">→</span> 동결건조 바이알 제품의 신흥국 수출 경로 참고</li></ul>
+      <div class="src"><a href="https://www.goodkyung.com/news/articleView.html?idxno=294372">굿모닝경제</a>, 2026-12-10 10:48</div></div></div>
+    <div class="item"><div class="tag ">주가</div><div>
+      <div class="t">코오롱티슈진 상한가, 전날 3자배정 뒤</div><ul><li>12월 10일 코오롱티슈진이 <span class="num">+30%</span>(10,200원<br><span class="arr">→</span> 13,260원) 상한가로 마감했다.</li><li>전일 브리핑의 코오롱 대상 1,000억 <a class="kw" href="#t-3rd-alloc" title="특정인에게 신주 배정 - 클릭하면 기본 개념으로 이동">3자배정 유상증자</a> 직후 흐름이다(상승 사유는 기사 미기재).</li><li>같은 날 5% 이상 상승 14개, 하락 3개 종목<br><span class="arr">→</span> 바이오 투자심리 회복 신호로 단정하기엔 이르다</li></ul>
+      <div class="src"><a href="https://www.medipana.com/news/articleView.html?idxno=423889">메디파나뉴스</a>, 2026-12-10 15:56</div></div></div>
+<ol class="footnotes"><li><b>액상 바이알 주사제</b> 유리병(바이알)에 액체 상태로 충전한 주사제. 동결건조 바이알보다 공정이 짧고 설비비가 낮다.</li><li><b>원내 처방목록(DC, Drug Committee) 등재</b> 병원 약사위원회 심의를 거쳐 원내에서 처방할 수 있는 약 목록에 오르는 것. 업계에서는 '랜딩'이라 부른다.</li><li><b>HSA-Free</b> 사람혈청알부민(HSA)을 안정제로 쓰지 않은 제형. 혈액 유래 성분에 따른 감염 우려를 줄인다.</li></ol>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-11</span></div>
+  <section class="s1">
+    <div class="sh"><div class="n">2</div><h2>PE / Deal</h2><small>헬스케어 PE 투자, 회수, 인수금융 (Exit 최우선)</small></div>
+    <div class="item"><div class="tag ">공개 제안</div><div>
+      <div class="t">Bausch, Vanda에 주당 $7 인수 제안</div><ul><li>Bausch Health가 Vanda Pharmaceuticals 전 주식을 주당 <span class="num">$7.00</span> 현금으로 사겠다는 <a class="kw" href="#t-nbp" title="구속력 없는 인수 제안 - 클릭하면 기본 개념으로 이동">Non-binding Proposal</a>을 12/10 공개했다.</li><li>11/30 종가 대비 66%, 30일 <a class="kw" href="#t-vwap" title="거래량가중평균가 - 클릭하면 기본 개념으로 이동">VWAP</a> 대비 80% <a class="kw" href="#t-premium" title="인수 프리미엄 - 클릭하면 기본 개념으로 이동">Premium</a>이며, <a class="kw" href="#t-fincond" title="금융조달 조건 - 클릭하면 기본 개념으로 이동">Financing Condition</a>은 없다.</li><li>약 30일 <a class="kw" href="#t-cdd" title="확인 실사 - 클릭하면 기본 개념으로 이동">Confirmatory Due Diligence</a>를 요구했고 이사회 답변 기한(12/7)이 지나 공개 압박으로 전환<br><span class="arr">→</span> 전형적 <a class="kw" href="#t-bearhug" title="베어허그 - 클릭하면 기본 개념으로 이동">Bear Hug</a></li></ul>
+      <div class="src"><a href="https://www.biospace.com/press-releases/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-for-7-00-per-share-in-an-all-cash-transaction">BioSpace (Bausch 보도자료)</a>, 2026-12-10 (미국)</div></div></div>
+    <div class="item"><div class="tag ">경영권 매각</div><div>
+      <div class="t">한화갤러리아, 파이브가이즈 H&Q에 매각</div><ul><li>한화갤러리아가 FG코리아(파이브가이즈 한국 운영사) 경영권을 국내 PE H&Q코리아에 넘긴다(약 <span class="num">350억</span>).</li><li>구주 200만3,900주 매각 + H&Q 대상 <a class="kw" href="#t-cps" title="전환우선주 - 클릭하면 기본 개념으로 이동">CPS</a> 99만주(약 173억) 신주 발행을 묶었다.</li><li>거래 후 지분은 H&Q 91%, 한화 9% 잔류(처분일 12/30)<br><span class="arr">→</span> 매도자 소수지분 유지형 Exit(헬스케어 아님, 구조 참고)</li></ul>
+      <div class="src"><a href="https://m.sedaily.com/article/20125315">서울경제</a>, 2026-12-10 17:35</div></div></div>
+    <div class="empty">국내 헬스케어 PE 투자/회수 신규 보도는 수집 창 내 확인되지 않음(더벨/인베스트조선/마켓인사이트는 검색 금지 매체). 맘스터치 본입찰(12월 예정)은 후속 보도 대기.</div>
+  </section>
+  <section class="s3">
+    <div class="sh"><div class="n">3</div><h2>컨설팅 / IB 리포트</h2><small>MBB, Big 4, IQVIA 등 (발행일 명시)</small></div>
+    <div class="empty">MBB, Big 4, IQVIA 등 최근 1~2주 신규 헬스케어/PE 리포트 발행분 확인되지 않음(IQVIA Institute 목록 최신분 6월). 참고로 SEC가 12/2 no-action letter로 'CVR Spin' 구조를 허용했다는 법률 해설 보도가 있음(BioSpace 12/9, 리포트 아님).</div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-11</span></div>
+  <section class="s4">
+    <div class="sh"><div class="n">4</div><h2>글로벌 트렌드</h2><small>케미컬 CDMO, 제네릭, 주사제 / 화장품 / 건기식</small></div>
+    <div class="item"><div class="tag ">합성의약품 M&A</div><div>
+      <div class="t">BMS, Halia 인수 $1.8B + CVR</div><ul><li>BMS가 경구 NEK7 저해제 ofirnoflast를 가진 Halia Therapeutics를 종결 시 현금 <span class="num">$1.8B</span>에 인수한다.</li><li>상업화 마일스톤 연동 <a class="kw" href="#t-cvr" title="조건부 가치권 - 클릭하면 기본 개념으로 이동">CVR</a>을 추가로 붙였다(금액 비공개).</li><li>적응증은 <span class="nb">MDS(골수이형성증후군)<sup class="fn">1</sup></span>, 임상 2a 단계<br><span class="arr">→</span> 빅파마의 경구 저분자 후보 확보 흐름, 상업화 시 합성 원료/완제 외주 수요로 연결</li></ul>
+      <div class="src"><a href="https://www.biospace.com/business/bms-brings-new-blood-to-reblozyl-franchise-with-1-8b-halia-acquisition">BioSpace</a>, 2026-12-10 (미국)</div></div></div>
+<ol class="footnotes"><li><b>MDS(골수이형성증후군)</b> 골수에서 정상 혈액세포가 제대로 만들어지지 않는 혈액암 계열 질환.</li></ol>
+    <div class="empty">케미컬 CDMO/제네릭 주사제/화장품/건기식 영역의 수집 창 내 신규 M&A, 증설, 규제 기사는 확인되지 않음(Fierce Pharma 제조 RSS 최신 12/2, 화장품 매체 최신 12/9).</div>
+  </section>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">5</div><h2>오늘의 딜</h2><small>누가, 무엇을, 왜, 어떤 구조로</small></div>
+    <div class="deal">
+      <div class="dh">Bausch Health → Vanda Pharmaceuticals, 공개 인수 제안<small>주당 $7.00 전액 현금, 비구속적 제안, 금융조달 조건 없음 (12/10 공개)</small></div>
+      <div class="db">
+        <div class="facts"><dl>
+          <dt>누가</dt><dd>Bausch Health (캐나다/미국 상장 특수제약사). 9/30 기준 현금 약 $2B(회사 제시)</dd>
+          <dt>무엇을</dt><dd>Vanda Pharmaceuticals 보통주 100%. BYSANTI(출시 예정), FANAPT LAI, NEREUS 보유</dd>
+          <dt>왜</dt><dd>Vanda 주가가 연초 대비 50% 넘게 하락하고 현금이 $264M → $140M으로 감소. Bausch는 자사 영업망으로 BYSANTI 출시 위험을 줄일 수 있다고 주장</dd>
+        </dl>
+        <ol class="steps"><li>11/30 비공개 서한으로 제안(주당 $7.00, 종가 $4.21 대비 66%)</li><li>자금: 보유 현금 및/또는 회전 신용한도.<br>금융조달 조건 없음<br><span class="arr">→</span> 매도자에게 "깨질 위험 낮음" 신호</li><li>이사회가 12/7까지 응답하지 않자 12/10 공개 → 베어허그로 전환</li><li>조건: 30일 확인 실사, 최종 계약서, Bausch 이사회 승인.<br>응하지 않으면 다른 타깃을 찾겠다고 명시</li></ol></div>
+        <div class="flow"><h4>거래 구조</h4><div class="node">Bausch Health<small>현금 + 리볼버로 조달</small></div><div class="arrow"><i></i><span><b>주당 $7.00</b> 현금 제안 (11/30 비공개 서한)</span></div><div class="node">Vanda 이사회<small>12/7 답변 기한 경과</small></div><div class="arrow"><i></i><span><b>12/10 공개</b> → 주주에게 직접 압박</span></div><div class="node">Vanda 주주<small>종가 대비 +66%, VWAP 대비 +80%</small></div><div class="arrow"><i></i><span>약 30일 확인 실사 + 본계약 협상 병행</span></div><div class="node">본계약(미정)<small>Bausch 이사회 승인, 통상 종결 조건</small></div></div>
+        <div class="point"><b>포인트</b> 가격(프리미엄)보다 "확실성"을 앞세운 제안이다. 30일 VWAP 기준 80%는 주가가 눌린 상태에서 계산된 숫자라 과장될 수 있고, FANAPT의 독점권 상실(2027-11)이 Vanda 이사회의 협상력을 낮춘다. 비상장 당사 Exit에는 공개 압박이 없지만, "가격 + 금융조달 조건 유무 + 실사 기간"을 한 표로 비교하는 입찰 평가 틀은 그대로 쓸 수 있다.</div>
+        <div class="src"><a href="https://www.biospace.com/press-releases/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-for-7-00-per-share-in-an-all-cash-transaction">BioSpace (Bausch 보도자료, 2026-12-10)</a></div>
+      </div>
+    </div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-11</span></div>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">6</div><h2>오늘의 용어</h2><small>glossary.md 미수록 용어만, 예시 1줄 포함</small></div>
+    <div class="terms"><div class="term"><div class="k">베어허그 <span>Bear Hug</span></div><div class="d">대상 회사 이사회에 높은 가격의 인수 제안을 보내고, 받아들이지 않으면 제안 내용을 공개해 주주와 여론으로 이사회를 압박하는 방식. 적대적 공개매수 직전 단계로 쓰인다.</div><div class="ex">예: Bausch는 11/30 비공개 서한 → 12/7 기한 경과 → 12/10 공개로 Vanda 이사회를 압박</div></div><div class="term"><div class="k">비구속적 인수 제안 <span>Non-binding Proposal (Indicative Offer)</span></div><div class="d">가격과 핵심 조건을 제시하지만 법적 구속력은 없는 인수 제안. 실사, 최종 계약서, 이사회 승인을 전제로 하며 어느 쪽이든 철회할 수 있다. 경쟁 입찰의 예비입찰 제안서도 같은 성격.</div><div class="ex">예: Bausch $7.00 제안은 30일 실사와 본계약 체결을 전제로 함</div></div><div class="term"><div class="k">확인 실사 <span>Confirmatory Due Diligence</span></div><div class="d">이미 가격과 핵심 조건을 정한 뒤, 큰 문제가 없는지 확인하는 짧은 마무리 실사. 전면 실사보다 범위가 좁고 기간이 짧아(보통 2~6주) 매수자의 자신감을 보여준다.</div><div class="ex">예: Bausch는 약 30일 확인 실사를 요구</div></div><div class="term"><div class="k">전환우선주 <span>Convertible Preferred Shares (CPS)</span></div><div class="d">배당, 잔여재산 분배에서 보통주보다 앞서고, 정해진 비율로 보통주로 바꿀 수 있는 우선주. 상환 청구권이 없다는 점에서 상환전환우선주(RCPS)와 다르며 회계상 자본으로 분류되기 쉽다.</div><div class="ex">예: H&Q는 FG코리아 구주와 함께 CPS 99만주(약 173억)를 인수</div></div><div class="term"><div class="k">원내 처방목록 등재(랜딩) <span>Hospital Formulary Listing (Landing)</span></div><div class="d">병원 약사위원회(DC) 심의를 통과해 해당 병원에서 처방할 수 있는 약 목록에 오르는 것. 주사제와 전문의약품은 병원 랜딩이 매출의 출발점이며, 경쟁품 품절 시 대체 등재가 빠르게 이뤄진다.</div><div class="ex">예: 유나이티드제약 조비락스주가 박락스 품절로 용인세브란스에 대체 등재</div></div></div>
+  </section>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">7</div><h2>제뉴원 시사점</h2></div>
+    <div class="insight"><div class="link">연결 항목<em>Exit / 설비투자</em></div><ol><li>Exit: Bausch-Vanda처럼 "금융조달 조건 없음 + 30일 확인 실사"는 매도자에게 가격만큼 중요한 확실성 조건. 맥쿼리 Exit 입찰 평가표에 가격, 프리미엄 기준(종가/VWAP), 자금 확약, 실사 기간을 나란히 두는 틀로 활용</li><li>설비투자: 케이메디허브(2028 GMP 목표) 등 공공/신규 주사제 라인이 늘고, 시지메드텍처럼 고객의 자체 생산 전환(원가 40~60% 절감 주장)도 나온다. 당사 동결건조 주사제는 공급 안정성과 원가로 "외주가 낫다"는 숫자를 고객에게 제시해야 함</li></ol></div>
+  </section>
+  <div class="ft">※ 요약/링크만 제공, 원문 복사 없음. <b>계산치</b>=기사 수치로 작성자가 산출, <b>추정/보도 기준</b>=미확인. 더벨/인베스트조선/마켓인사이트/링크드인은 사용자 수동 입력분만 반영. 별지(주간 글로벌 트렌드)는 월요일에만 포함.</div>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-11</span></div>
+<div class="refband">여기부터 참조</div>  <section class="co">
+    <div class="sh"><div class="n" style="background:#6b7280">8</div><h2>언급 기업</h2><small>참조</small></div>
+    <table class="cotab"><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup><tr><th>회사명</th><th>사업군</th><th>규모</th><th>출현 배경</th><th>당사 관계</th></tr><tr><th><div class="cn">Bausch Health</div><div class="cm">캐나다/미국, NYSE/TSX, 특수제약</div></th><td>위장관, 피부, 신경 분야 전문의약품과 안과(Bausch + Lomb 지분) 사업. 2026-12 Vanda 인수 제안</td><td class="sz">SEC 공시 미조회<div class="szsrc">공시 원천 미조회(금일 시간 제약)</div></td><td>2 PE/Deal, 5 오늘의 딜: Vanda 인수 제안자</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">Vanda Pharmaceuticals</div><div class="cm">미국, NASDAQ, 중추신경계 제약</div></th><td>조현병 치료제 FANAPT(LAI 포함), BYSANTI(출시 예정), NEREUS 보유</td><td class="sz">SEC 공시 미조회<div class="szsrc">공시 원천 미조회(금일 시간 제약)</div></td><td>5 오늘의 딜: 인수 대상</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">Bristol Myers Squibb</div><div class="cm">미국, NYSE, 빅파마</div></th><td>항암, 혈액, 면역 분야 글로벌 제약사. Reblozyl(MDS 빈혈) 보유</td><td class="sz">SEC 공시 미조회<div class="szsrc">공시 원천 미조회(금일 시간 제약)</div></td><td>4 글로벌: Halia $1.8B 인수</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">Halia Therapeutics</div><div class="cm">미국, 비상장, 바이오텍</div></th><td>경구 NEK7 저해제 ofirnoflast(MDS, 임상 2a) 개발</td><td class="sz">비공개<div class="szsrc">비상장, IR 수치 없음</div></td><td>4 글로벌: BMS 인수 대상</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">H&Q코리아</div><div class="cm">한국, 비상장, PE 운용사</div></th><td>국내 중견 PE. 소비재, 헬스케어 등 바이아웃</td><td class="sz">비공개<div class="szsrc">운용사 사이트 AUM 미조회</div></td><td>2 PE/Deal: FG코리아 경영권 인수</td><td><span class="rel pe">PE/투자자</span></td></tr><tr><th><div class="cn">한화갤러리아</div><div class="cm">한국, KOSPI, 유통</div></th><td>백화점, 프리미엄 F&B 사업. FG코리아 9% 잔류</td><td class="sz">DART 코드 미등록<div class="szsrc">dart_corpcodes.md 미등록</div></td><td>2 PE/Deal: 파이브가이즈 매도자</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">케이메디허브</div><div class="cm">한국, 공공재단, 의약품 생산 지원</div></th><td>대구경북첨단의료산업진흥재단. 의약품 스마트공장에서 시생산, 위탁 지원</td><td class="sz">비공개<div class="szsrc">공공기관, 공시 대상 아님</div></td><td>1 국내: 액상 바이알 주사제 라인 추가</td><td><span class="rel comp">경쟁/비교대상</span></td></tr><tr><th><div class="cn">한국유나이티드제약</div><div class="cm">한국, KOSPI, 제약</div></th><td>개량신약, 주사제 등 전문의약품 제조사</td><td class="sz">DART 코드 미등록<div class="szsrc">dart_corpcodes.md 미등록</div></td><td>1 국내: 조비락스주 원내 대체 등재</td><td><span class="rel cust">고객/잠재고객</span></td></tr><tr><th><div class="cn">시지메드텍</div><div class="cm">한국, KOSDAQ, 의료기기</div></th><td>척추 임플란트 등 정형외과 의료기기. 의정부 신공장 자체 생산 전환</td><td class="sz">DART 코드 미등록<div class="szsrc">dart_corpcodes.md 미등록</div></td><td>1 국내: 자체 생산 전환, 원가 절감</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">종근당바이오</div><div class="cm">한국, KOSPI, 원료의약품/바이오</div></th><td>원료의약품(API), 보툴리눔 톡신 티엠버스</td><td class="sz">DART 코드 미등록<div class="szsrc">dart_corpcodes.md 미등록</div></td><td>1 국내: 티엠버스 인니 허가</td><td><span class="rel cust">고객/잠재고객</span></td></tr><tr><th><div class="cn">코오롱티슈진</div><div class="cm">한국, KOSDAQ, 바이오</div></th><td>골관절염 세포유전자치료제 TG-C 개발</td><td class="sz">DART 코드 미등록<div class="szsrc">dart_corpcodes.md 미등록</div></td><td>1 국내: 상한가(+30%)</td><td><span class="rel ref">참고</span></td></tr></table>
+    <div class="colegend"><span class="rel cust">고객/잠재고객</span><span class="rel comp">경쟁/비교대상</span><span class="rel pe">PE/투자자</span><span class="rel ref">참고</span>, 규모는 공시 원천(DART 사업/분기보고서 / SEC 10-K/10-Q / 회사 IR)에서만 수집. 원천 없으면 "비공개". 기사/증권사 수치 사용 안 함</div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-11</span></div>
+    <section class="long">
+    <div class="sh basic"><div class="n">9</div><h2>기본 개념</h2><small>금일 브리핑에 사용된 경영/금융 용어 · 선택</small></div>
+    <div class="basic-intro">A. 금일 용어 정리(정의, 주요 용례, 예시) → B. 심화(정의, 계산 예시 표, 동일 계열 개념 비교, 적용, 문제 - 정답은 버튼). 업계/기술 용어는 각 섹션 하단 각주.</div>
+    <h4 class="bh">A. 용어 정리 <small style="font-weight:500;color:var(--sub)">본문 용어 클릭 시 이동</small></h4>
+    <div class="bterms"><div class="bt" id="t-makebuy"><div class="k">자체생산/외주 결정 <span>Make-or-Buy</span></div><div class="d">생산을 직접 할지 외부(CDMO)에 맡길지를 원가, 속도, 역량으로 비교해 정하는 것. 오늘 시지메드텍이 외주 → 자체 생산으로 전환.</div><div class="u">▸ CDMO 영업, 고객 이탈 분석</div><div class="ex">예: 외주 단가 100, 자체 생산 단가 50이면 연 10만 개 기준 원가 차이 500만 단위</div></div><div class="bt" id="t-3rd-alloc"><div class="k">제3자배정 유상증자 <span>Third-party Allotment</span></div><div class="d">기존 주주가 아닌 특정인에게 신주를 배정하는 증자. 오늘 코오롱티슈진 주가 배경(전일 1,000억).</div><div class="u">▸ 바이오 자금 조달, 전략투자 유치</div><div class="ex">예: 주가 1만원, 10% 할인 9,000원에 1,000억 → 약 1,111만주 신주</div></div><div class="bt" id="t-nbp"><div class="k">비구속적 인수 제안 <span>Non-binding Proposal</span></div><div class="d">법적 구속력이 없는 가격/조건 제안. 실사, 본계약을 전제로 한다. 오늘 Bausch의 Vanda 제안.</div><div class="u">▸ 예비입찰, 공개 인수 제안</div><div class="ex">예: 주당 $7 제안 → 실사 후 $6.5로 낮아질 수도 있음(가정)</div></div><div class="bt" id="t-vwap"><div class="k">거래량가중평균가 <span>VWAP</span></div><div class="d">일정 기간 체결가를 거래량으로 가중 평균한 주가. 오늘 Vanda 30일 VWAP $3.88.</div><div class="u">▸ 프리미엄, 증자 발행가 기준</div><div class="ex">예: 100주 @$4 + 300주 @$3.8 → VWAP $3.85</div></div><div class="bt" id="t-premium"><div class="k">인수 프리미엄 <span>Takeover Premium</span></div><div class="d">제안가가 기준 주가보다 몇 % 높은지. 오늘 종가 대비 66%, VWAP 대비 80%.</div><div class="u">▸ 상장사 인수가 비교</div><div class="ex">예: $7 ÷ $4.21 - 1 = 66%(계산치)</div></div><div class="bt" id="t-fincond"><div class="k">금융조달 조건 <span>Financing Condition</span></div><div class="d">매수자가 자금을 못 구하면 해제할 수 있는 조건. Bausch 제안은 이 조건 없음.</div><div class="u">▸ 입찰 비교, 거래 확실성</div><div class="ex">예: 같은 가격이면 금융조달 조건 없는 제안이 우위</div></div><div class="bt" id="t-cdd"><div class="k">확인 실사 <span>Confirmatory Due Diligence</span></div><div class="d">가격 합의 후 문제 유무만 확인하는 짧은 실사. Bausch는 약 30일.</div><div class="u">▸ 우선협상 후 단계</div><div class="ex">예: 전면 실사 8주 vs 확인 실사 4주</div></div><div class="bt" id="t-bearhug"><div class="k">베어허그 <span>Bear Hug</span></div><div class="d">높은 가격 제안을 공개해 이사회를 압박하는 방식. 오늘 Bausch의 12/10 공개.</div><div class="u">▸ 상장사 인수 전술</div><div class="ex">예: 기한 12/7 경과 → 12/10 공개</div></div><div class="bt" id="t-cps"><div class="k">전환우선주 <span>CPS</span></div><div class="d">보통주로 전환 가능한 우선주. 오늘 H&Q가 FG코리아 CPS 99만주(약 173억) 인수.</div><div class="u">▸ PE 신주 투자</div><div class="ex">예: 1:1 전환, 99만주 → 보통주 99만주</div></div><div class="bt" id="t-cvr"><div class="k">조건부 가치권 <span>CVR</span></div><div class="d">조건 달성 시 추가 대금을 받을 권리. 오늘 BMS-Halia에 상업화 마일스톤 CVR.</div><div class="u">▸ 바이오 M&A 가치 차이 메우기</div><div class="ex">예: 현금 $1.8B + 매출 목표 달성 시 추가 지급(금액 비공개)</div></div></div>
+    <h4 class="bh">B. 심화</h4>
+<div class="concepts"><div class="concept">
+      <div class="ch"><div><b>인수 프리미엄(기준 주가별)<span>Takeover Premium vs Close / VWAP</span></b><div class="quote">"$7.00 per share represents a 66% premium to the November 30 closing price and 80% to the 30-day VWAP" <em>- Bausch Health 보도자료, 2026-12-10 (요지)</em></div></div><span class="time">약 15분</span></div>
+      <div class="cb">
+        <div class="col"><h5>① 정의</h5><p>제안가가 "어느 시점, 어느 방식의" 기준 주가보다 몇 % 높은지. 같은 제안이라도 기준을 종가로 잡느냐 30일 VWAP로 잡느냐에 따라 숫자가 달라지며, 주가가 하락 중이면 기간이 긴 평균일수록 프리미엄이 작게, 상승 중이면 크게 나온다(오늘은 주가가 VWAP보다 높아 VWAP 기준이 더 큼).</p><h5>계산식</h5><div class="formula">프리미엄 = 제안가 ÷ 기준주가 - 1 / 지분가치 = 제안가 × 희석주식수 / EV = 지분가치 + 순차입금</div><h5>오늘 수치로</h5><div class="calc">$7.00 ÷ $4.21 - 1 = 66.3% / $7.00 ÷ $3.88 - 1 = 80.4% (계산치). 지분가치는 주식수 미기재로 산출 생략</div></div>
+        <div class="col"><h5>③ 많이 쓰는 곳, 당사 적용</h5><ul class="uses"><li>상장사 인수 검토: 종가, VWAP, 52주 고가 3개 기준을 함께 제시해 프리미엄 과장 여부 판단</li><li>당사 Exit(비상장): 프리미엄 대신 비교 CDMO 딜의 내재 EV/EBITDA로 제안가의 높낮이 판단</li><li>당사 IPO 후 매각 시나리오: 매수자가 어느 기준 주가를 쓰는지가 맥쿼리 회수액 협상 포인트</li></ul></div>
+        <div class="example"><h5>①-1 계산 예시: 가상 상장 CDMO A사 인수 제안의 프리미엄 → EV → 멀티플</h5><div class="exnote">수치는 전부 가정이며 설명용으로 단순화한 모델. 실제 평가에서는 항목별 가정을 실사 자료로 대체.</div>
+          <table><tr><th>단계</th><th>입력값(가정)</th><th>계산</th><th>결과</th><th>설명</th></tr><tr><td class="st">① 기준 주가</td><td>최근 종가 10,000원 / 30일 VWAP 9,000원</td><td class="f">-</td><td class="r">10,000 / 9,000원</td><td>기준이 2개면 둘 다 계산</td></tr><tr><td class="st">② 제안가</td><td>주당 15,000원</td><td class="f">-</td><td class="r">15,000원</td><td>매수자 제시</td></tr><tr><td class="st">③ 종가 대비</td><td>15,000 ÷ 10,000 - 1</td><td class="f">15000/10000-1</td><td class="r">50.0%</td><td>헤드라인용</td></tr><tr><td class="st">④ VWAP 대비</td><td>15,000 ÷ 9,000 - 1</td><td class="f">15000/9000-1</td><td class="r">66.7%</td><td>주가 눌린 구간이면 더 커짐</td></tr><tr><td class="st">⑤ 지분가치</td><td>희석주식수 1,000만주</td><td class="f">15,000 × 1,000만</td><td class="r">1,500억</td><td>매도 주주 수령 총액</td></tr><tr><td class="st">⑥ EV</td><td>순차입금 300억</td><td class="f">1,500 + 300</td><td class="r">1,800억</td><td>회사 전체 가격</td></tr><tr class="total"><td class="st">⑦ 내재 멀티플</td><td>EBITDA 150억</td><td class="f">1,800 ÷ 150</td><td class="r">12.0배</td><td>비교 딜과 맞춰 보는 숫자</td></tr></table><div class="inputs"><b>당사에 적용할 때 바꿔 넣을 입력값</b><ul><li>당사 EBITDA(최근 12개월, 조정 기준)</li><li>순차입금(인수금융 포함, 종결일 기준 정의)</li><li>비상장이므로 "기준 주가" 대신 최근 비교 딜 멀티플을 프리미엄 비교 기준으로 사용</li></ul></div></div>
+        <div class="fam"><h5>② 개념 맵: 인수 가격을 읽는 지표</h5>
+          <table><tr><th>지표</th><th>공식</th><th>언제 쓰나</th><th>한계</th></tr><tr><th>종가 대비 프리미엄</th><td class="f">제안가/종가-1</td><td>헤드라인, 언론 보도</td><td class="lim">하루 주가 변동에 민감</td></tr><tr><th>VWAP 대비 프리미엄</th><td class="f">제안가/VWAP-1</td><td>조작/급등락 영향 제거</td><td class="lim">기간 선택에 따라 달라짐</td></tr><tr><th>52주 최고가 대비</th><td class="f">제안가/52주고가-1</td><td>주주 "본전" 심리 확인</td><td class="lim">과거 거품 반영 가능</td></tr><tr><th>내재 EV/EBITDA</th><td class="f">EV/EBITDA</td><td>비상장 포함 딜 간 비교</td><td class="lim">EBITDA 정의 차이</td></tr><tr><th>대가의 현재가치</th><td class="f">Σ 대가 할인</td><td>현금/주식/이연 혼합 비교</td><td class="lim">할인율 주관</td></tr></table></div>
+        <div class="quiz"><h5>④ 개념 확인 (기초 → 응용 → 당사 적용), 풀어본 뒤 정답 확인</h5><div class="q"><b>Q1.</b> 제안가 12,000원, 종가 8,000원, 30일 VWAP 10,000원일 때 두 기준의 프리미엄은?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">종가 대비 50%(12/8-1), VWAP 대비 20%(12/10-1). 주가가 최근 하락해 종가가 VWAP보다 낮은 경우다.</div></details></div><div class="q"><b>Q2.</b> 예시 표에서 제안가가 그대로인데 순차입금이 300억 → 600억으로 늘면 EV와 멀티플은?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">지분가치 1,500억 불변, EV 2,100억, 멀티플 14.0배(2,100/150). 같은 주당 가격이라도 매수자가 떠안는 부채가 늘면 실질 가격(EV 멀티플)은 높아진다.</div></details></div><div class="q"><b>Q3.</b> 당사(비상장) EBITDA 600억(가정), 순차입금 2,500억(가정), 비교 딜 멀티플 11배라면 지분가치는?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">EV 6,600억(600×11) - 순차입금 2,500억 = 지분가치 4,100억. 프리미엄은 쓰지 않고 멀티플로 역산한다.</div></details></div></div><div class="quiz q2"><h5>⑤ 실무 적용 (당사 업무 상황에서 이 개념을 쓰는 법), 모범답안 + 체크포인트</h5><div class="q"><b>P1.</b> [Exit 입찰 비교, 가정] 맥쿼리가 당사 매각에서 두 제안을 받았다. A: EV 7,000억, 금융조달 조건 있음, 전면 실사 10주. B: EV 6,700억, 조건 없음, 확인 실사 4주. 어떻게 비교하나?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">모범답안: 헤드라인은 A가 300억 높지만, A의 금융조달 실패 확률과 긴 실사 중 리트레이드 위험을 할인해야 한다. 예: A 성사확률 85%, 실사 후 가격 3% 인하 가능성을 반영하면 기대 EV 약 5,770억(7,000×0.97×0.85)으로 B보다 낮을 수 있다. 체크포인트: ① 커밋먼트 레터 유무 ② 실사 범위/기간 ③ 해지 수수료(역수수료) 조항</div></details></div><div class="q"><b>P2.</b> [상장사 볼트온 검토, 가정] 상장 주사제 CDMO B사 종가 20,000원, 30일 VWAP 17,000원. 이사회 보고용으로 제안가 24,000원의 프리미엄을 어떻게 표기하나?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">모범답안: 종가 대비 20%, VWAP 대비 41%(계산치)를 함께 적고, 주가 상승 구간이라 VWAP 기준이 커 보인다는 점을 주석으로 단다. 체크포인트: ① 기준 기간(1일/1주/1개월) 명시 ② 비교 딜 평균 프리미엄과 비교 ③ EV/EBITDA로 재확인</div></details></div><div class="q"><b>P3.</b> [베어허그 대응, 가정] 당사 IPO 후 지분 40%가 시장에 있을 때, 경쟁사가 비공개 서한으로 주당 30% 프리미엄을 제안하고 1주 내 답을 요구했다. 첫 대응은?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">모범답안: 이사회가 독립 자문사를 선임해 제안의 적정성(내재 멀티플, 자금 확약)을 검토하고, 답변 기한 연장 또는 비공개 협상 창구를 마련한다. 체크포인트: ① 공시 의무(풍문 시 해명공시) ② 대주주(맥쿼리) 입장 정리 ③ 정관상 방어 장치 점검</div></details></div></div>
+      </div></div></div>  <details class="glossary-add"><summary>■ 오늘 추가된 용어 (glossary.md 누적 형식, 생성 작업이 자동 반영)</summary>
+<pre>### 2026-12-11
+| 용어 | 풀이 | 당사 관점 |
+|---|---|---|
+| 베어허그(Bear Hug) | 대상 회사 이사회에 높은 가격의 인수 제안을 보내고, 받아들이지 않으면 제안 내용을 공개해 주주와 여론으로 이사회를 압박하는 방식. 적대적 공개매수 직전 단계로 쓰인다. | 상장 후 지분이 분산되면 당사도 대상이 될 수 있음. 상장사 인수 검토 시 공개 전 비공개 서한 단계에서 협상 여지를 먼저 확인 |
+| 비구속적 인수 제안(Non-binding Proposal (Indicative Offer)) | 가격과 핵심 조건을 제시하지만 법적 구속력은 없는 인수 제안. 실사, 최종 계약서, 이사회 승인을 전제로 하며 어느 쪽이든 철회할 수 있다. 경쟁 입찰의 예비입찰 제안서도 같은 성격. | 맥쿼리 Exit 예비입찰에서 받는 제안서가 이 형태. 가격보다 전제 조건(실사 범위, 자금 확약)이 얼마나 붙었는지로 진지함을 판단 |
+| 확인 실사(Confirmatory Due Diligence) | 이미 가격과 핵심 조건을 정한 뒤, 큰 문제가 없는지 확인하는 짧은 마무리 실사. 전면 실사보다 범위가 좁고 기간이 짧아(보통 2~6주) 매수자의 자신감을 보여준다. | 당사 매각 시 우선협상 단계의 확인 실사 기간과 범위를 짧게 묶어야 리트레이드(가격 재협상) 여지가 줄어듦 |
+| 전환우선주(Convertible Preferred Shares (CPS)) | 배당, 잔여재산 분배에서 보통주보다 앞서고, 정해진 비율로 보통주로 바꿀 수 있는 우선주. 상환 청구권이 없다는 점에서 상환전환우선주(RCPS)와 다르며 회계상 자본으로 분류되기 쉽다. | PE가 당사에 신주로 추가 투자하거나 성장 자금을 넣을 때 쓰는 증권. 전환비율과 우선배당률이 맥쿼리 지분 희석 폭을 결정 |
+| 원내 처방목록 등재(랜딩)(Hospital Formulary Listing (Landing)) | 병원 약사위원회(DC) 심의를 통과해 해당 병원에서 처방할 수 있는 약 목록에 오르는 것. 주사제와 전문의약품은 병원 랜딩이 매출의 출발점이며, 경쟁품 품절 시 대체 등재가 빠르게 이뤄진다. | 당사 수탁 주사제 고객사의 병원 랜딩 수가 곧 생산 물량. 공급 안정성(품절 이력 없음)이 고객사의 랜딩 경쟁력 |
+</pre></details>
+  </section>
+</div>
+<div class="fab ret" id="retbtn" onclick="goBack()">↩ 원문으로</div><div class="fab top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ 맨 위</div>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest('a.kw');if(!a)return;sessionStorage.setItem('retY',String(window.scrollY));document.getElementById('retbtn').style.display='block';});
+function goBack(){var y=sessionStorage.getItem('retY');if(y!==null){history.replaceState(null,'',location.pathname);window.scrollTo({top:parseInt(y,10),behavior:'smooth'});}document.getElementById('retbtn').style.display='none';}
+</script>
+</body></html>
