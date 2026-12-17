@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta name="robots" content="noindex,nofollow"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>전략기획팀 Daily Briefing | 2026-12-18</title>
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
+:root{
+  --ink:#111827; --sub:#6b7280; --line:#e5e7eb; --bg:#fff; --soft:#f9fafb;
+  --navy:#0f3b66; --navy-soft:#e8f0f8;
+  --c1:#1d4ed8; --c1s:#e8eefc;
+  --c2:#0f766e; --c2s:#e3f3f1;
+  --c3:#6d28d9; --c3s:#efe9fb;
+  --c4:#b45309; --c4s:#fdf1e0;
+  --hl:#fff3b0; --warn:#92400e; --warn-soft:#fef3c7;
+}
+*{box-sizing:border-box}
+.nb{white-space:nowrap}
+html,body{margin:0;background:#eef0f3;color:var(--ink);
+  font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:10.5pt;line-height:1.5;letter-spacing:-0.01em;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit;text-decoration:none;border-bottom:1px solid #cbd5e1}
+a:hover{border-color:var(--navy)}
+.page{background:var(--bg);width:210mm;margin:14px auto;padding:12mm 14mm 12mm;position:relative}
+.page section+section{margin-top:22px;padding-top:16px;border-top:2px solid var(--line)}
+.mini{display:flex;justify-content:space-between;font-size:8pt;color:var(--sub);border-bottom:1px solid var(--line);padding-bottom:4px;margin-bottom:12px}
+.mini b{color:var(--ink)}
+.hd{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:12px}
+.hd h1{margin:0;font-size:20pt;font-weight:800;letter-spacing:-0.03em}
+.hd .sub{font-size:9pt;color:var(--sub);margin-top:2px}
+.hd .date{text-align:right}
+.hd .date b{display:block;font-size:16pt;font-weight:800}
+.hd .date span{font-size:9pt;color:var(--sub)}
+.note{font-size:8.5pt;color:var(--warn);background:var(--warn-soft);padding:5px 10px;border-radius:6px;margin-bottom:12px}
+.headlines{border:1.5px solid var(--ink);border-radius:10px;padding:8px 12px 6px;margin-bottom:16px}
+.hl-title{font-size:8.5pt;font-weight:800;color:var(--sub);letter-spacing:.02em;margin-bottom:4px}
+.hl{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:6px 0;border-top:1px solid var(--line)}
+.hl:first-of-type{border-top:none}
+.hl-main{font-size:11.5pt;font-weight:800;letter-spacing:-0.02em;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.hl-main .act{font-size:9pt;font-weight:700;color:#fff;background:var(--navy);padding:1px 7px;border-radius:4px}
+.hl.s1 .act{background:var(--c1)} .hl.s2 .act{background:var(--c2)} .hl.s4 .act{background:var(--c4)} .hl.s3 .act{background:var(--c3)}
+.hl-cond{font-size:9.5pt;font-weight:700;color:var(--navy);white-space:nowrap;text-align:right}
+.hl-mean{grid-column:1/-1;font-size:9.5pt;color:#374151;text-wrap:pretty}
+.kw{border-bottom:1.5px dotted var(--navy);cursor:pointer;padding-bottom:0;white-space:nowrap;color:var(--navy);font-weight:600}
+.kw:hover{background:var(--navy-soft)}
+.bt:target{border-color:var(--navy);box-shadow:0 0 0 3px var(--navy-soft);background:#fffdf0}
+.fab{position:fixed;right:18px;z-index:50;background:var(--navy);color:#fff;font-size:9.5pt;font-weight:700;padding:8px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.18);cursor:pointer;user-select:none}
+.fab.top{bottom:18px}
+.fab.ret{bottom:60px;display:none;background:#b45309}
+sup.fn{white-space:nowrap}
+sup.fn{font-size:7pt;color:var(--navy);font-weight:800;margin-left:1px}
+.footnotes{margin:6px 0 0;padding:6px 10px 6px 24px;background:var(--soft);border-radius:6px;font-size:8.5pt;color:#4b5563}
+.footnotes li{margin:1px 0}
+.footnotes b{color:var(--ink)}
+.glance{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.tile{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.tile .k{font-size:8pt;color:var(--sub);font-weight:600;letter-spacing:0}
+.tile .v{font-size:15pt;font-weight:800;letter-spacing:-0.03em;line-height:1.15;margin:2px 0}
+.tile .d{font-size:8pt;color:var(--sub)}
+section{margin-bottom:16px}
+.sh{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.sh .n{width:22px;height:22px;border-radius:6px;color:#fff;font-weight:800;font-size:10pt;display:flex;align-items:center;justify-content:center}
+.sh h2{margin:0;font-size:12.5pt;font-weight:800;letter-spacing:-0.02em}
+.sh small{font-size:8.5pt;color:var(--sub);font-weight:500;margin-left:2px}
+.s1 .n{background:var(--c1)} .s2 .n{background:var(--c2)} .s3 .n{background:var(--c3)} .s4 .n{background:var(--c4)}
+.s1 .tag{background:var(--c1s);color:var(--c1)} .s2 .tag{background:var(--c2s);color:var(--c2)}
+.s3 .tag{background:var(--c3s);color:var(--c3)} .s4 .tag{background:var(--c4s);color:var(--c4)}
+.item{display:grid;grid-template-columns:62px 1fr;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:none}
+.tag{font-size:8pt;font-weight:700;padding:3px 0;border-radius:5px;text-align:center;height:fit-content;letter-spacing:0}
+.tag.manual{background:var(--warn-soft);color:var(--warn)}
+.tag.ref{background:#f3f4f6;color:#6b7280}
+.item .t{font-size:11pt;font-weight:700;line-height:1.35;margin-bottom:3px;letter-spacing:-0.02em;text-wrap:balance}
+.item ul{margin:0 0 4px;padding-left:14px;color:#374151}
+.item li{margin:1px 0;text-wrap:pretty}
+.arr{color:var(--navy);font-weight:800}
+.item .src{font-size:8.5pt;color:var(--sub)}
+.item .src a{border:none;color:var(--navy)}
+.num{background:var(--hl);padding:0 3px;border-radius:3px;font-weight:700;color:var(--ink)}
+.empty{font-size:9pt;color:var(--sub);background:var(--soft);padding:6px 10px;border-radius:6px}
+.deal{border:1.5px solid var(--navy);border-radius:10px;overflow:hidden}
+.deal .dh{background:var(--navy);color:#fff;padding:8px 12px;font-weight:800;font-size:12pt;letter-spacing:-0.02em}
+.deal .dh small{display:block;font-weight:500;font-size:8.5pt;opacity:.85;margin-top:1px}
+.deal .db{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.deal .facts{padding:10px 12px;border-right:1px solid var(--line)}
+.deal .facts dl{margin:0;display:grid;grid-template-columns:52px 1fr;gap:3px 8px}
+.deal .facts dt{font-weight:800;color:var(--navy);font-size:9.5pt}
+.deal .facts dd{margin:0;font-size:9.5pt}
+.deal .flow{padding:10px 12px;background:var(--soft)}
+.deal .flow h4{margin:0 0 6px;font-size:9pt;color:var(--sub);font-weight:700}
+.node{background:#fff;border:1.5px solid var(--navy);border-radius:7px;padding:5px 8px;font-size:9pt;font-weight:700;text-align:center}
+.node small{display:block;font-weight:500;color:var(--sub);font-size:8pt}
+.arrow{display:flex;align-items:center;gap:6px;margin:4px 0 4px 18px;font-size:8.5pt;color:#374151}
+.arrow i{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:8px solid var(--navy)}
+.arrow b{color:var(--navy)}
+.steps{margin:8px 0 0;padding-left:16px;font-size:9pt}
+.steps li{margin:2px 0}
+.deal .point{grid-column:1/-1;background:var(--navy-soft);padding:8px 12px;font-size:9.5pt;border-top:1px solid var(--line)}
+.deal .point b{color:var(--navy)}
+.deal .src{grid-column:1/-1;font-size:8.5pt;color:var(--sub);padding:4px 12px 8px}
+.terms{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.term{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.term .k{font-weight:800;font-size:10.5pt;letter-spacing:-0.02em}
+.term .k span{font-weight:500;color:var(--sub);font-size:9pt}
+.term .d{font-size:9.5pt;color:#374151;margin-top:2px}
+.term .ex{font-size:9pt;color:var(--navy);margin-top:3px;background:#fff;border-left:3px solid var(--navy);padding:2px 6px}
+.insight{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;border-left:4px solid var(--navy);background:var(--navy-soft);padding:10px 12px;border-radius:0 8px 8px 0}
+.insight .link{font-size:8.5pt;font-weight:800;color:var(--navy);white-space:nowrap;padding-top:2px}
+.insight .link em{display:block;font-style:normal;font-weight:500;color:var(--sub)}
+.insight ol{margin:0;padding-left:16px}
+.insight li{margin:2px 0}
+.refband{font-size:8.5pt;font-weight:700;color:#6b7280;background:#f3f4f6;border-radius:6px;padding:4px 10px;margin-bottom:12px;letter-spacing:.02em}
+.cotab{border-collapse:collapse;width:100%;font-size:9pt;table-layout:fixed}
+.cotab col.c1{width:17%}.cotab col.c2{width:37%}.cotab col.c3{width:15%}.cotab col.c4{width:16%}.cotab col.c5{width:15%}
+.cotab th,.cotab td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.cotab tr:first-child th{background:var(--soft);color:var(--sub);font-size:8.5pt;font-weight:700}
+.cotab th .cn{font-weight:800;font-size:10pt;letter-spacing:-0.02em}
+.cotab th .cm{font-weight:500;color:var(--sub);font-size:8pt;margin-top:1px}
+.cotab td.sz{color:#374151}
+.cotab .szsrc{font-size:7.5pt;color:var(--sub);margin-top:2px}
+.cotab .szsrc.ok{color:var(--c2)}
+.rel{display:inline-block;font-size:8pt;font-weight:700;padding:2px 7px;border-radius:999px}
+.rel.cust{background:var(--c2s);color:var(--c2)} .rel.comp{background:var(--c4s);color:var(--c4)} .rel.pe{background:var(--c1s);color:var(--c1)} .rel.ref{background:#f3f4f6;color:#6b7280}
+.colegend{font-size:8pt;color:var(--sub);margin-top:6px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.bh{margin:10px 0 6px;font-size:10pt;color:#4b5563;font-weight:800}
+.bterms{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.bt{background:#fff;border:1px solid var(--line);border-radius:7px;padding:6px 9px}
+.bt .k{font-weight:800;font-size:10pt;letter-spacing:-0.02em}
+.bt .k span{font-weight:500;color:var(--sub);font-size:8.5pt}
+.bt .d{font-size:9pt;color:#374151;margin-top:1px;text-wrap:pretty}
+.bt .u{font-size:8.5pt;color:var(--navy);margin-top:2px}
+.bt .ex{font-size:8.5pt;color:#374151;margin-top:2px;background:var(--soft);padding:2px 6px;border-radius:4px}
+.sh.basic .n{background:#9ca3af}
+.sh.basic h2{color:#4b5563;font-weight:700}
+.sh.basic .skip{margin-left:auto;font-size:8pt;color:#6b7280;border:1px solid #d1d5db;border-radius:999px;padding:1px 8px}
+.basic-intro{font-size:9pt;color:#6b7280;margin:-2px 0 8px;padding-left:30px}
+.concept{border-color:#e5e7eb;background:#fcfcfd}
+.concept .ch{background:#f3f4f6}
+.concept .ch b{color:#374151}
+.concept h5{color:#4b5563}
+.concept .fam tr:first-child th{background:#f3f4f6;color:#4b5563}
+.concepts{display:grid;grid-template-columns:1fr;gap:10px}
+.concept{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.concept .ch{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--soft);padding:8px 12px;border-bottom:1px solid var(--line)}
+.concept .time{flex:none;font-size:8.5pt;color:#6b7280;border:1px solid #d1d5db;border-radius:999px;padding:2px 9px}
+.concept .quote{font-size:8.5pt;color:#4b5563;margin-top:2px;font-style:italic}
+.concept .quote em{color:var(--sub);font-style:normal}
+.concept .quiz summary{list-style:none;cursor:pointer;display:inline-block;margin-top:3px}
+.concept .quiz summary::-webkit-details-marker{display:none}
+.concept .btn{font-size:8.5pt;font-weight:700;color:#fff;background:#4b5563;border-radius:999px;padding:3px 11px}
+.concept details[open] .btn{background:#9ca3af}
+.concept .ch b{font-size:11.5pt;letter-spacing:-0.02em}
+.concept .ch b span{font-weight:500;color:var(--sub);font-size:9pt;margin-left:4px}
+.concept .cb{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.concept .col{padding:8px 12px;font-size:9.5pt}
+.concept .col+.col{border-left:1px solid var(--line)}
+.concept h5{margin:0 0 2px;font-size:8.5pt;color:var(--navy);font-weight:800;letter-spacing:0}
+.concept p{margin:0 0 6px}
+.concept .formula{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:9pt;background:#f3f4f6;padding:4px 8px;border-radius:5px;margin:2px 0 6px;display:inline-block}
+.concept .calc{background:var(--hl);padding:4px 8px;border-radius:5px;margin:2px 0 6px;font-size:9pt}
+.concept .uses{margin:0;padding-left:14px}
+.concept .fam{grid-column:1/-1;border-top:1px solid var(--line);padding:8px 12px}
+.concept .fam table{border-collapse:collapse;width:100%;font-size:9pt}
+.concept .fam th,.concept .fam td{border:1px solid var(--line);padding:4px 7px;text-align:left;vertical-align:top}
+.concept .fam tr:first-child th{background:var(--navy-soft);color:var(--navy);font-size:8.5pt}
+.concept .fam th{background:var(--soft);white-space:nowrap;font-weight:800}
+.concept .fam td.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:8.5pt;white-space:nowrap}
+.concept .fam td.lim{color:var(--sub)}
+.concept .example{grid-column:1/-1;border-top:1px solid var(--line);padding:8px 12px;background:#f7fbf9}
+.concept .example h5{color:var(--c2)}
+.concept .example .exnote{font-size:8.5pt;color:var(--sub);margin:0 0 4px}
+.concept .example table{border-collapse:collapse;width:100%;font-size:9pt}
+.concept .example th,.concept .example td{border:1px solid var(--line);padding:4px 7px;text-align:left;vertical-align:top}
+.concept .example tr:first-child th{background:var(--c2s);color:var(--c2);font-size:8.5pt;white-space:nowrap}
+.concept .example td.st{font-weight:800;white-space:nowrap}
+.concept .example td.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:8.5pt}
+.concept .example td.r{font-weight:800;color:var(--navy);white-space:nowrap;background:#fff}
+.concept .example tr.total td{background:var(--hl)}
+.concept .example .inputs{margin:6px 0 0;padding:5px 8px;background:#fff;border:1px dashed #cbd5e1;border-radius:5px;font-size:9pt}
+.concept .example .inputs b{color:var(--c2)}
+.concept .example .inputs ul{margin:2px 0 0;padding-left:14px}
+.concept .quiz{grid-column:1/-1;border-top:1px dashed var(--line);padding:7px 12px;font-size:9.5pt;background:#fffdf5}
+.concept .quiz.q2{background:#f4f8fb}
+.concept .quiz.q2 b{color:var(--acc,#1f5f8b)}
+.concept .quiz .q{margin:4px 0 8px}
+.concept .quiz b{color:var(--warn)}
+.concept .quiz details{margin-top:3px}
+.concept .quiz .ans{margin-top:3px;padding:5px 8px;background:#fff;border:1px solid var(--line);border-radius:5px}
+.glossary-add{margin-top:14px;padding:8px 10px;background:#fafafa;border:1px dashed #d1d5db;border-radius:6px}
+.glossary-add summary{font-size:8.5pt;color:var(--sub);cursor:pointer;font-weight:600}
+.glossary-add pre{margin-top:6px}
+.glossary-add pre{margin:0;white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:7.5pt;color:#4b5563;line-height:1.35}
+.ft{margin-top:12px;padding-top:6px;border-top:1px solid var(--line);font-size:8pt;color:var(--sub)}
+.theme{padding:8px 0;border-top:1px solid var(--line)}
+.theme .t{font-weight:800;font-size:11pt}
+.theme .ours{margin-top:3px;font-size:9.5pt;background:var(--navy-soft);padding:4px 8px;border-radius:5px}
+@media print{
+  details{display:block} details summary{list-style:none} details pre{display:block}
+  html,body{background:#fff;font-size:9.5pt;line-height:1.4}
+  .page{width:auto;min-height:auto;margin:0;padding:0 6mm;break-before:page}
+  .page:first-child{break-before:auto}
+  section{margin-bottom:12px}
+  .item,.deal,.term,.insight,.tile,.glossary-add,.concept,.bt,.hl,.cotab tr,.concept .example tr{break-inside:avoid}
+  section{break-inside:avoid}
+  section.co,section.long{break-inside:auto}
+  .sh,.bh,.hl-title,.cotab tr:first-child{break-after:avoid}
+  .headlines{break-inside:avoid}
+  .cotab{font-size:8.5pt} .cotab th,.cotab td{padding:4px 6px}
+  .colegend{break-before:avoid}
+  .concept .quiz details{display:block} .concept .quiz summary{display:none} .concept .quiz .ans{display:block}
+  .concept .btn{display:none}
+  .fab{display:none!important}
+  .kw{color:inherit;font-weight:inherit}
+  a{border:none}
+}
+</style></head><body><!--bnav--><style>.bnav{position:sticky;top:0;z-index:50;display:flex;gap:4px;align-items:center;flex-wrap:wrap;padding:8px 12px;background:#fff;border-bottom:1px solid #e5e7eb;font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:13px}.bnav a{padding:5px 12px;border-radius:999px;border:none!important;box-shadow:none!important;background:none;text-decoration:none;color:#374151;font-weight:700}.bnav a:hover{background:#f3f4f6}.bnav a.on{background:#0f3b66!important;color:#fff!important}.bnav .home{color:#111827;font-weight:800;margin-right:6px}.bnav .sp{flex:1}.bnav .td{color:#0f3b66}.bnav form{margin:0 4px 0 8px}.bnav input{font:inherit;font-size:13px;width:220px;max-width:46vw;padding:6px 12px;border:1px solid #d1d5db;border-radius:999px;background:#f9fafb;color:#111827;outline:none}.bnav input:focus{border-color:#0f3b66;background:#fff}@media print{.bnav{display:none!important}}</style><nav class="bnav"><a class="home" href="../../">Briefing Archive</a><a class="on" href="../../#daily">일간</a><a class="" href="../../#weekly">주간</a><a class="" href="../../#monthly">월간</a><a class="" href="../../#quarterly">분기</a><a class="" href="../../#annual">연간</a><a class="" href="../../glossary.html">용어집</a><form action="../../search.html" method="get"><input name="q" type="search" placeholder="지난 브리핑 검색" autocomplete="off"></form><span class="sp"></span><a class="td" href="../../latest/">오늘 브리핑</a></nav><!--/bnav-->
+<div class="page">
+  <div class="hd">
+    <div><h1>전략기획팀 Daily Briefing</h1><div class="sub">수집 범위: 최근 24시간, 전략기획팀</div></div>
+    <div class="date"><b>2026-12-18</b><span>금요일</span></div>
+  </div>
+<div class="note">수집 창: 2026-12-17 06:30 ~ 2026-12-18 06:30 KST(24시간). 영업일. 리포트는 최근 1~2주 발행분(1건), 글로벌은 2건만 확인. 언급 기업 규모: DART 코드 미등록(HK이노엔, 대웅제약), SEC EDGAR는 이번 실행에서 접근 승인 대기로 미조회 → 회사 발표치만 표기.</div>
+<div class="headlines"><div class="hl-title">오늘 한눈에</div><div class="hl s1"><div class="hl-main"><b>Altor</b><span class="act">인수</span><b>Wellma(건기식 CDMO)</b></div><div class="hl-cond">가격 비공개</div><div class="hl-mean">설립 5년, 15개 사이트를 모은 CDMO 플랫폼이 PE에 팔리고 매도자는 일부 재투자<br><span class="arr">→</span> 당사 Exit 구조 참고 선례</div></div><div class="hl s2"><div class="hl-main"><b>HK이노엔</b><span class="act">기술수출</span><b>메나리니(케이캡 유럽)</b></div><div class="hl-cond">최대 7,631억</div><div class="hl-mean">국산 신약이 47개국 판권을 넘겼다. 확정 금액(업프론트)은 미공개라 총액은 상한으로 읽어야 함</div></div><div class="hl s3"><div class="hl-main"><b>PwC</b><span class="act">집계</span><b>제약/LS M&A</b></div><div class="hl-cond">$281B, +74%</div><div class="hl-mean">2027년에도 딜이 이어지고 지급은 마일스톤, 이연 대가로 나눠 주는 구조가 늘어난다는 전망</div></div><div class="hl s4"><div class="hl-main"><b>Biocodex</b><span class="act">인수</span><b>Teva 프랑스 브랜드 3종</b></div><div class="hl-cond">약 €100M</div><div class="hl-mean">빅 제네릭사가 비핵심 브랜드를 정리하고 중견사가 사들이는 흐름. 생산처는 그대로 유지</div></div></div>
+  <section class="s2">
+    <div class="sh"><div class="n">1</div><h2>국내 제약, 바이오</h2><small>경쟁사, 고객사, 약가, DART 공시</small></div>
+    <div class="item"><div class="tag ">라이선싱</div><div>
+      <div class="t">HK이노엔, 케이캡 유럽 47개국 최대 7,631억 기술수출</div><ul><li>HK이노엔이 이탈리아 <span class="nb">메나리니(Menarini)</span>와 케이캡의 유럽, 튀르키예, CIS 일부 등 47개국 <a class="kw" href="#t-license-out" title="약물 권리를 해외 회사에 넘기고 대가를 받는 계약 - 클릭하면 기본 개념으로 이동">기술수출</a> 계약을 맺었다.</li><li>총액은 약 €530M(<span class="num">7,631억</span>)이며 <a class="kw" href="#t-upfront" title="계약 시 먼저 받는 돈 - 클릭하면 기본 개념으로 이동">업프론트</a>, 마일스톤, 로열티 구분은 공개되지 않았다(보도 기준).</li><li>유럽 출시 시 완제품 생산 주체(자체/현지 위탁)는 미공개<br><span class="arr">→</span> 국내 생산 후 수출 구조면 국내 CMO 물량 변수.</li></ul>
+      <div class="src"><a href="https://www.medipana.com/news/articleView.html?idxno=424387">메디파나뉴스</a>, 2026-12-17 09:57</div></div></div>
+    <div class="item"><div class="tag ">약가정책</div><div>
+      <div class="t">혁신형 제약기업 신규 인증, 성탄 전후 발표 예상</div><ul><li>복지부의 신규 <a class="kw" href="#t-innov-cert" title="R&D 요건을 충족한 제약사를 3년 단위로 인증하는 제도 - 클릭하면 기본 개념으로 이동">혁신형 제약기업 인증</a> 발표가 이달 하순으로 거론되며, 50여 곳 신청 중 10여 곳 선정이 예상된다(보도 기준).</li><li>올해부터 상대평가가 65점 이상 절대평가로 바뀌고 세부 지표는 25개에서 17개로 줄었다.</li><li>신규 제네릭 <a class="kw" href="#t-price-rate" title="오리지널 대비 제네릭 상한가 비율 - 클릭하면 기본 개념으로 이동">약가 산정률</a>은 기본 45%, 인증 기업은 최대 4년간 <span class="num">60%</span><br><span class="arr">→</span> 인증 여부가 고객사 수탁 단가 여력을 가른다.</li></ul>
+      <div class="src"><a href="https://www.pharmnews.com/news/articleView.html?idxno=309052">팜뉴스</a>, 2026-12-18 05:59</div></div></div>
+    <div class="item"><div class="tag ">품질</div><div>
+      <div class="t">대웅제약, 성장호르몬 <span class="nb">카트리지주<sup class="fn">1</sup></span> 1개 로트 회수</div><ul><li>대웅제약이 케어트로핀 제조번호 1건(2025-09 제조)을 <span class="nb">2등급 회수<sup class="fn">2</sup></span>로 자진 회수한다.</li><li>시판 후 12개월차 <span class="nb">안정성시험<sup class="fn">3</sup></span>에서 주성분 산화체가 순도 기준을 넘었고 원인은 미확인이다.</li><li>이상사례 보고는 없다고 회사는 밝혔다<br><span class="arr">→</span> 주사제 품질 이슈는 단일 로트라도 고객사의 생산처 점검으로 이어진다.</li></ul>
+      <div class="src"><a href="https://www.medipana.com/news/articleView.html?idxno=424420">메디파나뉴스</a>, 2026-12-17</div></div></div>
+    <div class="item"><div class="tag ">해외투자</div><div>
+      <div class="t">대웅 투자 베트남 트라파코, 식품용 탈크 사용 논란</div><ul><li>대웅제약이 2017년 <a class="kw" href="#t-pef" title="PE, 기관 자금을 모아 비상장, 경영권 지분에 투자하는 펀드 - 클릭하면 기본 개념으로 이동">사모펀드</a>를 통해 지분을 산 트라파코(대웅, 미래에셋 펀드 합산 약 40%)가 2023~2025년 식품용 탈크를 의약품 21개, 1,347개 로트에 썼다.</li><li>베트남 당국은 10월 과태료와 사용 중지를 명령했고, 12월 14일 USP 기준 충족을 이유로 회수 근거는 없다고 발표했다.</li><li>현지 매체는 석면 검사 근거의 독립 검증을 요구 중<br><span class="arr">→</span> 원료 등급 관리가 해외 투자 자산의 평판 리스크로 번진 사례.</li></ul>
+      <div class="src"><a href="https://www.creditnews.kr/news/articleView.html?idxno=33932">한국신용신문</a>, 2026-12-17 21:01</div></div></div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-18</span></div>
+  <section class="s1">
+    <div class="sh"><div class="n">2</div><h2>PE / Deal</h2><small>헬스케어 PE 투자, 회수, 인수금융 (Exit 최우선)</small></div>
+    <div class="item"><div class="tag ">Exit</div><div>
+      <div class="t">북유럽 PE Altor, 건기식 CDMO Wellma 인수</div><ul><li>Altor가 Systematic Growth로부터 스톡홀름 기반 건기식 <span class="nb">CDMO<sup class="fn">4</sup></span> Wellma를 인수하기로 했다.<br>가격은 비공개.</li><li>Wellma는 2021년 설립 후 유럽, 미국에 <span class="num">15개</span> 개발/생산 사이트를 모은 <a class="kw" href="#t-buy-build" title="플랫폼 인수 후 볼트온을 연달아 붙이는 전략 - 클릭하면 기본 개념으로 이동">Buy-and-build</a> 플랫폼이다.</li><li>매도자, 경영진, 사이트 창업자가 대금 상당 부분을 <a class="kw" href="#t-rollover" title="매각 대금 일부를 새 인수 구조에 재투자(롤오버) - 클릭하면 기본 개념으로 이동">Reinvest</a>한다<br><span class="arr">→</span> 창업 5년 만의 PE Exit.</li></ul>
+      <div class="src"><a href="https://www.globenewswire.com/news-release/2026/12/17/3423270/0/en/altor-acquires-wellma-from-systematic-growth.html">GlobeNewswire (Altor)</a>, 2026-12-17 16:30 KST</div></div></div>
+    <div class="item"><div class="tag ">Take-private</div><div>
+      <div class="t">Inflexion 계열 Rosemont, Aytu 인수 종결</div><ul><li>영국 PE Inflexion이 투자한 Rosemont Pharmaceuticals가 나스닥 상장 CNS 전문 제약사 Aytu BioPharma 인수를 마쳤다.</li><li>대가는 주당 <span class="num">$2.70</span> <a class="kw" href="#t-all-cash" title="인수 대금 전부를 현금으로 지급 - 클릭하면 기본 개념으로 이동">All-cash</a>이며, 총액은 보도자료에 없다.</li><li><a class="kw" href="#t-tender" title="정해진 가격, 기간에 전 주주로부터 주식을 사겠다는 공개 제안 - 클릭하면 기본 개념으로 이동">Tender Offer</a> 만료 후 종결(11월 발표 건 후속)<br><span class="arr">→</span> PE 포트폴리오사가 상장사를 사서 미국에 진출하는 볼트온형 경로.</li></ul>
+      <div class="src"><a href="https://www.globenewswire.com/news-release/2026/12/17/3423598/0/en/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion.html">GlobeNewswire (Rosemont)</a>, 2026-12-17 23:08 KST</div></div></div>
+    <div class="item"><div class="tag ref">참고</div><div>
+      <div class="t">스틱, 미리캐피탈 유수홀딩스 공개매수 "동일가" 호평</div><ul><li>기업지배구조포럼은 스틱인베스트먼트, 미리캐피탈이 최대주주 일가 37.2%와 일반주주 잔여 47.5%를 같은 주당 13,000원에 사는 구조를 모범 사례로 평가했다.</li><li>총 3,736억 중 약 1,297억은 NH투자증권 <a class="kw" href="#t-acq-fin" title="인수 대금용 차입 - 클릭하면 기본 개념으로 이동">인수금융</a>으로 조달한다(보도 기준).</li><li>포럼은 국회 의무공개매수 법안 재검토를 촉구<br><span class="arr">→</span> 비헬스케어 건이나 상장사 매각 시 가격 구조 선례로 참고.</li></ul>
+      <div class="src"><a href="https://view.asiae.co.kr/article/2026121714223946017">아시아경제</a>, 2026-12-17 14:22</div></div></div>
+  </section>
+  <section class="s3">
+    <div class="sh"><div class="n">3</div><h2>컨설팅 / IB 리포트</h2><small>MBB, Big 4, IQVIA 등 (발행일 명시)</small></div>
+    <div class="item"><div class="tag ">PwC</div><div>
+      <div class="t">PwC 제약/LS Deals 2027: 11월까지 M&A $281B, +74%</div><ul><li>PwC는 바이오파마와 제약 서비스 M&A 규모가 11/30 기준 <span class="num">$281B</span>로 전년 대비 74% 늘었다고 <span class="nb">집계했다(S&P Capital IQ 기반)</span>.</li><li>2027년에도 특허 <span class="nb">만료(LOE)</span> 압박으로 파이프라인 보강 딜이 이어지고, $1B~$15B 구간 거래가 중심이 될 것으로 봤다.</li><li>고금리로 마일스톤, 로열티, <a class="kw" href="#t-deferred" title="종결 후 나눠 주는 확정 대금 - 클릭하면 기본 개념으로 이동">Deferred Consideration</a> 같은 위험분담 구조가 계속 핵심<br><span class="arr">→</span> PE <a class="kw" href="#t-dry" title="미투자 약정 자금 - 클릭하면 기본 개념으로 이동">Dry Powder</a>도 경쟁 가세.</li></ul>
+      <div class="src"><a href="https://www.pwc.com/us/en/industries/health-industries/library/pharma-life-sciences-deals-outlook.html">PwC US (발행 2026-12-15)</a>, 발행 2026-12-15</div></div></div>
+    <div class="empty">최근 1~2주 신규 발행분 중 기존 브리핑 미수록 건은 1건만 확인(McKinsey 11/30, PwC 헬스서비스판은 기존 수록).</div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-18</span></div>
+  <section class="s4">
+    <div class="sh"><div class="n">4</div><h2>글로벌 트렌드</h2><small>케미컬 CDMO, 제네릭, 주사제 / 화장품 / 건기식</small></div>
+    <div class="item"><div class="tag ">제네릭/OTC</div><div>
+      <div class="t">Biocodex, Teva 프랑스 브랜드 3종 약 €100M 인수</div><ul><li>프랑스 Biocodex가 Teva Santé로부터 Spasfon, Vogalène, Vogalib의 프랑스 권리와 <span class="nb">판매허가(MA)<sup class="fn">5</sup></span>를 약 <span class="num">€100M</span>에 산다.</li><li>포트폴리오 연매출은 약 €<span class="nb">45M(Biocodex 발표치)</span>으로, 거래가는 매출의 약 2.2배(계산치)다.</li><li>생산, 유통은 바뀌지 않고 업무는 2027년 2분기까지 순차 이전<br><span class="arr">→</span> Teva의 <a class="kw" href="#t-carve" title="대기업이 사업 일부를 떼어 파는 것 - 클릭하면 기본 개념으로 이동">Carve-out</a>형 브랜드 정리.</li></ul>
+      <div class="src"><a href="https://finance.yahoo.com/healthcare/articles/biocodex-acquires-spasfon-vogal-ne-160500110.html">Yahoo Finance (Biocodex 보도자료)</a>, 2026-12-17 08:05 PST</div></div></div>
+    <div class="item"><div class="tag ">펩타이드</div><div>
+      <div class="t">PeptiDream, Lilly와 펩타이드 협력 확대: 업프론트 $65M</div><ul><li>일본 PeptiDream이 Eli Lilly와 2016년 시작한 거대고리 펩타이드 발굴 플랫폼 협력을 확대하고 업프론트 <span class="num">$65M</span>을 받는다.</li><li>추가 개발 대금과 순매출 로열티 조건이 있으나 금액은 공개되지 않았다.</li><li>발굴 단계 계약으로 생산 조건은 없다<br><span class="arr">→</span> 합성 펩타이드 <span class="nb">API<sup class="fn">6</sup></span> 수요 확대의 선행 신호.</li></ul>
+      <div class="src"><a href="https://www.contractpharma.com/breaking-news/peptidream-expands-eli-lilly-partnership-in-65m-deal/">Contract Pharma</a>, 2026-12-17</div></div></div>
+    <div class="empty">건기식 CDMO 건(Wellma)은 2 PE/Deal에 수록. 수집 창 내 주사제/화장품 ODM 신규 딜은 확인되지 않음.</div>
+  </section>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">5</div><h2>오늘의 딜</h2><small>누가, 무엇을, 왜, 어떤 구조로</small></div>
+    <div class="deal">
+      <div class="dh">Altor → Wellma: 건기식 CDMO 플랫폼의 PE 간 이전<small>2026-12-17 발표, 가격 비공개, 규제 승인 후 종결 (보도자료 기준)</small></div>
+      <div class="db">
+        <div class="facts"><dl>
+          <dt>누가</dt><dd>Altor(북유럽 PE, 펀드 누적 약정 €12B 이상, 회사 발표)</dd>
+          <dt>무엇을</dt><dd>Wellma: 2021년 Systematic Growth가 세운 건기식 CDMO, 유럽/미국 15개 사이트</dd>
+          <dt>왜</dt><dd>소비자 헬스 브랜드의 외주 확대 + 흩어진 중소 제조사를 묶은 플랫폼의 성장 투자. 매도자는 5년 만에 회수하면서 업사이드는 남김</dd>
+        </dl>
+        <ol class="steps"><li>2021~2026: Systematic Growth가 중소 건기식 제조사를 연이어 <span class="nb">인수(Buy-and-build)</span>해 15개 사이트 플랫폼 구성.</li><li>2026-12-17: Altor와 인수 계약 서명, 매도자 측이 대금 상당 부분을 새 구조에 재투자(롤오버).</li><li>자문: Jefferies(리드), Nordea 재무, Snellman 법률, PwC 재무/세무, BCG 커머셜<br><span class="arr">→</span> 규제 승인 후 종결.</li><li>경영진 유지 → 사이트 창업자까지 지분을 남겨 통합 후 이탈 위험을 줄이는 설계.</li></ol></div>
+        <div class="flow"><h4>거래 구조</h4><div class="node">Systematic Growth<small>설립자, 매도자</small></div><div class="arrow"><i></i><span>경영권 지분 매각 (현금)</span></div><div class="node">Altor 펀드<small>신규 대주주</small></div><div class="arrow"><i></i><span>매도자, 경영진, 사이트 창업자 재투자</span></div><div class="node">Wellma 신규 지주<small>Altor + 롤오버 주주</small></div><div class="arrow"><i></i><span>100% 보유</span></div><div class="node">Wellma<small>15개 개발/생산 사이트</small></div></div>
+        <div class="point"><b>포인트</b> 판 쪽이 현금 회수와 지분 잔류를 동시에 한 구조. 당사 Exit에서 맥쿼리가 100% 현금 매각 대신 일부 롤오버를 받으면 매수자 풀은 넓어지고 회수 현금은 줄어든다. 15개 사이트를 하나로 묶어 "플랫폼 멀티플"을 받는 것이 Buy-and-build의 핵심.</div>
+        <div class="src"><a href="https://www.globenewswire.com/news-release/2026/12/17/3423270/0/en/altor-acquires-wellma-from-systematic-growth.html">GlobeNewswire, Altor acquires Wellma from Systematic Growth (2026-12-17)</a></div>
+      </div>
+    </div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-18</span></div>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">6</div><h2>오늘의 용어</h2><small>glossary.md 미수록 용어만, 예시 1줄 포함</small></div>
+    <div class="terms"><div class="term"><div class="k">커머셜 실사 <span>Commercial Due Diligence, CDD</span></div><div class="d">시장 규모, 고객 이탈률, 경쟁 구도, 성장 가정이 사업계획과 맞는지 외부 컨설팅사가 검증하는 실사. 재무/법률 실사와 별도로 진행하며 매수자 가격의 근거가 된다. Wellma 딜에서 BCG가 맡았다.</div><div class="ex">예: 상위 5개 고객 매출 비중 60%, 평균 계약 잔여 2년이면 CDD가 매출 가정을 할인할 근거</div></div><div class="term"><div class="k">의약품 회수 등급 <span>Drug Recall Classification</span></div><div class="d">회수 대상 의약품의 위해성을 1~3등급으로 나눈 식약처 기준. 1등급은 중대한 위해, 2등급은 일시적 또는 의학적으로 회복 가능한 위해, 3등급은 위해 가능성이 낮은 경우. 등급에 따라 회수 기한과 공표 방식이 다르다.</div><div class="ex">예: 케어트로핀 1개 로트 2등급 회수. 1개 로트 1만 개, 회수비 개당 5,000원 가정이면 직접비 5천만원</div></div><div class="term"><div class="k">판매허가 이전 <span>Marketing Authorization Transfer</span></div><div class="d">의약품 판매 승인(MA)의 보유 명의를 다른 회사로 바꾸는 절차. 브랜드를 사도 허가 명의가 넘어와야 직접 판매할 수 있어, 이전 완료까지 매도자가 판매를 대행하는 전환 기간을 둔다.</div><div class="ex">예: Biocodex는 12/17 효력 발생 후 2027년 2분기까지 단계 이전</div></div><div class="term"><div class="k">동일가 공개매수 <span>Equal Price Tender Offer (Best Price Rule)</span></div><div class="d">경영권 지분을 산 가격과 같은 가격으로 나머지 일반주주 지분도 사들이는 공개매수. 대주주만 경영권 프리미엄을 받는 것을 막는다. 미국은 공개매수 기간 중 최고가 지급 원칙(Best Price Rule)이 있다.</div><div class="ex">예: 유수홀딩스: 대주주 37.2%와 잔여 47.5% 모두 13,000원, 총 3,736억</div></div><div class="term"><div class="k">컨슈머 헬스 <span>Consumer Healthcare</span></div><div class="d">처방 없이 소비자가 직접 사는 일반의약품(OTC), 건강기능식품, 생활건강 제품 사업. 전문의약품보다 약가 규제가 약하고 브랜드, 유통이 경쟁력이다. 빅파마가 분사, 매각하는 경우가 많다.</div><div class="ex">예: Spasfon 등 3종 연매출 €45M에 €100M, 매출의 약 2.2배</div></div></div>
+  </section>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">7</div><h2>제뉴원 시사점</h2></div>
+    <div class="insight"><div class="link">연결 항목<em>Exit 구조 / M&A / Pharma사업부</em></div><ol><li>Wellma는 설립 5년 만에 15개 사이트를 묶어 PE에 팔면서 매도자, 경영진이 일부를 재투자했다 → 맥쿼리 Exit 협상에서 "일부 롤오버 + 경영진 잔류"를 옵션으로 두면 매수자 풀(재무적 매수자)이 넓어진다(Exit 구조).</li><li>혁신형 인증 여부에 따라 제네릭 약가가 60% vs 45%로 갈린다 → 연말 인증 결과로 고객사별 수탁 단가 협상 여력을 재분류하고, 건기식/OTC CDMO(Wellma, Biocodex 사례)는 볼트온 후보 탐색 범위로 검토(M&A, Pharma사업부).</li></ol></div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-18</span></div>
+<div class="refband">여기부터 참조 (8 언급 기업, 9 기본 개념)</div>
+  <section class="co">
+    <div class="sh"><div class="n" style="background:#6b7280">8</div><h2>언급 기업</h2><small>참조</small></div>
+    <table class="cotab"><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup><tr><th>회사명</th><th>사업군</th><th>규모</th><th>출현 배경</th><th>당사 관계</th></tr><tr><th><div class="cn">HK이노엔</div><div class="cm">한국, 코스닥, 제약</div></th><td>위식도역류 신약 케이캡(P-CAB), 수액, 건강음료 사업. 2018년 CJ헬스케어에서 한국콜마로 매각 후 사명 변경.</td><td class="sz">DART 코드 미등록<div class="szsrc">dart_corpcodes.md 미등록, 이번 실행 조회 불가</div></td><td>1 국내: 메나리니에 케이캡 유럽 기술수출</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">Menarini</div><div class="cm">이탈리아, 비상장, 제약</div></th><td>피렌체 기반 가족 소유 제약사. 순환기, 소화기, OTC 브랜드를 유럽 중심 다국가에 판매.</td><td class="sz">비공개<div class="szsrc">공시 원천 없음</div></td><td>1 국내: 케이캡 유럽 판권 확보</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">대웅제약</div><div class="cm">한국, 코스피, 제약</div></th><td>나보타, 펙수클루 등 보유. 트라파코 등 해외 투자, 바이오 주사제 생산.</td><td class="sz">DART 코드 미등록<div class="szsrc">dart_corpcodes.md 미등록(069620), 이번 실행 조회 불가</div></td><td>1 국내: 케어트로핀 회수, 트라파코 탈크 논란</td><td><span class="rel comp">경쟁/비교</span></td></tr><tr><th><div class="cn">Traphaco</div><div class="cm">베트남, 호치민거래소, 제약</div></th><td>베트남 2위권 제약사, 전통 생약, 일반의약품 중심. 대웅제약, 미래에셋 펀드가 약 40% 보유(보도 기준).</td><td class="sz">비공개(이번 실행 IR 미확인)<div class="szsrc">회사 IR 미조회</div></td><td>1 국내: 식품용 탈크 사용 논란</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">Altor</div><div class="cm">스웨덴, 비상장, PE</div></th><td>북유럽 최대급 PE. 산업재, 소비재, 헬스케어 바이아웃.</td><td class="sz">펀드 누적 약정 €12B 이상<div class="szsrc">Altor 보도자료 2026-12-17 (운용사 발표)</div></td><td>2 PE/Deal, 5 오늘의 딜: Wellma 인수</td><td><span class="rel pe">PE/투자자</span></td></tr><tr><th><div class="cn">Wellma</div><div class="cm">스웨덴, 비상장, 건기식 CDMO</div></th><td>2021년 설립. 소비자 헬스 브랜드용 건기식 개발, 다제형 생산. 유럽/미국 15개 사이트.</td><td class="sz">비공개(사이트 15개, 회사 발표)<div class="szsrc">Altor 보도자료 2026-12-17</div></td><td>2 PE/Deal: Altor에 매각</td><td><span class="rel comp">경쟁/비교</span></td></tr><tr><th><div class="cn">Systematic Growth</div><div class="cm">스웨덴, 비상장, 투자회사</div></th><td>Wellma 설립자이자 매도자. 중소 제조사를 묶는 플랫폼 구축형 투자.</td><td class="sz">비공개<div class="szsrc">공시 원천 없음</div></td><td>2 PE/Deal: Wellma 매도 후 일부 재투자</td><td><span class="rel pe">PE/투자자</span></td></tr><tr><th><div class="cn">Rosemont Pharmaceuticals</div><div class="cm">영국, 비상장, 제약</div></th><td>영국 제약사. Inflexion 포트폴리오사로 미국 진출을 위해 Aytu 인수(회사 발표).</td><td class="sz">비공개<div class="szsrc">공시 원천 없음</div></td><td>2 PE/Deal: Aytu 인수 종결</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">Aytu BioPharma</div><div class="cm">미국, 나스닥(종결로 폐지 예정), 제약</div></th><td>CNS 전문 제약사. ADHD 치료제, 우울증 치료제 EXXUA 보유.</td><td class="sz">SEC 원천 이번 실행 미조회<div class="szsrc">SEC EDGAR 접근 승인 대기로 미조회</div></td><td>2 PE/Deal: 주당 $2.70 현금 인수</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">Biocodex</div><div class="cm">프랑스, 비상장, 제약</div></th><td>프로바이오틱스(사카로미세스), 소화기, 여성건강 제품. 프랑스 법인 매출 약 €300M(인수 후, 회사 발표).</td><td class="sz">프랑스 법인 약 €300M(인수 반영, 회사 발표치·공시 아님)<div class="szsrc">Biocodex 보도자료 2026-12-17</div></td><td>4 글로벌: Teva 브랜드 3종 인수</td><td><span class="rel cust">고객/잠재고객</span></td></tr><tr><th><div class="cn">Teva</div><div class="cm">이스라엘, NYSE, 제네릭</div></th><td>세계 최대급 제네릭사. 바이오시밀러, 혁신신약으로 포트폴리오 재편 중.</td><td class="sz">SEC 원천 이번 실행 미조회<div class="szsrc">SEC EDGAR 접근 승인 대기로 미조회</div></td><td>4 글로벌: 프랑스 브랜드 매각</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">PeptiDream</div><div class="cm">일본, 도쿄거래소, 바이오</div></th><td>거대고리 펩타이드 발굴 플랫폼(PDPS). 빅파마와 다수 협력.</td><td class="sz">비공개(이번 실행 IR 미확인)<div class="szsrc">회사 IR 미조회</div></td><td>4 글로벌: Lilly 협력 확대</td><td><span class="rel ref">참고</span></td></tr></table>
+    <div class="colegend"><span class="rel cust">고객/잠재고객</span><span class="rel comp">경쟁/비교대상</span><span class="rel pe">PE/투자자</span><span class="rel ref">참고</span>, 규모는 공시 원천(DART 사업/분기보고서 / SEC 10-K/10-Q / 회사 IR)에서만 수집. 원천 없으면 "비공개". 기사/증권사 수치 사용 안 함</div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-18</span></div>
+    <section class="long">
+    <div class="sh basic"><div class="n">9</div><h2>기본 개념</h2><small>금일 브리핑에 사용된 경영/금융 용어 · 선택</small></div>
+    <div class="basic-intro">A. 금일 용어 정리(정의, 주요 용례, 예시) → B. 심화(정의, 계산 예시 표, 동일 계열 개념 비교, 적용, 문제 - 정답은 버튼). 업계/기술 용어는 각 섹션 하단 각주.</div>
+    <h4 class="bh">A. 용어 정리 <small style="font-weight:500;color:var(--sub)">본문 용어 클릭 시 이동</small></h4>
+    <div class="bterms"><div class="bt" id="t-license-out"><div class="k">기술수출 <span>License-out</span></div><div class="d">약물 권리를 해외 회사에 넘기고 대가를 받는 계약. 오늘 HK이노엔 케이캡 유럽 47개국 건.</div><div class="u">▸ 제약 라이선싱 기사, 공시</div><div class="ex">예: 총액 7,631억 중 업프론트가 5%면 확정 수령은 약 380억</div></div><div class="bt" id="t-upfront"><div class="k">업프론트 <span>Upfront Payment</span></div><div class="d">계약 체결 시 먼저 받는 확정 금액. 오늘 HK이노엔(미공개), PeptiDream($65M).</div><div class="u">▸ 라이선스 계약 평가</div><div class="ex">예: 업프론트 $65M + 마일스톤 미공개</div></div><div class="bt" id="t-innov-cert"><div class="k">혁신형 제약기업 인증 <span>Innovative Pharma Certification</span></div><div class="d">R&D 요건을 충족한 제약사를 복지부가 3년 단위로 인증. 올해부터 65점 절대평가.</div><div class="u">▸ 약가, 세제 우대 판단</div><div class="ex">예: 인증사 제네릭 60%, 비인증 45%</div></div><div class="bt" id="t-price-rate"><div class="k">약가 산정률 <span>Generic Price Calculation Rate</span></div><div class="d">오리지널 대비 제네릭 상한가 비율. 오늘 혁신형 인증 기사에서 45% vs 60%.</div><div class="u">▸ 제네릭 마진 계산</div><div class="ex">예: 오리지널 1,000원이면 45%=450원, 60%=600원</div></div><div class="bt" id="t-pef"><div class="k">사모펀드 <span>Private Equity Fund (PEF)</span></div><div class="d">기관 자금을 모아 비상장 지분, 경영권에 투자하는 펀드. 오늘 대웅의 트라파코 투자 경로.</div><div class="u">▸ PE 딜, 해외 투자 구조</div><div class="ex">예: 펀드 1,000억으로 지분 40% 매입</div></div><div class="bt" id="t-buy-build"><div class="k">바이앤빌드 <span>Buy-and-build</span></div><div class="d">플랫폼 회사를 산 뒤 소형 회사를 연달아 붙여 키우는 PE 전략. 오늘 Wellma가 15개 사이트로 성장.</div><div class="u">▸ PE 전략, Exit 밸류</div><div class="ex">예: EBITDA 10억 회사 5곳을 6배에 사서 합친 50억을 10배에 매각</div></div><div class="bt" id="t-rollover"><div class="k">롤오버(재투자) <span>Rollover / Reinvestment</span></div><div class="d">매각 대금 일부를 새 인수 구조에 다시 넣어 지분을 남기는 것. 오늘 Wellma 매도자, 경영진.</div><div class="u">▸ PE 간 매각, 경영진 인센티브</div><div class="ex">예: 지분가치 1,000억 중 20% 롤오버면 현금 800억 + 신규 지주 지분</div></div><div class="bt" id="t-all-cash"><div class="k">전액 현금 <span>All-cash Consideration</span></div><div class="d">인수 대금을 전부 현금으로 지급. 오늘 Aytu 주당 $2.70.</div><div class="u">▸ 상장사 인수 대가 비교</div><div class="ex">예: 주식 1천만 주 × $2.70 = $27M</div></div><div class="bt" id="t-tender"><div class="k">공개매수 <span>Tender Offer</span></div><div class="d">정해진 가격, 기간에 전 주주에게서 주식을 사겠다는 공개 제안. 오늘 Aytu 종결, 유수홀딩스 진행.</div><div class="u">▸ 상장사 인수, 상장폐지</div><div class="ex">예: 유수홀딩스 47.5%를 13,000원에 2/11까지</div></div><div class="bt" id="t-acq-fin"><div class="k">인수금융 <span>Acquisition Financing</span></div><div class="d">인수 대금용 차입. 오늘 NH투자증권이 유수홀딩스 건에 약 1,297억.</div><div class="u">▸ LBO 구조</div><div class="ex">예: 총 3,736억 중 35%를 차입</div></div><div class="bt" id="t-deferred"><div class="k">이연 지급 대가 <span>Deferred Consideration</span></div><div class="d">종결 후 정해진 날 나눠 주는 확정 대금. 오늘 PwC가 2027 핵심 구조로 언급.</div><div class="u">▸ 딜 구조 설계</div><div class="ex">예: 100억 중 30억을 2년 뒤 지급</div></div><div class="bt" id="t-dry"><div class="k">드라이파우더 <span>Dry Powder</span></div><div class="d">PE가 모았지만 아직 투자하지 않은 약정 자금. 오늘 PwC 리포트.</div><div class="u">▸ 매수자 실탄 판단</div><div class="ex">예: 약정 $3B 중 집행 $1B면 드라이파우더 $2B</div></div><div class="bt" id="t-carve"><div class="k">카브아웃 <span>Carve-out</span></div><div class="d">대기업이 사업 일부를 떼어 파는 것. 오늘 Teva 프랑스 브랜드 3종.</div><div class="u">▸ 공장, 브랜드 매물</div><div class="ex">예: 연매출 €45M 브랜드를 €100M에 매각</div></div></div>
+    <h4 class="bh">B. 심화</h4>
+<div class="concepts"><div class="concept">
+      <div class="ch"><div><b>롤오버 지분<span>Rollover Equity</span></b><div class="quote">"Wellma's current owners ... will reinvest a significant portion of their proceeds alongside Altor" <em>- Altor 보도자료, 2026-12-17</em></div></div><span class="time">약 15분</span></div>
+      <div class="cb">
+        <div class="col"><h5>① 정의</h5><p>회사를 팔 때 기존 주주가 대금 일부를 현금 대신 새 인수 구조(신규 지주)의 지분으로 받는 것. 매수자는 필요한 현금(에쿼티, 차입)이 줄고, 매도자는 다음 Exit의 업사이드를 나눠 갖는다.</p><h5>계산식</h5><div class="formula">매도자 현금 = 지분가치 × (1 - 롤오버 비율)<br>롤오버 후 지분율 = 롤오버 금액 ÷ 신규 지주 총 에쿼티</div><h5>오늘 수치로</h5><div class="calc">Wellma는 가격, 비율 비공개 → 오늘 수치로 계산 불가. 아래 예시는 전부 가정.</div></div>
+        <div class="col"><h5>③ 많이 쓰는 곳, 당사 적용</h5><ul class="uses"><li>맥쿼리 Exit 입찰 비교: 롤오버 요구가 있는 제안은 현금 회수액과 잔여 지분 가치를 나눠 평가</li><li>경영진 잔류 설계: 핵심 경영진 롤오버로 매수자 신뢰 확보(Wellma 방식)</li><li>볼트온 인수 시 당사가 매수자: 매도 창업자 롤오버로 인수 현금 절감</li></ul></div>
+        <div class="example"><h5>①-1 계산 예시: EV 3,000억 CDMO를 PE에 팔면서 20% 롤오버</h5><div class="exnote">수치는 전부 가정이며 설명용으로 단순화한 모델. 실제 평가에서는 항목별 가정을 실사 자료로 대체.</div>
+          <table><tr><th>단계</th><th>입력값(가정)</th><th>계산</th><th>결과</th><th>설명</th></tr><tr><td class="st">① EV</td><td>EBITDA 300억, 10배</td><td class="f">300 × 10</td><td class="r">3,000억</td><td>매수자와 합의한 기업가치(가정)</td></tr><tr><td class="st">② 순차입금</td><td>인수금융 잔액 등</td><td class="f">차감</td><td class="r">1,000억</td><td>종결일 기준(가정)</td></tr><tr><td class="st">③ 지분가치</td><td>①-②</td><td class="f">3,000 - 1,000</td><td class="r">2,000억</td><td>매도자 몫 전체</td></tr><tr><td class="st">④ 롤오버</td><td>20%</td><td class="f">2,000 × 0.2</td><td class="r">400억</td><td>신규 지주에 재투자</td></tr><tr><td class="st">⑤ 현금 회수</td><td>③-④</td><td class="f">2,000 - 400</td><td class="r">1,600억</td><td>종결 시 실제 현금</td></tr><tr><td class="st">⑥ 신규 구조</td><td>차입 1,500 + 에쿼티 1,500</td><td class="f">PE 1,100 + 롤오버 400</td><td class="r">에쿼티 1,500억</td><td>EV 3,000 = 차입 1,500 + 에쿼티 1,500</td></tr><tr><td class="st">⑦ 롤오버 지분율</td><td>400 ÷ 1,500</td><td class="f"></td><td class="r">26.7%</td><td>다음 Exit 업사이드 몫</td></tr><tr class="total"><td class="st">⑧ 5년 뒤 Exit</td><td>EV 4,500, 순차입 1,000 가정</td><td class="f">(4,500-1,000) × 26.7%</td><td class="r">약 933억</td><td>총 회수 = 1,600 + 933 = 2,533억</td></tr></table><div class="inputs"><b>당사에 적용할 때 바꿔 넣을 입력값</b><ul><li>당사 EBITDA와 협상 멀티플</li><li>종결일 순차입금(인수금융, 리스 포함 정의)</li><li>롤오버 비율과 다음 Exit 시점 가정</li></ul></div></div>
+        <div class="fam"><h5>② 개념 맵: Exit 대가 구성 수단 비교</h5>
+          <table><tr><th>지표</th><th>공식</th><th>언제 쓰나</th><th>한계</th></tr><tr><th>전액 현금</th><td class="f">현금 = 지분가치</td><td>확실한 회수 원할 때</td><td class="lim">매수자 조달 부담 → 가격 하락 가능</td></tr><tr><th>롤오버</th><td class="f">현금 = 지분가치 × (1-r)</td><td>매수자 현금 부족, 업사이드 공유</td><td class="lim">지분 소수화, 다음 Exit 통제권 약함</td></tr><tr><th>어닝아웃</th><td class="f">추가대금 = f(실적)</td><td>실적 가정 차이(밸류 갭)</td><td class="lim">측정 기준 분쟁</td></tr><tr><th>이연 지급</th><td class="f">PV = 금액 ÷ (1+i)^t</td><td>매수자 현금 흐름 분산</td><td class="lim">매수자 신용 위험</td></tr><tr><th>주식 대가</th><td class="f">주식 수 × 매수자 주가</td><td>상장 SI 매수자</td><td class="lim">주가 변동, 처분 제한</td></tr></table></div>
+        <div class="quiz"><h5>④ 개념 확인 (기초 → 응용 → 당사 적용), 풀어본 뒤 정답 확인</h5><div class="q"><b>Q1.</b> 지분가치 2,000억, 롤오버 30%면 매도자 현금 회수액은?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">2,000 × 0.7 = <b>1,400억</b>. 600억은 신규 지주 지분.</div></details></div><div class="q"><b>Q2.</b> 예시 표에서 롤오버를 20%→0%로 바꾸면 PE가 넣어야 할 에쿼티와 매도자 5년 뒤 추가 회수는?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">PE 에쿼티 1,100 → 1,500억(+400). 매도자 추가 회수 0, 총 회수 2,000억(롤오버 시 2,533억 대비 -533억, 단 Exit 가정이 맞을 때).</div></details></div><div class="q"><b>Q3.</b> 당사 EBITDA 300억(가정), 멀티플 9배, 순차입 1,200억, 롤오버 15%면 맥쿼리 현금 회수는?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">EV 2,700 - 1,200 = 지분 1,500억. 현금 1,500 × 0.85 = <b>1,275억</b>, 롤오버 225억.</div></details></div></div><div class="quiz q2"><h5>⑤ 실무 적용 (당사 업무 상황에서 이 개념을 쓰는 법), 모범답안 + 체크포인트</h5><div class="q"><b>P1.</b> Exit 준비(가정): 입찰자 A는 현금 2,000억, B는 현금 1,700억 + 롤오버 400억(지분 25%) 제안. 어떻게 비교하나?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">롤오버 400억의 현재가치를 할인해 비교. 5년 뒤 2배 가정이면 800억, 할인율 15%로 PV 약 398억 → B 총 약 2,098억으로 근소 우위이나 불확실성 큼. <b>체크포인트</b>: ① 롤오버 지분의 권리(태그얼롱, 이사 지명) ② 다음 Exit 시점 통제권 ③ 맥쿼리 펀드 만기상 잔류 가능 여부.</div></details></div><div class="q"><b>P2.</b> M&A 검토(가정): 당사가 매출 300억 건기식 CDMO를 인수, 창업자가 롤오버 20%를 원함. 당사 입장 장단점은?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">장점: 인수 현금 20% 절감, 창업자 잔류로 고객 이탈 방지. 단점: 소수주주 생겨 통합(합병) 시 동의 필요. <b>체크포인트</b>: ① 콜옵션/드래그얼롱으로 100% 확보 경로 ② 롤오버 지분 가격 = 인수가와 동일 여부 ③ 경업금지.</div></details></div><div class="q"><b>P3.</b> 고객사 협상 연결(가정): 롤오버한 창업자가 남은 CDMO와 경쟁 입찰 시 당사가 볼 점은?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">롤오버 주주는 다음 Exit 가치를 키우려 단가 공세, 증설을 할 유인이 큼. <b>체크포인트</b>: ① 상대 PE 보유기간 ② 증설 계획 ③ 가동률 추이.</div></details></div></div>
+      </div></div></div>
+  </section>
+  <details class="glossary-add"><summary>■ 오늘 추가된 용어 (glossary.md 누적 형식, 생성 작업이 자동 반영)</summary>
+<pre>### 2026-12-18
+| 용어 | 풀이 | 당사 관점 |
+|---|---|---|
+| 커머셜 실사(Commercial Due Diligence, CDD) | 시장 규모, 고객 이탈률, 경쟁 구도, 성장 가정이 사업계획과 맞는지 외부 컨설팅사가 검증하는 실사. 재무/법률 실사와 별도로 진행하며 매수자 가격의 근거가 된다. Wellma 딜에서 BCG가 맡았다. | Exit 시 매수자가 당사 고객 집중도, 수주 지속성을 CDD로 검증. 고객별 계약 기간, 재계약률 자료를 미리 정리 |
+| 의약품 회수 등급(Drug Recall Classification) | 회수 대상 의약품의 위해성을 1~3등급으로 나눈 식약처 기준. 1등급은 중대한 위해, 2등급은 일시적 또는 의학적으로 회복 가능한 위해, 3등급은 위해 가능성이 낮은 경우. 등급에 따라 회수 기한과 공표 방식이 다르다. | 수탁 품목 회수 시 등급별 책임 분담(비용, 공표)을 품질협약서(QA)에 미리 정의 |
+| 판매허가 이전(Marketing Authorization Transfer) | 의약품 판매 승인(MA)의 보유 명의를 다른 회사로 바꾸는 절차. 브랜드를 사도 허가 명의가 넘어와야 직접 판매할 수 있어, 이전 완료까지 매도자가 판매를 대행하는 전환 기간을 둔다. | 품목 인수, 위탁 전환 시 허가 명의 이전 기간 동안 생산처 변경 신고 순서를 같이 설계 |
+| 동일가 공개매수(Equal Price Tender Offer (Best Price Rule)) | 경영권 지분을 산 가격과 같은 가격으로 나머지 일반주주 지분도 사들이는 공개매수. 대주주만 경영권 프리미엄을 받는 것을 막는다. 미국은 공개매수 기간 중 최고가 지급 원칙(Best Price Rule)이 있다. | 상장 후 당사 매각 시 일반주주에게도 같은 값을 줘야 하면 매수자 총 인수비용이 커져 경영권 가격이 눌릴 수 있음 |
+| 컨슈머 헬스(Consumer Healthcare) | 처방 없이 소비자가 직접 사는 일반의약품(OTC), 건강기능식품, 생활건강 제품 사업. 전문의약품보다 약가 규제가 약하고 브랜드, 유통이 경쟁력이다. 빅파마가 분사, 매각하는 경우가 많다. | Pharma사업부 일반의약품, 건기식 위탁생산 확장 시 고객군. 브랜드사 외주 비중이 높아 CDMO 수요가 큼 |
+</pre></details>
+  <div class="ft">※ 요약/링크만 제공, 원문 복사 없음. <b>계산치</b>=기사 수치로 작성자가 산출, <b>추정/보도 기준</b>=미확인. 더벨/인베스트조선/마켓인사이트/링크드인은 사용자 수동 입력분만 반영. 별지(주간 글로벌 트렌드)는 월요일에만 포함.</div>
+</div>
+<div class="fab ret" id="retbtn" onclick="goBack()">↩ 원문으로</div><div class="fab top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ 맨 위</div>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest('a.kw');if(!a)return;sessionStorage.setItem('retY',String(window.scrollY));document.getElementById('retbtn').style.display='block';});
+function goBack(){var y=sessionStorage.getItem('retY');if(y!==null){history.replaceState(null,'',location.pathname);window.scrollTo({top:parseInt(y,10),behavior:'smooth'});}document.getElementById('retbtn').style.display='none';}
+</script>
+</body></html>
