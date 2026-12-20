@@ -1,0 +1,102 @@
+{
+ "id": "weekly-2026-12-20",
+ "date": "2026-12-20",
+ "kind": "weekly",
+ "title": "전략기획팀 Weekly Report | 2026-12-20",
+ "pages": [
+  {
+   "file": "p1.png",
+   "w": 720,
+   "h": 820,
+   "ref": false
+  },
+  {
+   "file": "p2.png",
+   "w": 720,
+   "h": 756,
+   "ref": false
+  },
+  {
+   "file": "p3.png",
+   "w": 720,
+   "h": 911,
+   "ref": false
+  }
+ ],
+ "terms": [
+  {
+   "term": "롤오버(Rollover)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "풋옵션(Put Option)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "프라이빗 세일(Private Sale)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "CVR(Contingent Value Right)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "컨티뉴에이션 비히클(Continuation Vehicle)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "PPQ(Process Performance Qualification)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  },
+  {
+   "term": "신디케이티드 론(Syndicated Loan)",
+   "en": "",
+   "def": "",
+   "note": "",
+   "ex": ""
+  }
+ ],
+ "insight": "[Exit] 순서와 구조: 아키메드가 동종 매물보다 먼저 프라이빗 세일로 나왔고, Gauge는 70% 매각 + 30% 롤오버 + IRR 6% Put으로 SI 거래를 성사시켰다. 맥쿼리 Exit은 100% 일괄 매각만 전제하지 말고 \"다수 지분 매각 + 롤오버 + 하방 보호\" 대안과 출시 타이밍 시나리오를 함께 준비. [Exit] 가격보다 확실성: 테일러메이드는 1등 $3.1B가 투자확약서 없이 깨지고 $2.85B에 팔렸고, Sun Pharma는 EV의 85% 이상을 Syndicated Loan으로 조달했다. 입찰 비교표에는 가격 옆에 커밋먼트 레터, 대출 확약/신디케이션 완료 여부, 조건부 대가 비중을 같이 적는다. [사업/투자] 저가 주사제와 증설: 원가 이하 필수 주사제의 수탁처 부족이 공급 중단으로 이어지고 있다. CMO사업부 저가 주사제 계약에 원가 연동 단가 조정 조항을 점검하고, 유휴 라인 활용(원가보전 연계 수탁)을 먼저 검토한 뒤 동결건조 증설 심의에는 PPQ 6개월 버퍼를 기본 시나리오로 반영.",
+ "headlines": [
+  {
+   "who": "아키메드",
+   "act": "재매각 추진",
+   "target": "제이시스메디칼 100%",
+   "cond": "EV 1조 중후반(보도 기준)",
+   "meaning": "2년 전 9,876억에 상장폐지시킨 회사를 동종 PE 매물보다 먼저 프라이빗 세일로 내놨다. 빈티지 매물 간 출시 순서 경쟁 선례."
+  },
+  {
+   "who": "Gauge Capital",
+   "act": "70% 매각 + 30% 롤오버",
+   "target": "건기식사 → Aurobindo",
+   "cond": "EV $165M, IRR 6% Put",
+   "meaning": "PE가 전부 팔지 않고 남긴 지분에 수익률 보장 Put을 받았다. Wellma(Altor)도 매도자 재투자. SI 대상 Exit 대안 구조."
+  },
+  {
+   "who": "저가 필수 주사제",
+   "act": "수탁처 부족으로 공급 위기",
+   "target": "옥시토신주, 퇴장방지약 71건",
+   "cond": "273원 / 73% 채산성·설비",
+   "meaning": "원가 이하 주사제는 수탁 단가가 곧 공급 지속 여부. CMO 협상력 상승 구간이며 증설엔 PPQ 버퍼(McKinsey 5~7%)가 필요."
+  }
+ ],
+ "publishedAt": "2026-12-21T07:07+09:00"
+}
