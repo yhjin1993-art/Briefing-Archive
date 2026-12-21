@@ -1,0 +1,14 @@
+[
+  {
+    "date": "2026-12-21",
+    "no": 1,
+    "weekday": "월",
+    "title": "Claude Sheets로 기획 트래커와 시나리오 모델 만들기",
+    "feature": "Claude Sheets",
+    "prompts": ["다문서 분석 XML 구조(Long context prompting)", "경쟁 가설 기반 구조화 리서치(Research and information gathering)"],
+    "skill": "xlsx",
+    "connector": "커넥터 파일 전송(Transfer files with connectors)",
+    "terms": ["Claude Sheets", "connected sheets", "dynamic sheets", "XML 태그", "인용 먼저(ground in quotes)", "자기 교정 체이닝", "xlsx 스킬", "커넥터 파일 전송"],
+    "next": "화: pptx 스킬로 시나리오 모델을 경영회의 장표 3장으로"
+  }
+]
