@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI 교육 데일리 1회차 · Claude Sheets로 기획 트래커와 시나리오 모델 만들기</title>
-<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../style.css?v=202612211212">
 </head>
 <body>
 <nav class="ainav"><a class="home" href="../../">AI 교육 데일리</a><a class="on" href="../../">오늘</a><a href="../../archive.html">지난 회차</a><span class="sp"></span><a class="td" href="../../../">Daily Briefing</a></nav>
@@ -15,15 +15,17 @@
   <div class="date"><b>2026-12-21</b><span>월요일 · 1회차</span></div>
 </div>
 
+<div class="legend"><span class="lg">도구 색</span><span class="tool tl-claude">Claude</span><span class="tool tl-code">Claude Code</span><span class="tool tl-chatgpt">ChatGPT</span><span class="tool tl-copilot">Copilot</span></div>
+
 <div class="headlines"><div class="hl-title">오늘 한눈에</div>
-<div class="hl s1"><div class="hl-main"><b>Claude Sheets</b><span class="act">기능</span></div><div class="hl-cond">10분 · 전 요금제 순차 적용</div><div class="hl-mean">말로 시키면 계산이 살아 있는 시트가 생기고, 팀과 함께 고칩니다 (12/17 정식 출시)</div></div>
-<div class="hl s2"><div class="hl-main"><b>자료는 위, 질문은 아래</b><span class="act">프롬프트</span></div><div class="hl-cond">5분 · 모든 도구</div><div class="hl-mean">자료마다 말머리를 달고, 근거 인용부터 뽑게 하면 숫자가 섞이지 않습니다</div></div>
-<div class="hl s3"><div class="hl-main"><b>엑셀 스킬 + 커넥터 파일 전송</b><span class="act">스킬·커넥터</span></div><div class="hl-cond">15분 · 관리자 설정 확인</div><div class="hl-mean">엑셀 파일로 받아야 하면 스킬, 받은 파일을 업무 폴더에 넣는 건 커넥터</div></div>
+<div class="hl s1"><div class="hl-main"><b>Claude Sheets</b><span class="act">기능</span><span class="tool tl-claude">Claude</span></div><div class="hl-cond">10분 · 전 요금제 순차 적용</div><div class="hl-mean">말로 시키면 계산이 살아 있는 시트가 생기고, 팀과 함께 고칩니다 (12/17 정식 출시)</div></div>
+<div class="hl s2"><div class="hl-main"><b>자료는 위, 질문은 아래</b><span class="act">프롬프트</span><span class="tool tl-claude">Claude</span><span class="tool tl-chatgpt">ChatGPT</span><span class="tool tl-copilot">Copilot</span></div><div class="hl-cond">5분 · 모든 도구</div><div class="hl-mean">자료마다 말머리를 달고, 근거 인용부터 뽑게 하면 숫자가 섞이지 않습니다</div></div>
+<div class="hl s3"><div class="hl-main"><b>엑셀 스킬 + 커넥터 파일 전송</b><span class="act">스킬·커넥터</span><span class="tool tl-claude">Claude</span></div><div class="hl-cond">15분 · 관리자 설정 확인</div><div class="hl-mean">엑셀 파일로 받아야 하면 스킬, 받은 파일을 업무 폴더에 넣는 건 커넥터</div></div>
 </div>
 
 <!-- 1 -->
 <section class="s1">
-<div class="sh"><div class="n">1</div><h2>오늘의 기능 매뉴얼</h2><small>Claude Sheets, 이미 써 봤다면 2번 섹션부터</small></div>
+<div class="sh"><div class="n">1</div><h2>오늘의 기능 매뉴얼</h2><small><span class="tool tl-claude">Claude</span>Claude Sheets, 이미 써 봤다면 2번 섹션부터</small></div>
 
 <div class="item"><div class="tag">왜</div><div>
 <div class="t">채팅 속 표가 아니라 계속 쓰는 시트</div>
@@ -108,7 +110,7 @@
 <div class="sh"><div class="n">2</div><h2>고수의 프롬프트</h2><small>Anthropic 공식 프롬프트 가이드에서</small></div>
 
 <div class="item"><div class="tag">프롬프트 1</div><div>
-<div class="t">여러 자료는 말머리로 나누고 질문은 맨 끝</div>
+<div class="t">여러 자료는 말머리로 나누고 질문은 맨 끝<span class="anytool">어느 도구에서나</span></div>
 <div class="prompt"><button class="copy">복사</button>[자료 1 시작: 2025 연차보고서]
 (여기에 붙여넣기)
 [자료 1 끝]
@@ -127,7 +129,7 @@
 </div></div>
 
 <div class="item"><div class="tag">프롬프트 2</div><div>
-<div class="t">복잡한 리서치는 경쟁 가설로 나눠 시키기</div>
+<div class="t">복잡한 리서치는 경쟁 가설로 나눠 시키기<span class="anytool">어느 도구에서나</span></div>
 <div class="prompt"><button class="copy">복사</button>이 주제를 체계적으로 조사해줘.
 자료를 모으면서 서로 경쟁하는 가설을 여러 개 세우고, 가설마다 확신도를 기록해줘.
 중간중간 네 접근 방식을 스스로 비판하고 계획을 고쳐줘.
@@ -141,7 +143,7 @@
 </div></div>
 
 <div class="item"><div class="tag">업무 변형</div><div>
-<div class="t">경영회의 보고는 인용부터 뽑게 하기</div>
+<div class="t">경영회의 보고는 인용부터 뽑게 하기<span class="anytool">어느 도구에서나</span></div>
 <ul>
 <li>프롬프트 1 틀에 <span class="kw">인용 먼저</span><sup class="fn">1</sup> 지시를 붙인 버전</li>
 <li>인용에 없는 내용은 "자료 없음"으로 쓰게 해 지어낸 숫자를 막습니다</li>
@@ -156,7 +158,7 @@
 </div></div>
 
 <div class="item"><div class="tag">활용법</div><div>
-<div class="t">초안, 채점, 수정을 세 번에 나눠 묻기</div>
+<div class="t">초안, 채점, 수정을 세 번에 나눠 묻기<span class="anytool">어느 도구에서나</span></div>
 <ul>
 <li>가이드가 가장 흔한 연결 방식으로 꼽는 <span class="kw">자기 교정</span><sup class="fn">2</sup> 흐름입니다</li>
 <li>순서: 프롬프트 1로 초안 → 아래 채점 → "채점 결과만 반영해 고쳐줘"</li>
@@ -180,13 +182,13 @@
 <div class="sh"><div class="n">3</div><h2>Skills · 커넥터</h2><small>파일로 남기고, 업무 폴더로 보내기</small></div>
 
 <div class="item"><div class="tag">스킬</div><div>
-<div class="t">엑셀 파일이 필요하면 xlsx 스킬</div>
+<div class="t"><span class="tool tl-claude">Claude</span>엑셀 파일이 필요하면 xlsx 스킬</div>
 <ul>
 <li>하는 일: 엑셀 파일을 열어 고치거나 새로 만들어 파일로 줍니다</li>
 <li>부르는 말: "첨부한 엑셀 열어서 …", "엑셀 파일로 만들어줘"</li>
 <li>요령: 숫자를 박지 말고 계산으로, 가정은 <span class="kw">입력 셀</span><sup class="fn">1</sup>로 따로<br><span class="arr">→</span> Sheets는 Claude 안에서 같이 고칠 때, 스킬은 메일에 붙일 파일이 필요할 때</li>
 </ul>
-<div class="prompt"><button class="copy">복사</button>첨부한 매출계획 엑셀 파일을 열어서 "시나리오" 탭을 추가해줘.
+<div class="prompt tl-claude"><button class="copy">복사</button>첨부한 매출계획 엑셀 파일을 열어서 "시나리오" 탭을 추가해줘.
 성장률, 단가, 전환율은 각각 입력 셀로 따로 두고 파란 글자로 표시해줘.
 나머지 칸은 전부 입력 셀을 참고해 자동 계산되게 해줘.
 기존 탭은 건드리지 말고, 바꾼 칸 목록을 마지막에 알려줘.</div>
@@ -194,28 +196,28 @@
 </div></div>
 
 <div class="item"><div class="tag">커넥터</div><div>
-<div class="t">만든 파일을 연결된 앱 폴더로 보내기</div>
+<div class="t"><span class="tool tl-claude">Claude</span>만든 파일을 연결된 앱 폴더로 보내기</div>
 <ul>
 <li><span class="num">12/18</span> 정식: 커넥터로 파일을 보내고 가져옵니다</li>
 <li>앱마다 첫 전송 전에는 꼭 승인을 묻습니다. 파일과 앱을 확인하고 허용</li>
 <li>대부분의 클라우드 예약 작업에서는 아직 안 됩니다<br><span class="arr">→</span> 예약 작업에 넣기 전에 채팅에서 먼저 시험하세요</li>
 </ul>
-<div class="prompt"><button class="copy">복사</button>방금 만든 시나리오 모델 엑셀 파일을 내 클라우드 저장소의 "경영회의/2026-12" 폴더에 넣어줘.
+<div class="prompt tl-claude"><button class="copy">복사</button>방금 만든 시나리오 모델 엑셀 파일을 내 클라우드 저장소의 "경영회의/2026-12" 폴더에 넣어줘.
 넣기 전에 파일 이름을 "매출시나리오_v1"로 바꿔줘.</div>
 <div class="note">Team·Enterprise는 관리자가 조직 설정에서 파일 전송을 켜야 합니다. 앱에서 가져온 파일에 Claude를 속이려는 글이 있을 수 있으니 믿는 앱만 연결하세요.</div>
 <div class="src"><a href="https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them">Send files to connected apps</a></div>
 </div></div>
 
 <div class="item"><div class="tag">비교</div><div>
-<div class="t">ChatGPT와 Copilot에서 시트 만들기</div>
+<div class="t"><span class="tool tl-chatgpt">ChatGPT</span><span class="tool tl-copilot">Copilot</span>에서 시트 만들기</div>
 <table class="tbl">
 <tr><th style="width:18%">도구</th><th style="width:30%">기능 이름</th><th style="width:28%">어디서 켜나</th><th>요금제</th></tr>
-<tr><td>Claude</td><td>Claude Sheets</td><td>Artifacts → New → Sheets</td><td>전 요금제 순차 적용</td></tr>
-<tr><td>ChatGPT</td><td>채팅에서 스프레드시트 만들기, ChatGPT for Excel(엑셀 안의 추가 기능)</td><td>채팅에 요청 / 엑셀에 추가 기능 설치</td><td>각 도움말 확인</td></tr>
-<tr><td>Copilot</td><td><span class="kw">Agent Mode</span><sup class="fn">2</sup> in Excel</td><td>엑셀 안 Copilot 창</td><td>M365 Copilot 라이선스, Personal·Family·Premium(EU·UK 제외)</td></tr>
+<tr class="tl-claude"><td>Claude</td><td>Claude Sheets</td><td>Artifacts → New → Sheets</td><td>전 요금제 순차 적용</td></tr>
+<tr class="tl-chatgpt"><td>ChatGPT</td><td>채팅에서 스프레드시트 만들기, ChatGPT for Excel(엑셀 안의 추가 기능)</td><td>채팅에 요청 / 엑셀에 추가 기능 설치</td><td>엑셀 추가 기능은 전 요금제(Free·Go는 사용량 제한)</td></tr>
+<tr class="tl-copilot"><td>Copilot</td><td><span class="kw">Agent Mode</span><sup class="fn">2</sup> in Excel</td><td>엑셀 안 Copilot 창</td><td>M365 Copilot 라이선스, Personal·Family·Premium(EU·UK 제외)</td></tr>
 </table>
 <ul>
-<li>Copilot Agent Mode는 바뀐 내용이 파일에 바로 저장되어 공동 편집자에게 보입니다<br><span class="arr">→</span> 원본은 복사본으로 연습하세요</li>
+<li><span class="tool tl-copilot">Copilot</span>Agent Mode는 바뀐 내용이 파일에 바로 저장되어 공동 편집자에게 보입니다<br><span class="arr">→</span> 원본은 복사본으로 연습하세요</li>
 </ul>
 <div class="src">공식 도메인 검색으로 확인 · <a href="https://help.openai.com/en/articles/20001278">ChatGPT 도움말</a> · <a href="https://help.openai.com/en/articles/20001063-chatgpt-for-excel-and-google-sheets">ChatGPT for Excel</a> · <a href="https://support.microsoft.com/en-us/office/frequently-asked-questions-about-agent-mode-in-excel-1cfd906d-40b4-46be-8e2d-65b893e28a02">Copilot Agent Mode FAQ</a></div>
 </div></div>
@@ -231,8 +233,8 @@
 <div class="sh"><div class="n">4</div><h2>실습</h2><small>오늘 결과물: 과제 트래커 1개, 매출 시나리오 모델 1개</small></div>
 
 <div class="item"><div class="tag">5분</div><div>
-<div class="t">이번 주 과제 트래커 만들기</div>
-<div class="prompt"><button class="copy">복사</button>전략과제 진척 트래커 시트를 만들어줘.
+<div class="t"><span class="tool tl-claude">Claude</span>이번 주 과제 트래커 만들기</div>
+<div class="prompt tl-claude"><button class="copy">복사</button>전략과제 진척 트래커 시트를 만들어줘.
 과제는 다음 5개야: (내 과제 5개를 한 줄씩)
 탭 "과제"에 과제명, 담당, 마감일, 상태, 진척률을, 탭 "요약"에 상태별 개수와 지연 과제 목록을 자동 계산해줘.
 지연 과제는 빨간색으로 표시해줘.</div>
@@ -241,8 +243,8 @@
 </div></div>
 
 <div class="item"><div class="tag">15분</div><div>
-<div class="t">슬라이더로 움직이는 매출 시나리오 모델</div>
-<div class="prompt"><button class="copy">복사</button>내년 매출 시나리오 모델을 Claude Sheets로 만들어줘.
+<div class="t"><span class="tool tl-claude">Claude</span>슬라이더로 움직이는 매출 시나리오 모델</div>
+<div class="prompt tl-claude"><button class="copy">복사</button>내년 매출 시나리오 모델을 Claude Sheets로 만들어줘.
 탭 "가정": 고객 수, 전환율, 객단가, 월 성장률을 입력 칸으로 따로 두고 각각 슬라이더로 조절할 수 있게.
 탭 "모델": 월별 매출을 가정 탭만 참고해 12개월 자동 계산.
 탭 "시나리오": 보수, 기준, 공격 3안 비교표와 선 차트.
@@ -256,7 +258,7 @@
 <section class="s5">
 <div class="sh"><div class="n">5</div><h2>새 소식</h2><small>지난 금요일(12/18) 전후 발표, 개발자 전용 소식 제외</small></div>
 
-<div class="item"><div class="tag">Claude</div><div>
+<div class="item tl-claude"><div class="tag tl-claude">Claude</div><div>
 <div class="t">MCP 서버에 스킬이 같이 딸려 온다<span class="dt">12/18</span></div>
 <ul>
 <li>커넥터를 연결하면 도구와 함께 "일 잘하는 법"인 스킬도 따라옵니다</li>
@@ -266,7 +268,7 @@
 <div class="src"><a href="https://claude.com/changelog/skills-from-mcp-servers-are-generally-available">Claude 변경 로그</a></div>
 </div></div>
 
-<div class="item"><div class="tag">Claude</div><div>
+<div class="item tl-claude"><div class="tag tl-claude">Claude</div><div>
 <div class="t">Whiteboards·Motion 정식, 받아쓰기 베타<span class="dt">12/17</span></div>
 <ul>
 <li>Whiteboards: 팀이 Claude와 함께 쓰는 공유 아이디어 보드</li>
@@ -276,7 +278,7 @@
 <div class="src"><a href="https://claude.com/changelog">Claude 변경 로그</a></div>
 </div></div>
 
-<div class="item"><div class="tag">ChatGPT</div><div>
+<div class="item tl-chatgpt"><div class="tag tl-chatgpt">ChatGPT</div><div>
 <div class="t">플러그인 관리자 일괄 설정 베타<span class="dt">12/17</span></div>
 <ul>
 <li>Business·Enterprise 관리자가 플러그인 자동 로그인과 기본 설치를 한 번에 설정(기본은 꺼짐)</li>
@@ -286,7 +288,7 @@
 <div class="src">공식 도메인 검색으로 확인 · <a href="https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes">ChatGPT Business 릴리스 노트</a> · <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT 릴리스 노트</a></div>
 </div></div>
 
-<div class="item"><div class="tag">Copilot</div><div>
+<div class="item tl-copilot"><div class="tag tl-copilot">Copilot</div><div>
 <div class="t">Researcher 보고서를 PPT·PDF로 내보내기<span class="dt">12/15</span></div>
 <ul>
 <li>Researcher 결과를 PowerPoint, PDF, 인포그래픽, 오디오 개요로 내보냅니다</li>
