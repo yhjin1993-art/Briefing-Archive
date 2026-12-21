@@ -24,5 +24,25 @@
       "Agent Mode in Excel"
     ],
     "next": "화: pptx 스킬로 시나리오 모델을 경영회의 장표 3장으로"
+  },
+  {
+    "date": "2026-12-22",
+    "no": 2,
+    "weekday": "화",
+    "title": "pptx 스킬로 시나리오 모델을 경영회의 장표 3장으로",
+    "feature": "파일 만들기(Create and edit files) + pptx 스킬",
+    "prompts": [
+      "장표는 디자인 요소까지 요청(Document creation)",
+      "금지 대신 이유와 할 일(Add context, Control the format)"
+    ],
+    "skill": "pptx",
+    "connector": "예약 작업으로 매주 리서치 메모",
+    "terms": [
+      "pptx 스킬",
+      "시각 점검",
+      "피라미드 구조",
+      "Space"
+    ],
+    "next": "수: 커넥터와 예약 작업으로 메일·일정에서 매일 아침 할 일 목록"
   }
 ]

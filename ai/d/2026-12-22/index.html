@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 교육 데일리 2회차 · pptx 스킬로 시나리오 모델을 경영회의 장표 3장으로</title>
+<link rel="stylesheet" href="../../style.css?v=202612220850">
+</head>
+<body>
+<nav class="ainav"><a class="home" href="../../">AI 교육 데일리</a><a class="on" href="../../">오늘</a><a href="../../archive.html">지난 회차</a><span class="sp"></span><a class="td" href="../../../">Daily Briefing</a></nav>
+<div class="page">
+
+<div class="hd">
+  <div><h1>AI 교육 데일리</h1><div class="sub"><b>pptx 스킬로 시나리오 모델을 경영회의 장표 3장으로</b></div></div>
+  <div class="date"><b>2026-12-22</b><span>화요일 · 2회차</span></div>
+</div>
+
+<div class="legend"><span class="lg">도구 색</span><span class="tool tl-claude">Claude</span><span class="tool tl-code">Claude Code</span><span class="tool tl-chatgpt">ChatGPT</span><span class="tool tl-copilot">Copilot</span></div>
+
+<div class="headlines"><div class="hl-title">오늘 한눈에</div>
+<div class="hl s1"><div class="hl-main"><b>파일 만들기 + pptx 스킬</b><span class="act">기능</span><span class="tool tl-claude">Claude</span></div><div class="hl-cond">15분 · Free 포함 전 요금제</div><div class="hl-mean">엑셀을 붙이고 말로 시키면 고칠 수 있는 파워포인트 파일이 나옵니다</div></div>
+<div class="hl s2"><div class="hl-main"><b>이유를 함께 말하기</b><span class="act">프롬프트</span><span class="tool tl-claude">Claude</span><span class="tool tl-chatgpt">ChatGPT</span><span class="tool tl-copilot">Copilot</span></div><div class="hl-cond">5분 · 모든 도구</div><div class="hl-mean">"누가 몇 분 보는 장표인지"를 알려 주면 금지어를 늘어놓는 것보다 잘 맞춥니다</div></div>
+<div class="hl s3"><div class="hl-main"><b>장표 점검 + 매주 리서치 예약</b><span class="act">스킬·커넥터</span><span class="tool tl-claude">Claude</span></div><div class="hl-cond">10분 · 예약 작업 쓰는 요금제</div><div class="hl-mean">슬라이드를 그림으로 띄워 넘침을 잡고, 리서치는 예약 작업으로 매주 받기</div></div>
+</div>
+
+<!-- 1 -->
+<section class="s1">
+<div class="sh"><div class="n">1</div><h2>오늘의 기능 매뉴얼</h2><small><span class="tool tl-claude">Claude</span>파일 만들기와 pptx 스킬, 어제 만든 시나리오 모델로 이어서</small></div>
+
+<div class="item"><div class="tag">왜</div><div>
+<div class="t">말로 시키면 고칠 수 있는 PPT 파일</div>
+<div class="ba">
+<div><h4>쓰기 전</h4>채팅 요약을 복사해 빈 장표에 붙이고, 도형과 차트를 손으로 맞춘다.</div>
+<div class="a"><h4>쓴 뒤</h4>엑셀을 붙이고 "3장으로" 하면 차트까지 들어간 파일이 나온다. 파워포인트에서 바로 고친다.</div>
+</div>
+<ul>
+<li>엑셀, 워드, PDF, 파워포인트 파일을 직접 만들고 고칩니다</li>
+<li><span class="kw">pptx 스킬</span><sup class="fn">1</sup>이 장표 구성과 디자인 규칙을 대신 챙깁니다</li>
+<li>한 채팅에서 엑셀 → 메모 → 장표로 이어 만들 수 있습니다</li>
+</ul>
+<div class="src"><a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude">Create and edit files with Claude</a></div>
+</div></div>
+
+<div class="item"><div class="tag">1단계</div><div>
+<div class="t"><span class="step">1</span>설정에서 파일 만들기 켜기</div>
+<ul>
+<li>Settings(설정) → Capabilities(기능) → <span class="num">Create and edit files</span>(파일 만들고 고치기) 켜기</li>
+<li>예전 화면에서는 Code execution and file creation(코드 실행과 파일 만들기)</li>
+<li>Team은 기본 켜짐, 꺼져 있으면 관리자에게 요청</li>
+</ul>
+<div class="screen"><div class="bar">Settings · Capabilities</div>
+<div class="row"><span>Create and edit files<small>엑셀, 워드, PPT, PDF 파일 만들기</small></span><span class="btn hit">켜짐</span></div>
+<div class="row"><span>Allow network egress<small>외부 자료에 접속 허용</small></span><span class="btn">끔</span></div>
+</div>
+<div class="cap">재현 화면 · <a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude">실제 화면 보기</a></div>
+</div></div>
+
+<div class="item"><div class="tag">2단계</div><div>
+<div class="t"><span class="step">2</span>엑셀을 붙이고 장표 구조를 말로 정하기</div>
+<ul>
+<li>어제 내려받은 시나리오 모델 엑셀을 첨부(파일당 <span class="num">30MB</span>까지)</li>
+<li>장수, 장마다 할 말, 차트 종류를 먼저 정해 주면 첫 결과가 거의 맞습니다</li>
+</ul>
+<div class="prompt tl-claude"><button class="copy">복사</button>첨부한 매출 시나리오 엑셀로 경영회의용 파워포인트 3장을 만들어줘.
+1장: 결론 한 줄과 기준안 연매출, 보수안과의 차이를 큰 숫자로
+2장: 보수, 기준, 공격 3안의 12개월 매출 선 차트와 가정 비교표
+3장: 리스크 2개와 의사결정 요청 1개
+차트는 파워포인트에서 고칠 수 있는 차트로 넣고, 숫자는 엑셀 값 그대로 써줘.</div>
+<div class="note">회사 실적 파일은 회사가 허용한 도구와 요금제에서만 첨부하세요.</div>
+</div></div>
+
+<div class="item"><div class="tag">3단계</div><div>
+<div class="t"><span class="step">3</span>그림으로 띄워 점검시킨 뒤 내려받기</div>
+<ul>
+<li>스킬 설명서는 장마다 그림으로 만들어 넘침, 겹침을 확인하라고 합니다</li>
+<li>이 <span class="kw">시각 점검</span><sup class="fn">2</sup>을 말로 한 번 더 시키고 <span class="num">Download</span>(내려받기)<br><span class="arr">→</span> 고칠 곳은 "2장 제목만 짧게"처럼 장 번호로 집어 말하세요</li>
+</ul>
+<div class="screen"><div class="bar">경영회의_시나리오.pptx</div>
+<div class="row"><span>3장 미리보기 · 점검 끝<small>글자 넘침 0, 겹침 0</small></span><span class="btn hit">Download</span></div>
+</div>
+<div class="cap">재현 화면</div>
+<div class="prompt tl-claude"><button class="copy">복사</button>세 장을 각각 그림으로 띄워서 확인해줘.
+글자가 상자 밖으로 넘치거나, 겹치거나, 글자가 너무 작거나 대비가 약한 곳을 찾아 고치고
+고친 장만 다시 보여줘.</div>
+</div></div>
+
+<div class="item"><div class="tag">막힐 때</div><div>
+<div class="t">막히면 이 표부터 보세요</div>
+<table class="tbl">
+<tr><th style="width:36%">증상</th><th>원인과 해결</th></tr>
+<tr><td>파일 대신 글로만 답함</td><td>1단계 설정이 꺼짐. 켜고 "파워포인트 파일로" 다시 요청</td></tr>
+<tr><td>디자인이 우리 회사 같지 않음</td><td>회사 템플릿 장표를 함께 첨부하고 "이 양식대로"</td></tr>
+<tr><td>사용량이 빨리 닳음</td><td>파일 만들기는 일반 채팅보다 사용량을 더 씀</td></tr>
+<tr><td>파일이 안 만들어지는 채팅</td><td>Personal Finance에 계좌를 연결한 채팅에서는 제한될 수 있음. 새 채팅에서</td></tr>
+<tr><td>모바일에서 열면 미리보기만</td><td>Download가 다른 앱으로 열림. 고치기는 PC에서</td></tr>
+</table>
+<div class="src"><a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude">Create and edit files with Claude, Limitations</a></div>
+</div></div>
+
+<ol class="footnotes">
+<li><b>pptx 스킬</b> 파워포인트 파일을 만들고 고치는 요령을 담은 Claude의 기본 스킬. 따로 부를 필요 없이 PPT를 요청하면 쓰입니다</li>
+<li><b>시각 점검</b> 장표를 그림으로 바꿔 사람 눈처럼 확인하는 단계. 스킬 설명서의 Visual QA</li>
+</ol>
+</section>
+
+<!-- 2 -->
+<section class="s2">
+<div class="sh"><div class="n">2</div><h2>고수의 프롬프트</h2><small>Anthropic 공식 프롬프트 가이드에서</small></div>
+
+<div class="item"><div class="tag">프롬프트 1</div><div>
+<div class="t">장표는 "디자인 요소까지" 넣어 달라고<span class="anytool">어느 도구에서나</span></div>
+<div class="prompt"><button class="copy">복사</button>[주제]에 대한 전문적인 발표 자료를 만들어줘.
+신경 쓴 디자인 요소와 시각적 위계를 넣고, 어울리는 곳에는 눈길을 끄는 애니메이션도 넣어줘.</div>
+<div class="why"><div class="wh">잘 먹히는 이유</div><ul>
+<li>가이드는 최신 모델이 장표를 첫 시도에 쓸 만하게 만든다고 적습니다</li>
+<li>"시각적 위계"를 말하면 제목, 숫자, 설명의 크기 차이가 생깁니다</li>
+<li>바라는 수준을 말로 올려야 기본값보다 나은 결과가 나옵니다</li>
+</ul></div>
+<div class="src">원문 영어 예시를 한국어로 옮김 · <a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Anthropic 프롬프트 가이드, Document creation</a></div>
+</div></div>
+
+<div class="item"><div class="tag">프롬프트 2</div><div>
+<div class="t">금지 대신 이유와 할 일을 말하기<span class="anytool">어느 도구에서나</span></div>
+<div class="ba">
+<div><h4>약한 지시</h4>글머리표 쓰지 마. 길게 쓰지 마.</div>
+<div class="a"><h4>센 지시</h4>임원이 회의 전 2분 안에 훑을 자료야. 장마다 결론 한 문장과 숫자 하나만 크게 보여줘.</div>
+</div>
+<div class="why"><div class="wh">잘 먹히는 이유</div><ul>
+<li>이유를 알면 Claude가 말하지 않은 곳까지 스스로 맞춥니다</li>
+<li>"하지 마"보다 "이렇게 해"가 결과 모양을 바로 정합니다</li>
+<li>프롬프트 말투가 결과 말투를 닮으니 지시도 짧게 씁니다</li>
+</ul></div>
+<div class="src"><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Anthropic 프롬프트 가이드, Add context · Control the format of responses</a></div>
+</div></div>
+
+<div class="item"><div class="tag">업무 변형</div><div>
+<div class="t">경영회의 장표는 결론부터 피라미드로<span class="anytool">어느 도구에서나</span></div>
+<ul>
+<li>pptx 스킬이 권하는 <span class="kw">피라미드 구조</span><sup class="fn">1</sup>를 프롬프트 2 방식으로 시킨 버전</li>
+<li>장수를 정해 주면 내용이 늘어지지 않습니다</li>
+</ul>
+<div class="prompt"><button class="copy">복사</button>이 자료로 경영회의 장표를 만들어줘. 사장님이 회의 직전 3분 동안 보고 결정하실 자료야.
+그래서 첫 장에 결론과 의사결정 요청을 먼저 두고, 다음 장에 근거 숫자, 마지막 장에 다음 할 일을 둬줘.
+장마다 차트나 큰 숫자 같은 그림 요소를 하나씩 넣고, 같은 배치를 반복하지 마.
+자료에 없는 숫자는 "확인 필요"라고 표시해줘.</div>
+<div class="note">사내 자료는 회사가 허용한 도구에서만 붙여넣으세요.</div>
+</div></div>
+
+<div class="item"><div class="tag">활용법</div><div>
+<div class="t">리서치 → 1장 메모 → 장표, 세 번에 나눠<span class="anytool">어느 도구에서나</span></div>
+<ul>
+<li>순서: 리서치 요청 → "핵심만 1장 메모로" → 메모를 첨부해 장표 3장</li>
+<li>메모 단계에서 숫자와 출처를 먼저 확정해야 장표가 흔들리지 않습니다</li>
+<li><span class="tool tl-copilot">Copilot</span>Researcher는 보고서를 바로 PowerPoint로 내보낼 수 있어 같은 흐름을 짧게 탑니다</li>
+</ul>
+<div class="prompt"><button class="copy">복사</button>방금 리서치 결과를 경영회의용 1장 메모로 줄여줘.
+결론 한 줄, 근거 숫자 3개(숫자마다 출처), 리스크 2개, 다음 할 일 1개만.
+메모를 내가 확인하면, 그다음에 이 메모로 장표 3장을 만들 거야. 장표는 아직 만들지 마.</div>
+<div class="src"><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Anthropic 프롬프트 가이드, Chain complex prompts</a> · <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes">Copilot 릴리스 노트(12/15)</a></div>
+</div></div>
+
+<ol class="footnotes">
+<li><b>피라미드 구조</b> 결론을 맨 앞에, 근거를 그 아래에 두는 보고 순서. 스킬 설명서도 핵심 메시지, 요약, 본문, 다음 할 일 순서를 권합니다</li>
+</ol>
+</section>
+
+<!-- 3 -->
+<section class="s3">
+<div class="sh"><div class="n">3</div><h2>Skills · 커넥터</h2><small>장표 품질을 지키고, 리서치는 예약으로</small></div>
+
+<div class="item"><div class="tag">스킬</div><div>
+<div class="t"><span class="tool tl-claude">Claude</span>pptx 스킬의 디자인 규칙을 말로 꺼내 쓰기</div>
+<ul>
+<li>하는 일: 새 장표 만들기, 회사 양식에 채우기, 기존 장표 내용 읽기</li>
+<li>부르는 말: "이 양식대로 장표로", "첨부한 PPT 내용 정리해줘"</li>
+<li>요령: 색은 주색 하나에 보조 1~2개, 글만 있는 장 금지, 본문 왼쪽 정렬<br><span class="arr">→</span> 아래 문장을 붙이면 스킬 규칙을 확실히 따르게 됩니다</li>
+</ul>
+<div class="prompt tl-claude"><button class="copy">복사</button>장표를 만들 때 pptx 스킬의 디자인 원칙을 지켜줘.
+주제에 맞는 색 하나를 주색으로 쓰고 보조색은 두 개까지.
+모든 장에 차트, 아이콘, 큰 숫자 같은 그림 요소를 넣고, 본문은 왼쪽 정렬.
+다 만들면 장마다 그림으로 띄워 글자 넘침과 겹침을 확인해줘.</div>
+<div class="src"><a href="https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md">anthropics/skills, pptx 스킬 설명서</a></div>
+</div></div>
+
+<div class="item"><div class="tag">커넥터</div><div>
+<div class="t"><span class="tool tl-claude">Claude</span>예약 작업으로 매주 월요일 리서치 메모 받기</div>
+<ul>
+<li>장표 재료가 되는 경쟁사·시장 동향을 매주 같은 틀로 받아 둡니다</li>
+<li>파일 전송은 대부분의 클라우드 예약 작업에서 아직 안 됨(어제 회차)<br><span class="arr">→</span> 예약 작업은 메모까지, 장표는 채팅에서 오늘 방식으로</li>
+</ul>
+<div class="prompt tl-claude"><button class="copy">복사</button>매주 월요일 오전 8시에 실행되는 예약 작업을 만들어줘.
+할 일: 지난 7일 동안 [경쟁사 3곳 이름]과 [우리 시장]에 대한 공개 뉴스와 공식 발표를 찾아
+"결론 한 줄, 주요 변화 3개(날짜와 출처 링크), 우리에게 주는 시사점 2개" 형식의 1장 메모로 정리.
+출처가 공식 발표가 아니면 "2차 출처"라고 표시해줘.</div>
+<div class="note">예약 작업에는 공개 자료만 넣고, 사내 자료 연결은 회사가 허용한 커넥터로만.</div>
+</div></div>
+
+<div class="item"><div class="tag">비교</div><div>
+<div class="t"><span class="tool tl-chatgpt">ChatGPT</span><span class="tool tl-copilot">Copilot</span>에서 장표 만들기</div>
+<table class="tbl">
+<tr><th style="width:18%">도구</th><th style="width:30%">기능 이름</th><th style="width:28%">어디서 켜나</th><th>요금제</th></tr>
+<tr class="tl-claude"><td><span class="tool tl-claude">Claude</span></td><td>파일 만들기 + pptx 스킬</td><td>Settings → Capabilities → Create and edit files</td><td>Free 포함 전 요금제</td></tr>
+<tr class="tl-chatgpt"><td><span class="tool tl-chatgpt">ChatGPT</span></td><td>ChatGPT slides(같이 고치는 장표)</td><td>채팅에 "ChatGPT slides로 만들어줘", 웹에서 PowerPoint·PDF·Google Slides로 내보내기</td><td>Plus·Pro·Business·Enterprise 중 <span class="kw">Space</span><sup class="fn">1</sup> 사용 가능 계정</td></tr>
+<tr class="tl-copilot"><td><span class="tool tl-copilot">Copilot</span></td><td>Create presentation from file(파일로 장표 만들기)</td><td>PowerPoint 리본의 Copilot</td><td>M365 Copilot 라이선스. PDF 원본은 업무용 라이선스 필요</td></tr>
+</table>
+<ul>
+<li><span class="tool tl-copilot">Copilot</span>기존 장표를 첨부하면 그 테마와 스타일로 새 장표를 만듭니다(11/4)</li>
+<li><span class="tool tl-chatgpt">ChatGPT</span>요금제 안내가 도움말과 릴리스 노트에서 다르게 적혀 있어 내 계정에서 확인</li>
+</ul>
+<div class="src">공식 도메인 검색으로 확인 · <a href="https://help.openai.com/en/articles/20001605-creating-and-collaborating-on-slides-in-chatgpt">ChatGPT slides 도움말</a> · <a href="https://support.microsoft.com/en-US/PowerPoint/copilot/create-a-new-presentation-with-copilot-in-powerpoint">Copilot in PowerPoint</a> · <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes">Copilot 릴리스 노트</a></div>
+</div></div>
+
+<ol class="footnotes">
+<li><b>Space</b> ChatGPT에서 장표와 문서를 팀과 같이 편집하는 작업 공간</li>
+</ol>
+</section>
+
+<!-- 4 -->
+<section class="s4">
+<div class="sh"><div class="n">4</div><h2>실습</h2><small>오늘 결과물: 경영회의 장표 3장, 매주 받는 리서치 메모</small></div>
+
+<div class="item"><div class="tag">5분</div><div>
+<div class="t"><span class="tool tl-claude">Claude</span>어제 만든 모델을 장표 1장으로</div>
+<div class="prompt tl-claude"><button class="copy">복사</button>첨부한 엑셀로 파워포인트 1장을 만들어줘.
+임원이 10초 안에 이해할 장이야. 그래서 결론 한 문장을 제목으로, 핵심 숫자 하나를 가운데 크게,
+그 아래 근거 두 줄만 넣어줘. 다 만들면 그림으로 띄워 글자 넘침을 확인해줘.</div>
+<ul><li><b>완료 기준</b>: 내려받은 파일이 파워포인트에서 열리고, 제목을 직접 고칠 수 있다</li></ul>
+</div></div>
+
+<div class="item"><div class="tag">15분</div><div>
+<div class="t"><span class="tool tl-claude">Claude</span>회사 양식으로 3장 장표 완성하기</div>
+<div class="prompt tl-claude"><button class="copy">복사</button>첨부한 두 파일을 써줘. 하나는 우리 팀 장표 양식, 하나는 매출 시나리오 엑셀이야.
+양식의 색, 글꼴, 배치를 그대로 따라 경영회의 장표 3장을 만들어줘.
+1장 결론과 의사결정 요청, 2장 3안 비교 차트, 3장 리스크와 다음 할 일.
+양식에 남은 예시 문구가 있으면 모두 지우고, 마지막에 장마다 그림으로 점검해줘.</div>
+<ul><li><b>완료 기준</b>: 양식의 예시 문구가 하나도 안 남고, 2장 차트를 파워포인트에서 클릭해 숫자를 고칠 수 있다</li></ul>
+<div class="note">양식과 숫자가 사내 자료라면 회사가 허용한 도구에서만 진행하세요.</div>
+</div></div>
+</section>
+
+<!-- 5 -->
+<section class="s5">
+<div class="sh"><div class="n">5</div><h2>새 소식</h2><small>어제(12/21) 이후 발표, 개발자 전용 소식 제외</small></div>
+
+<div class="item tl-claude"><div class="tag tl-claude">Claude</div><div>
+<div class="t">Opus 5.6·Sonnet 5.6 정식 출시<span class="dt">12/21</span></div>
+<ul>
+<li>일상 업무와 전문 작업에 더 똑똑해진 새 모델</li>
+<li>자기 작업에 걸릴 시간을 더 현실적으로 예상한다고 밝힘</li>
+</ul>
+<div><span class="arr">→</span> <span class="use h">쓸모 높음</span> 오늘 장표 작업도 새 모델로 다시 돌려 볼 만함</div>
+<div class="src"><a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6">Claude 변경 로그</a></div>
+</div></div>
+
+<div class="item tl-claude"><div class="tag tl-claude">Claude</div><div>
+<div class="t">Duet 모델 선택, 3D Builds 베타<span class="dt">12/21</span></div>
+<ul>
+<li>Claude Duet에서 모델과 노력 수준 고르기(Pro·Max·Ultra, 허용한 Team)</li>
+<li>3D Builds: 물건을 말로 설명하면 3D 모델을 설계(개인 계정 베타)</li>
+</ul>
+<div><span class="arr">→</span> <span class="use l">쓸모 낮음</span> 전략기획 업무와 바로 닿는 곳은 적음</div>
+<div class="src"><a href="https://claude.com/changelog/choose-claude-duet-model-on-more-plans">Duet 변경 로그</a> · <a href="https://claude.com/changelog/design-3d-parts-in-claude">3D Builds 변경 로그</a></div>
+</div></div>
+
+<div class="item tl-chatgpt"><div class="tag tl-chatgpt">ChatGPT</div><div>
+<div class="t">새 발표 없음(최신 12/18)<span class="dt">12/18</span></div>
+<ul>
+<li>최신 항목은 Voice Live 1.2(어제 회차에서 다룸)</li>
+<li>12/14부터 Chat과 Work 탭이 하나로 합쳐져 한 대화에서 장표까지 요청</li>
+</ul>
+<div><span class="arr">→</span> <span class="use m">쓸모 보통</span> 장표 요청 때 탭을 고를 필요가 없어짐</div>
+<div class="src">공식 도메인 검색으로 확인 · <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT 릴리스 노트</a> · <a href="https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt">Chat과 Work 통합</a></div>
+</div></div>
+
+<div class="item tl-copilot"><div class="tag tl-copilot">Copilot</div><div>
+<div class="t">새 발표 없음(최신 12/15)<span class="dt">12/15</span></div>
+<ul>
+<li>최신 릴리스 노트는 12/2~12/15 묶음, 12/18 이후 항목은 검색했으나 찾지 못함</li>
+<li>그 안의 Researcher PowerPoint 내보내기가 오늘 주제와 가장 가까움</li>
+</ul>
+<div><span class="arr">→</span> <span class="use m">쓸모 보통</span> 회사 PC에 라이선스가 있으면 활용법 흐름을 Copilot으로도</div>
+<div class="src">공식 도메인 검색으로 확인 · <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes">Microsoft 365 Copilot 릴리스 노트</a></div>
+</div></div>
+</section>
+
+<!-- 6 -->
+<section class="s6">
+<div class="sh"><div class="n">6</div><h2>마무리</h2><small>오늘 정리와 내일 예고</small></div>
+<div class="insight"><div class="link">오늘 정리<em>2회차</em></div><div>
+<ol>
+<li>Settings → Capabilities → Create and edit files를 켜면 PPT 파일이 나온다</li>
+<li>장수와 장마다 할 말을 정하고, "누가 몇 분 보는 자료인지" 이유를 함께 말한다</li>
+<li>마지막엔 꼭 그림으로 띄워 점검시키고, 리서치 재료는 예약 작업으로 매주 받는다</li>
+</ol>
+<div class="next"><b>내일(수) 예고</b> 커넥터와 예약 작업으로 메일과 일정에서 매일 아침 할 일 목록 받기</div>
+<div class="prog"><span>누적 <b>2</b>회차</span><span>다룬 스킬 <b>2</b>개</span><span>해부한 프롬프트 <b>4</b>개</span><span>다룬 커넥터·예약 <b>2</b>개</span></div>
+</div></div>
+</section>
+
+<div class="ft"><b>출처</b>
+<ol>
+<li><a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude">Create and edit files with Claude</a></li>
+<li><a href="https://github.com/anthropics/skills/blob/main/skills/pptx/SKILL.md">anthropics/skills pptx 스킬</a></li>
+<li><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Anthropic Prompting best practices</a></li>
+<li><a href="https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6">Claude Opus 5.6 and Claude Sonnet 5.6 (2026-12-21)</a></li>
+<li><a href="https://claude.com/changelog/choose-claude-duet-model-on-more-plans">Choose a model and effort level in Claude Duet (2026-12-21)</a> · <a href="https://claude.com/changelog/design-3d-parts-in-claude">Claude 3D Builds (2026-12-21)</a></li>
+<li><a href="https://help.openai.com/en/articles/20001605-creating-and-collaborating-on-slides-in-chatgpt">Creating and collaborating on slides in ChatGPT</a></li>
+<li><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a> · <a href="https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt">Bringing Chat and Work together</a></li>
+<li><a href="https://support.microsoft.com/en-US/PowerPoint/copilot/create-a-new-presentation-with-copilot-in-powerpoint">Create a new presentation with Copilot in PowerPoint</a></li>
+<li><a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes">Release Notes for Microsoft 365 Copilot</a></li>
+</ol>
+화면 그림은 모두 HTML로 그린 재현 화면입니다.</div>
+
+</div>
+<div class="fab top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ 맨 위</div>
+<script>
+document.querySelectorAll('.prompt .copy').forEach(function(b){b.addEventListener('click',function(){var t=b.parentNode.cloneNode(true);t.querySelector('.copy').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.classList.add('done');setTimeout(function(){b.textContent='복사';b.classList.remove('done')},1500)})})});
+</script>
+</body>
+</html>
