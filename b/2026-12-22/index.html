@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta name="robots" content="noindex,nofollow"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>전략기획팀 Daily Briefing | 2026-12-22</title>
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
+:root{
+  --ink:#111827; --sub:#6b7280; --line:#e5e7eb; --bg:#fff; --soft:#f9fafb;
+  --navy:#0f3b66; --navy-soft:#e8f0f8;
+  --c1:#1d4ed8; --c1s:#e8eefc;   /* PE/Deal (섹션 2) */
+  --c2:#0f766e; --c2s:#e3f3f1;   /* 국내 (섹션 1) */
+  --c3:#6d28d9; --c3s:#efe9fb;   /* 리포트 (섹션 3) */
+  --c4:#b45309; --c4s:#fdf1e0;   /* 글로벌 (섹션 4) */
+  --hl:#fff3b0; --warn:#92400e; --warn-soft:#fef3c7;
+}
+*{box-sizing:border-box}
+.nb{white-space:nowrap}
+html,body{margin:0;background:#eef0f3;color:var(--ink);
+  font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:10.5pt;line-height:1.5;letter-spacing:-0.01em;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit;text-decoration:none;border-bottom:1px solid #cbd5e1}
+a:hover{border-color:var(--navy)}
+.page{background:var(--bg);width:210mm;margin:14px auto;padding:12mm 14mm 12mm;position:relative}
+.page section+section{margin-top:22px;padding-top:16px;border-top:2px solid var(--line)}
+.mini{display:flex;justify-content:space-between;font-size:8pt;color:var(--sub);border-bottom:1px solid var(--line);padding-bottom:4px;margin-bottom:12px}
+.mini b{color:var(--ink)}
+
+/* 헤더 */
+.hd{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:12px}
+.hd h1{margin:0;font-size:20pt;font-weight:800;letter-spacing:-0.03em}
+.hd .sub{font-size:9pt;color:var(--sub);margin-top:2px}
+.hd .date{text-align:right}
+.hd .date b{display:block;font-size:16pt;font-weight:800}
+.hd .date span{font-size:9pt;color:var(--sub)}
+.note{font-size:8.5pt;color:var(--warn);background:var(--warn-soft);padding:5px 10px;border-radius:6px;margin-bottom:12px}
+
+/* 오늘 한눈에 - 누가 → 누구를 → 어떻게 */
+.headlines{border:1.5px solid var(--ink);border-radius:10px;padding:8px 12px 6px;margin-bottom:16px}
+.hl-title{font-size:8.5pt;font-weight:800;color:var(--sub);letter-spacing:.02em;margin-bottom:4px}
+.hl{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:6px 0;border-top:1px solid var(--line)}
+.hl:first-of-type{border-top:none}
+.hl-main{font-size:11.5pt;font-weight:800;letter-spacing:-0.02em;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.hl-main .act{font-size:9pt;font-weight:700;color:#fff;background:var(--navy);padding:1px 7px;border-radius:4px}
+.hl.s1 .act{background:var(--c1)} .hl.s2 .act{background:var(--c2)} .hl.s4 .act{background:var(--c4)} .hl.s3 .act{background:var(--c3)}
+.hl-cond{font-size:9.5pt;font-weight:700;color:var(--navy);white-space:nowrap;text-align:right}
+.hl-mean{grid-column:1/-1;font-size:9.5pt;color:#374151;text-wrap:pretty}
+/* 경영/금융 용어 표시 */
+.kw{border-bottom:1.5px dotted var(--navy);cursor:pointer;padding-bottom:0;white-space:nowrap;color:var(--navy);font-weight:600}
+.kw:hover{background:var(--navy-soft)}
+.bt:target{border-color:var(--navy);box-shadow:0 0 0 3px var(--navy-soft);background:#fffdf0}
+.fab{position:fixed;right:18px;z-index:50;background:var(--navy);color:#fff;font-size:9.5pt;font-weight:700;padding:8px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.18);cursor:pointer;user-select:none}
+.fab.top{bottom:18px}
+.fab.ret{bottom:60px;display:none;background:#b45309}
+sup.fn{white-space:nowrap}
+/* 각주 */
+sup.fn{font-size:7pt;color:var(--navy);font-weight:800;margin-left:1px}
+.footnotes{margin:6px 0 0;padding:6px 10px 6px 24px;background:var(--soft);border-radius:6px;font-size:8.5pt;color:#4b5563}
+.footnotes li{margin:1px 0}
+.footnotes b{color:var(--ink)}
+
+/* 한눈에 보기 */
+.glance{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.tile{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.tile .k{font-size:8pt;color:var(--sub);font-weight:600;letter-spacing:0}
+.tile .v{font-size:15pt;font-weight:800;letter-spacing:-0.03em;line-height:1.15;margin:2px 0}
+.tile .d{font-size:8pt;color:var(--sub)}
+
+/* 섹션 */
+section{margin-bottom:16px}
+.sh{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.sh .n{width:22px;height:22px;border-radius:6px;color:#fff;font-weight:800;font-size:10pt;display:flex;align-items:center;justify-content:center}
+.sh h2{margin:0;font-size:12.5pt;font-weight:800;letter-spacing:-0.02em}
+.sh small{font-size:8.5pt;color:var(--sub);font-weight:500;margin-left:2px}
+.s1 .n{background:var(--c1)} .s2 .n{background:var(--c2)} .s3 .n{background:var(--c3)} .s4 .n{background:var(--c4)}
+.s1 .tag{background:var(--c1s);color:var(--c1)} .s2 .tag{background:var(--c2s);color:var(--c2)}
+.s3 .tag{background:var(--c3s);color:var(--c3)} .s4 .tag{background:var(--c4s);color:var(--c4)}
+
+/* 기사 카드 */
+.item{display:grid;grid-template-columns:62px 1fr;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:none}
+.tag{font-size:8pt;font-weight:700;padding:3px 0;border-radius:5px;text-align:center;height:fit-content;letter-spacing:0}
+.tag.manual{background:var(--warn-soft);color:var(--warn)}
+.tag.ref{background:#f3f4f6;color:#6b7280}
+.item .t{font-size:11pt;font-weight:700;line-height:1.35;margin-bottom:3px;letter-spacing:-0.02em;text-wrap:balance}
+.item ul{margin:0 0 4px;padding-left:14px;color:#374151}
+.item li{margin:1px 0;text-wrap:pretty}
+.arr{color:var(--navy);font-weight:800}
+.item .src{font-size:8.5pt;color:var(--sub)}
+.item .src a{border:none;color:var(--navy)}
+.num{background:var(--hl);padding:0 3px;border-radius:3px;font-weight:700;color:var(--ink)}
+.empty{font-size:9pt;color:var(--sub);background:var(--soft);padding:6px 10px;border-radius:6px}
+
+/* 오늘의 딜 */
+.deal{border:1.5px solid var(--navy);border-radius:10px;overflow:hidden}
+.deal .dh{background:var(--navy);color:#fff;padding:8px 12px;font-weight:800;font-size:12pt;letter-spacing:-0.02em}
+.deal .dh small{display:block;font-weight:500;font-size:8.5pt;opacity:.85;margin-top:1px}
+.deal .db{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.deal .facts{padding:10px 12px;border-right:1px solid var(--line)}
+.deal .facts dl{margin:0;display:grid;grid-template-columns:52px 1fr;gap:3px 8px}
+.deal .facts dt{font-weight:800;color:var(--navy);font-size:9.5pt}
+.deal .facts dd{margin:0;font-size:9.5pt}
+.deal .flow{padding:10px 12px;background:var(--soft)}
+.deal .flow h4{margin:0 0 6px;font-size:9pt;color:var(--sub);font-weight:700}
+.node{background:#fff;border:1.5px solid var(--navy);border-radius:7px;padding:5px 8px;font-size:9pt;font-weight:700;text-align:center}
+.node small{display:block;font-weight:500;color:var(--sub);font-size:8pt}
+.arrow{display:flex;align-items:center;gap:6px;margin:4px 0 4px 18px;font-size:8.5pt;color:#374151}
+.arrow i{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:8px solid var(--navy)}
+.arrow b{color:var(--navy)}
+.steps{margin:8px 0 0;padding-left:16px;font-size:9pt}
+.steps li{margin:2px 0}
+.deal .point{grid-column:1/-1;background:var(--navy-soft);padding:8px 12px;font-size:9.5pt;border-top:1px solid var(--line)}
+.deal .point b{color:var(--navy)}
+.deal .src{grid-column:1/-1;font-size:8.5pt;color:var(--sub);padding:4px 12px 8px}
+
+/* 용어 */
+.terms{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.term{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.term .k{font-weight:800;font-size:10.5pt;letter-spacing:-0.02em}
+.term .k span{font-weight:500;color:var(--sub);font-size:9pt}
+.term .d{font-size:9.5pt;color:#374151;margin-top:2px}
+.term .ex{font-size:9pt;color:var(--navy);margin-top:3px;background:#fff;border-left:3px solid var(--navy);padding:2px 6px}
+
+/* 시사점 */
+.insight{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;border-left:4px solid var(--navy);background:var(--navy-soft);padding:10px 12px;border-radius:0 8px 8px 0}
+.insight .link{font-size:8.5pt;font-weight:800;color:var(--navy);white-space:nowrap;padding-top:2px}
+.insight .link em{display:block;font-style:normal;font-weight:500;color:var(--sub)}
+.insight ol{margin:0;padding-left:16px}
+.insight li{margin:2px 0}
+
+.refband{font-size:8.5pt;font-weight:700;color:#6b7280;background:#f3f4f6;border-radius:6px;padding:4px 10px;margin-bottom:12px;letter-spacing:.02em}
+/* 오늘 등장한 회사 */
+.cotab{border-collapse:collapse;width:100%;font-size:9pt;table-layout:fixed}
+.cotab col.c1{width:17%}.cotab col.c2{width:37%}.cotab col.c3{width:15%}.cotab col.c4{width:16%}.cotab col.c5{width:15%}
+.cotab th,.cotab td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.cotab tr:first-child th{background:var(--soft);color:var(--sub);font-size:8.5pt;font-weight:700}
+.cotab th .cn{font-weight:800;font-size:10pt;letter-spacing:-0.02em}
+.cotab th .cm{font-weight:500;color:var(--sub);font-size:8pt;margin-top:1px}
+.cotab td.sz{color:#374151}
+.cotab .szsrc{font-size:7.5pt;color:var(--sub);margin-top:2px}
+.cotab .szsrc.ok{color:var(--c2)}
+.rel{display:inline-block;font-size:8pt;font-weight:700;padding:2px 7px;border-radius:999px}
+.rel.cust{background:var(--c2s);color:var(--c2)} .rel.comp{background:var(--c4s);color:var(--c4)} .rel.pe{background:var(--c1s);color:var(--c1)} .rel.ref{background:#f3f4f6;color:#6b7280}
+.colegend{font-size:8pt;color:var(--sub);margin-top:6px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+
+/* 기본 개념 - 용어 정리 */
+.bh{margin:10px 0 6px;font-size:10pt;color:#4b5563;font-weight:800}
+.bterms{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.bt{background:#fff;border:1px solid var(--line);border-radius:7px;padding:6px 9px}
+.bt .k{font-weight:800;font-size:10pt;letter-spacing:-0.02em}
+.bt .k span{font-weight:500;color:var(--sub);font-size:8.5pt}
+.bt .d{font-size:9pt;color:#374151;margin-top:1px;text-wrap:pretty}
+.bt .u{font-size:8.5pt;color:var(--navy);margin-top:2px}
+.bt .ex{font-size:8.5pt;color:#374151;margin-top:2px;background:var(--soft);padding:2px 6px;border-radius:4px}
+
+/* 경영 기초 - 의도적으로 톤 다운(회색) */
+.sh.basic .n{background:#9ca3af}
+.sh.basic h2{color:#4b5563;font-weight:700}
+.sh.basic .skip{margin-left:auto;font-size:8pt;color:#6b7280;border:1px solid #d1d5db;border-radius:999px;padding:1px 8px}
+.basic-intro{font-size:9pt;color:#6b7280;margin:-2px 0 8px;padding-left:30px}
+.concept{border-color:#e5e7eb;background:#fcfcfd}
+.concept .ch{background:#f3f4f6}
+.concept .ch b{color:#374151}
+.concept h5{color:#4b5563}
+.concept .fam tr:first-child th{background:#f3f4f6;color:#4b5563}
+/* 오늘의 개념 */
+.concepts{display:grid;grid-template-columns:1fr;gap:10px}
+.concept{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.concept .ch{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--soft);padding:8px 12px;border-bottom:1px solid var(--line)}
+.concept .time{flex:none;font-size:8.5pt;color:#6b7280;border:1px solid #d1d5db;border-radius:999px;padding:2px 9px}
+.concept .quote{font-size:8.5pt;color:#4b5563;margin-top:2px;font-style:italic}
+.concept .quote em{color:var(--sub);font-style:normal}
+.concept .quiz summary{list-style:none;cursor:pointer;display:inline-block;margin-top:3px}
+.concept .quiz summary::-webkit-details-marker{display:none}
+.concept .btn{font-size:8.5pt;font-weight:700;color:#fff;background:#4b5563;border-radius:999px;padding:3px 11px}
+.concept details[open] .btn{background:#9ca3af}
+.concept .ch b{font-size:11.5pt;letter-spacing:-0.02em}
+.concept .ch b span{font-weight:500;color:var(--sub);font-size:9pt;margin-left:4px}
+.concept .cb{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.concept .col{padding:8px 12px;font-size:9.5pt}
+.concept .col+.col{border-left:1px solid var(--line)}
+.concept h5{margin:0 0 2px;font-size:8.5pt;color:var(--navy);font-weight:800;letter-spacing:0}
+.concept p{margin:0 0 6px}
+.concept .formula{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:9pt;background:#f3f4f6;padding:4px 8px;border-radius:5px;margin:2px 0 6px;display:inline-block}
+.concept .calc{background:var(--hl);padding:4px 8px;border-radius:5px;margin:2px 0 6px;font-size:9pt}
+.concept .uses{margin:0;padding-left:14px}
+.concept .fam{grid-column:1/-1;border-top:1px solid var(--line);padding:8px 12px}
+.concept .fam table{border-collapse:collapse;width:100%;font-size:9pt}
+.concept .fam th,.concept .fam td{border:1px solid var(--line);padding:4px 7px;text-align:left;vertical-align:top}
+.concept .fam tr:first-child th{background:var(--navy-soft);color:var(--navy);font-size:8.5pt}
+.concept .fam th{background:var(--soft);white-space:nowrap;font-weight:800}
+.concept .fam td.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:8.5pt;white-space:nowrap}
+.concept .fam td.lim{color:var(--sub)}
+/* ①-1 계산 예시 (Worked Example) */
+.concept .example{grid-column:1/-1;border-top:1px solid var(--line);padding:8px 12px;background:#f7fbf9}
+.concept .example h5{color:var(--c2)}
+.concept .example .exnote{font-size:8.5pt;color:var(--sub);margin:0 0 4px}
+.concept .example table{border-collapse:collapse;width:100%;font-size:9pt}
+.concept .example th,.concept .example td{border:1px solid var(--line);padding:4px 7px;text-align:left;vertical-align:top}
+.concept .example tr:first-child th{background:var(--c2s);color:var(--c2);font-size:8.5pt;white-space:nowrap}
+.concept .example td.st{font-weight:800;white-space:nowrap}
+.concept .example td.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:8.5pt}
+.concept .example td.r{font-weight:800;color:var(--navy);white-space:nowrap;background:#fff}
+.concept .example tr.total td{background:var(--hl)}
+.concept .example .inputs{margin:6px 0 0;padding:5px 8px;background:#fff;border:1px dashed #cbd5e1;border-radius:5px;font-size:9pt}
+.concept .example .inputs b{color:var(--c2)}
+.concept .example .inputs ul{margin:2px 0 0;padding-left:14px}
+.concept .quiz{grid-column:1/-1;border-top:1px dashed var(--line);padding:7px 12px;font-size:9.5pt;background:#fffdf5}
+.concept .quiz.q2{background:#f4f8fb}
+.concept .quiz.q2 b{color:var(--acc,#1f5f8b)}
+.concept .quiz .q{margin:4px 0 8px}
+.concept .quiz b{color:var(--warn)}
+.concept .quiz details{margin-top:3px}
+.concept .quiz .ans{margin-top:3px;padding:5px 8px;background:#fff;border:1px solid var(--line);border-radius:5px}
+
+/* 용어집 복붙 */
+.glossary-add{margin-top:14px;padding:8px 10px;background:#fafafa;border:1px dashed #d1d5db;border-radius:6px}
+.glossary-add summary{font-size:8.5pt;color:var(--sub);cursor:pointer;font-weight:600}
+.glossary-add pre{margin-top:6px}
+.glossary-add pre{margin:0;white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:7.5pt;color:#4b5563;line-height:1.35}
+.ft{margin-top:12px;padding-top:6px;border-top:1px solid var(--line);font-size:8pt;color:var(--sub)}
+
+/* 별지 */
+.theme{padding:8px 0;border-top:1px solid var(--line)}
+.theme .t{font-weight:800;font-size:11pt}
+.theme .ours{margin-top:3px;font-size:9.5pt;background:var(--navy-soft);padding:4px 8px;border-radius:5px}
+
+@media print{
+  details{display:block} details summary{list-style:none} details pre{display:block}
+  html,body{background:#fff;font-size:9.5pt;line-height:1.4}
+  .page{width:auto;min-height:auto;margin:0;padding:0 6mm;break-before:page}
+  .page:first-child{break-before:auto}
+  section{margin-bottom:12px}
+  .item,.deal,.term,.insight,.tile,.glossary-add,.concept,.bt,.hl,.cotab tr,.concept .example tr{break-inside:avoid}
+  section{break-inside:avoid}  /* 섹션이 한 페이지에 안 들어가면 통째로 다음 페이지. 8·9처럼 한 페이지 넘는 섹션만 내부 분할 */
+  section.co,section.long{break-inside:auto}
+  .sh,.bh,.hl-title,.cotab tr:first-child{break-after:avoid}
+  .headlines{break-inside:avoid}
+  .cotab{font-size:8.5pt} .cotab th,.cotab td{padding:4px 6px}
+  .colegend{break-before:avoid}
+  .concept .quiz details{display:block} .concept .quiz summary{display:none} .concept .quiz .ans{display:block}
+  .concept .btn{display:none}
+  .fab{display:none!important}
+  .kw{color:inherit;font-weight:inherit}
+  a{border:none}
+}
+</style></head><body><!--bnav--><style>.bnav{position:sticky;top:0;z-index:50;display:flex;gap:4px;align-items:center;flex-wrap:wrap;padding:8px 12px;background:#fff;border-bottom:1px solid #e5e7eb;font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:13px}.bnav a{padding:5px 12px;border-radius:999px;border:none!important;box-shadow:none!important;background:none;text-decoration:none;color:#374151;font-weight:700}.bnav a:hover{background:#f3f4f6}.bnav a.on{background:#0f3b66!important;color:#fff!important}.bnav .home{color:#111827;font-weight:800;margin-right:6px}.bnav .sp{flex:1}.bnav .td{color:#0f3b66}.bnav form{margin:0 4px 0 8px}.bnav input{font:inherit;font-size:13px;width:220px;max-width:46vw;padding:6px 12px;border:1px solid #d1d5db;border-radius:999px;background:#f9fafb;color:#111827;outline:none}.bnav input:focus{border-color:#0f3b66;background:#fff}@media print{.bnav{display:none!important}}</style><nav class="bnav"><a class="home" href="../../">Briefing Archive</a><a class="on" href="../../#daily">일간</a><a class="" href="../../#weekly">주간</a><a class="" href="../../#monthly">월간</a><a class="" href="../../#quarterly">분기</a><a class="" href="../../#annual">연간</a><a class="" href="../../glossary.html">용어집</a><form action="../../search.html" method="get"><input name="q" type="search" placeholder="지난 브리핑 검색" autocomplete="off"></form><span class="sp"></span><a class="td" href="../../latest/">오늘 브리핑</a></nav><!--/bnav-->
+<div class="page">
+  <div class="hd">
+    <div><h1>전략기획팀 Daily Briefing</h1><div class="sub">수집 범위: 최근 24시간, 전략기획팀</div></div>
+    <div class="date"><b>2026-12-22</b><span>화요일</span></div>
+  </div>
+<div class="note">언급 기업 규모: 국내사는 DART 코드 미등록으로 미조회, 해외는 SEC 공시/회사 발표/운용사 공식 수치만 기재. 배수 중 "계산치"는 작성자 산출. 리포트는 최근 2주 발행분.</div>
+<div class="headlines"><div class="hl-title">오늘 한눈에</div><div class="hl s1"><div class="hl-main"><b>DuPont</b><span class="act">인수</span><b>Kohlberg 보유 Nelipak</b></div><div class="hl-cond">$1.625B, EBITDA 약 15배</div><div class="hl-mean">PE가 7년 보유한 의료/제약 무균 포장사를 전략적 매수자에게 매각<br><span class="arr">→</span> 시너지 반영 시 12배, 당사 Exit 비교 사례</div></div><div class="hl s2"><div class="hl-main"><b>국제약품</b><span class="act">49일 생산 중단</span><b>안산공장 점안제 전 라인</b></div><div class="hl-cond">대상 매출 267억(15.2%)</div><div class="hl-mean">12/29 시행 무균 GMP 새 기준 대응 공사. 같은 날 동결건조 공정 기준도 시행 → 당사 직접 관련</div></div><div class="hl s3"><div class="hl-main"><b>PwC</b><span class="act">집계</span><b>미국 PE 포트폴리오</b></div><div class="hl-cond">38%가 5년 이상 보유</div><div class="hl-mean">오래 들고 있는 회사 비중이 역대 최고 → 2027년 매물이 한꺼번에 나올 가능성</div></div><div class="hl s4"><div class="hl-main"><b>FDA</b><span class="act">승인</span><b>Apiject 플라스틱 일체형 주사제</b></div><div class="hl-cond">충전/포장비 40~70% 절감(회사 추정)</div><div class="hl-mean">유리 바이알을 대체하는 저가 주사제 용기 기술이 허가를 받음</div></div></div>
+  <section class="s2">
+    <div class="sh"><div class="n">1</div><h2>국내 제약, 바이오</h2><small>경쟁사, 고객사, 약가, DART 공시</small></div>
+    <div class="item"><div class="tag ">GMP</div><div>
+      <div class="t">국제약품, 점안제 생산 49일 중단: 무균 기준 대응</div><ul><li>안산공장 점안제 전 제품(수탁 포함)을 12/23~2027-02-09 <a class="kw" href="#t-halt" title="주요 제품 생산을 멈출 때 내는 공시 - 클릭하면 기본 개념으로 이동">생산중단</a>한다고 공시했고, 대상 매출은 <span class="num">267억원</span>(2025 연결 매출의 15.2%)이다.</li><li>사유는 <span class="nb">PUPSIT<sup class="fn">1</sup></span> 설비 설치와 <span class="nb">적격성 평가<sup class="fn">2</sup></span>이며, 중단 대상 중 수탁분은 약 37억원이다(보도 기준).</li><li>12/29에는 PUPSIT와 함께 동결건조 공정의 작업원 개입 최소화 기준도 시행된다<br><span class="arr">→</span> 동결건조 주사제를 만드는 당사도 라인별 이행 상태를 확인할 사안.</li></ul>
+      <div class="src"><a href="https://www.hitnews.co.kr/news/articleView.html?idxno=81917">히트뉴스 [HIT알공] (수탁 비중/시행일: 리드경제 12/21 17:36)</a>, 2026-12-21 18:02</div></div></div>
+    <div class="item"><div class="tag ">증설</div><div>
+      <div class="t">대웅 나보타, 3분기 누적 매출 2,716억</div><ul><li>3분기 누적 매출이 <span class="num">2,716억원</span>으로 2025년 연간 2,289억원을 이미 18.7% 넘었다.</li><li>수출 비중은 2019년 26%에서 2025년 84%로 올랐다.</li><li>신공장이 본격 가동되면 연 1,600만 바이알 이상으로 능력이 약 3.6배가 된다<br><span class="arr">→</span> 수출 수요를 확인한 뒤 바이알 라인을 늘린 투자 사례.</li></ul>
+      <div class="src"><a href="https://www.hankyung.com/article/2026122136091">한국경제</a>, 2026-12-21 17:31</div></div></div>
+    <div class="item"><div class="tag ">DART 공시</div><div>
+      <div class="t">아미코젠, 80억 증자 납입: 최대주주 변경</div><ul><li><a class="kw" href="#t-third" title="특정인에게만 새 주식을 파는 증자 - 클릭하면 기본 개념으로 이동">제3자배정 유상증자</a> <span class="num">80억원</span>이 납입돼 두성유통 측이 지분 10.78%로 <a class="kw" href="#t-largest" title="특수관계인 합산 지분 1위 주주 - 클릭하면 기본 개념으로 이동">최대주주</a>가 됐다(신주 720만주, 주당 1,111원, 1년 보호예수).</li><li>80억 중 20억은 기존 대여금의 <a class="kw" href="#t-des" title="빚을 갚는 대신 주식을 주는 것 - 클릭하면 기본 개념으로 이동">출자전환</a>이고, 현금 60억 중 54억은 산업은행 차입금 상환에 쓴다.</li><li>종전 최대주주인 소액주주 조합의 지분은 3.70%에서 3.35%로 낮아졌다<br><span class="arr">→</span> 지분이 흩어진 회사는 80억으로도 주인이 바뀐다.</li></ul>
+      <div class="src"><a href="https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03453846645680816">이데일리</a>, 2026-12-21 17:22</div></div></div>
+    <div class="item"><div class="tag ">사업재편</div><div>
+      <div class="t">2026 결산: 보령은 영업 분사, 일동은 R&D 재흡수</div><ul><li>보령은 전문의약품 영업부문을 <a class="kw" href="#t-split" title="사업부를 떼어 별도 회사로 만드는 것 - 클릭하면 기본 개념으로 이동">분사</a>해 2027-01-04 보령파마솔루션을 출범시키고, 본체는 연구개발/생산/글로벌을 맡는다.</li><li>일동제약은 6월 유노비아를 <a class="kw" href="#t-absorb" title="한 회사가 다른 회사를 합쳐 없애는 합병 - 클릭하면 기본 개념으로 이동">흡수합병</a>했고, 부광약품은 300억원에 한국유니온제약 지분 75.14%를 인수했다.</li><li>→ 고객사의 생산과 판매 법인이 나뉘면 수탁 계약 상대방과 물량 책임 주체를 다시 확인해야 한다.</li></ul>
+      <div class="src"><a href="https://www.bosa.co.kr/news/articleView.html?idxno=3018905">의학신문</a>, 2026-12-21 12:00</div></div></div>
+<ol class="footnotes"><li><b>PUPSIT</b> 멸균한 필터가 온전한지 약을 거르기 직전에 확인하는 시험</li><li><b>적격성 평가</b> 설비가 정해진 조건대로 작동함을 문서로 입증하는 절차</li></ol>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-22 (화요일)</span></div>
+  <section class="s1">
+    <div class="sh"><div class="n">2</div><h2>PE / Deal</h2><small>헬스케어 PE 투자, 회수, 인수금융 (Exit 최우선)</small></div>
+    <div class="item"><div class="tag ">PE Exit</div><div>
+      <div class="t">Kohlberg, 의료 포장사 Nelipak $1.625B 매각</div><ul><li>DuPont가 <a class="kw" href="#t-allcash" title="대금을 전부 현금으로 지급 - 클릭하면 기본 개념으로 이동">All-cash</a> <span class="num">$1.625B</span>에 인수하며, 가격은 2026년 예상 <a class="kw" href="#t-adjebitda" title="일회성 항목을 뺀 EBITDA - 클릭하면 기본 개념으로 이동">Adjusted EBITDA</a>의 약 15배다.</li><li>연 $30M 수준의 <a class="kw" href="#t-runrate" title="완전히 실현됐을 때의 연간 비용 절감액 - 클릭하면 기본 개념으로 이동">Run-rate Cost Synergies</a>를 더하면 약 12배로 낮아진다.</li><li>Kohlberg는 2019년 Mason Wells에서 인수했고, 종결은 2027년 하반기 예정이다<br><span class="arr">→</span> 전략적 매수자 대상 <a class="kw" href="#t-trade" title="PE가 사업회사에 파는 것(Trade Sale) - 클릭하면 기본 개념으로 이동">트레이드 세일</a>의 전형.<br>구조는 [5 오늘의 딜] 참고.</li></ul>
+      <div class="src"><a href="https://www.stocktitan.net/news/DD/du-pont-to-acquire-nelipak-healthcare-61w3pljvr73e.html">DuPont 보도자료 (StockTitan 게재)</a>, 2026-12-21 20:00 KST</div></div></div>
+    <div class="item"><div class="tag ">Take-private</div><div>
+      <div class="t">Advent, Definitive Healthcare 주당 $1.15 인수</div><ul><li>Advent가 헬스케어 데이터사 Definitive Healthcare를 전액 현금 <span class="num">주당 $1.15</span>에 <a class="kw" href="#t-p2p" title="상장사를 사서 비상장으로 바꾸는 거래 - 클릭하면 기본 개념으로 이동">Take-private</a>한다(최초 제안 $1.02 대비 약 13% 인상, 제안 공개 전 종가 대비 27% <a class="kw" href="#t-premium" title="직전 주가보다 더 얹어 주는 비율 - 클릭하면 기본 개념으로 이동">Premium</a>).</li><li>창업자는 지분 전부를 <a class="kw" href="#t-rollover" title="팔지 않고 새 구조에 재투자 - 클릭하면 기본 개념으로 이동">Rollover</a>하고, <a class="kw" href="#t-special" title="이해관계 없는 이사로 꾸린 협상 위원회 - 클릭하면 기본 개념으로 이동">Special Committee</a> 협상과 비특수관계 주주 과반 찬성을 조건으로 걸었다.</li><li>완전희석 1.66억주 기준 지분가치 약 $191M, 순현금을 빼면 EV 약 $160M으로 연환산 조정 EBITDA의 약 2.6배다(계산치)<br><span class="arr">→</span> 매출이 줄면(3분기 -9%) 같은 헬스케어라도 배수가 급락한다.</li></ul>
+      <div class="src"><a href="https://www.globenewswire.com/news-release/2026/12/21/3425002/0/en/definitive-healthcare-agrees-to-be-acquired-by-advent.html">GlobeNewswire (재무: 3분기 실적발표, SEC 10-Q)</a>, 2026-12-21 20:55 KST</div></div></div>
+    <div class="item"><div class="tag ">국내 PE</div><div>
+      <div class="t">국내 PE 회수, 3건 중 1건 이상이 세컨더리</div><ul><li>올해 3분기 누적 국내 <a class="kw" href="#t-secondary" title="PE가 보유 회사를 다른 PE에 파는 거래 - 클릭하면 기본 개념으로 이동">세컨더리</a> 거래는 21건으로 약 60% 늘었고, PE 회수 거래의 <span class="num">36%</span>를 <span class="nb">차지했다(EY한영 집계, 보도 기준)</span>.</li><li>평균 보유기간은 2019년 3.7년에서 최근 5~6년으로 길어졌다(삼일PwC).</li><li>2020~2022년 투자분의 펀드 만기가 다가오며 <a class="kw" href="#t-cv" title="같은 운용사의 새 펀드로 옮기는 거래 - 클릭하면 기본 개념으로 이동">컨티뉴에이션펀드</a>와 <a class="kw" href="#t-recap" title="차입을 늘려 배당으로 일부 회수 - 클릭하면 기본 개념으로 이동">리캡</a>도 늘고 있다<br><span class="arr">→</span> 2020년에 투자된 당사와 회수 시기가 겹치는 매물군.</li></ul>
+      <div class="src"><a href="https://www.etoday.co.kr/news/view/2660781">이투데이 [2027 M&A 시장 미리보기 2]</a>, 2026-12-22 05:00</div></div></div>
+  </section>
+  <section class="s3">
+    <div class="sh"><div class="n">3</div><h2>컨설팅 / IB 리포트</h2><small>MBB, Big 4, IQVIA 등 (발행일 명시)</small></div>
+    <div class="item"><div class="tag ">PwC</div><div>
+      <div class="t">PwC PE 전망: 38%가 5년 이상 보유, 역대 최고</div><ul><li>미국 바이아웃 포트폴리오 중 5년 이상 보유 비중이 <span class="num">38%</span>로 2021년 약 27%에서 올라 역대 최고다.</li><li>3분기까지 미국 PE 회수는 840건 $399B이고, 사업회사 매수자가 금액의 약 47%, <a class="kw" href="#t-secondary" title="PE가 PE에 파는 거래 - 클릭하면 기본 개념으로 이동">Sponsor-to-sponsor</a> 거래가 건수의 약 52%였다.</li><li>2026년 <a class="kw" href="#t-entry" title="PE가 회사를 살 때 낸 배수의 중앙값 - 클릭하면 기본 개념으로 이동">Median Entry Price</a>는 EBITDA 12.0배다<br><span class="arr">→</span> Nelipak은 헤드라인 15배로 이를 웃돌고, 시너지 반영 후 12배로 같은 수준.</li></ul>
+      <div class="src"><a href="https://www.pwc.com/us/en/industries/financial-services/library/private-equity-deals-outlook.html">PwC US Private Equity Deals 2027 Outlook</a>, 발행 2026-12-15</div></div></div>
+    <div class="item"><div class="tag ">PwC</div><div>
+      <div class="t">PwC 메드텍: 인수자 30%만 "시너지 확신"</div><ul><li>제약/생명과학/메드텍 인수자 중 시너지가 실재하고 검증 가능하다고 매우 확신한 비율은 <span class="num">30%</span>로 전 산업 48%보다 낮다.</li><li>메드텍 M&A는 11월 15일까지 67건 $68.5B였다.</li><li>PE는 의료기기 위탁생산사의 수십억 달러 규모 Take-private와 제조 플랫폼 볼트온에 나섰다<br><span class="arr">→</span> 매도자는 시너지 근거를 직접 자료로 만들어 줘야 가격에 반영된다.</li></ul>
+      <div class="src"><a href="https://www.pwc.com/us/en/industries/health-industries/library/medtech-deals-outlook.html">PwC US Medtech Deals 2027 Outlook</a>, 발행 2026-12-15</div></div></div>
+    <div class="item"><div class="tag ">Moonfare</div><div>
+      <div class="t">Moonfare: 2021년 인수 자산, 2027년에 6년 차</div><ul><li>4년 이상 보유한 바이아웃 기업이 2025년 말 전 세계 약 <span class="num">16,000개</span><span class="nb">다(McKinsey 인용)</span>.</li><li>2021년 인수분 중 매각된 비중은 19%로, 2011~2020년 인수분의 4년 차 평균 30%에 못 미친다.</li><li>2026년 2분기 <a class="kw" href="#t-dist" title="펀드가 투자자에게 돌려준 현금 - 클릭하면 기본 개념으로 이동">Distributions</a>는 <a class="kw" href="#t-nav" title="펀드 보유 자산의 평가액 - 클릭하면 기본 개념으로 이동">NAV</a>의 3%로 장기 분기 평균 5%를 밑돈다<br><span class="arr">→</span> 2027년 하반기 매물 증가 전망, 당사 Exit 창과 경쟁.</li></ul>
+      <div class="src"><a href="https://www.moonfare.com/blog/private-markets-outlook-2027">Moonfare Private Markets Outlook 2027 (PE 투자 플랫폼, 컨설팅사 아님)</a>, 발행 2026-12-10</div></div></div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-22 (화요일)</span></div>
+  <section class="s4">
+    <div class="sh"><div class="n">4</div><h2>글로벌 트렌드</h2><small>케미컬 CDMO, 제네릭, 주사제 / 화장품 / 건기식</small></div>
+    <div class="item"><div class="tag ">주사제</div><div>
+      <div class="t">FDA, Apiject 일체형 프리필드 주사제 YAIRPA 승인</div><ul><li>글리코피롤레이트 주사제를 <span class="nb">BFS<sup class="fn">1</sup></span> 방식의 1회용 프리필드 용기에 담은 <span class="nb">신약허가(NDA)</span>가 승인됐다.</li><li>회사는 유리 바이알 대비 충전/포장비가 <span class="num">40~70%</span> 낮다고 추정했고, 2027년 초 노스캐롤라이나 공장을 착공할 계획이다.</li><li>미국 정부는 이 기술에 월 4,500만 개 이상의 생산능력을 지원해 왔다고 밝혔다<br><span class="arr">→</span> 저가 액상 주사제는 용기 원가 경쟁이 시작될 수 있고, 동결건조 제형은 영향이 제한적일 전망.</li></ul>
+      <div class="src"><a href="https://finance.yahoo.com/healthcare/articles/apiject-announces-fda-approval-injectable-150000742.html">PR Newswire (Yahoo Finance), 정부 발표: ASPR</a>, 2026-12-22 00:00 KST</div></div></div>
+    <div class="item"><div class="tag ">제네릭</div><div>
+      <div class="t">FDA, Hikma의 첫 스프라바토 제네릭 승인</div><ul><li>FDA가 J&J 우울증 비강 스프레이 스프라바토(에스케타민)의 첫 제네릭으로 Hikma 제품을 승인했다.</li><li>J&J는 2023년 Hikma, Sandoz, Alkem에 특허 소송을 냈고 Hikma와는 비공개로 <a class="kw" href="#t-settle" title="특허 소송을 판결 전에 조건을 정해 끝내는 것(Settlement) - 클릭하면 기본 개념으로 이동">합의</a>했다.</li><li>출시 시점과 가격은 공개되지 않았다<br><span class="arr">→</span> 약과 기기가 결합된 제형은 경쟁자가 적어 제네릭도 수익성을 지키기 쉬운 영역.</li></ul>
+      <div class="src"><a href="https://kfgo.com/2026/12/21/fda-approves-hikmas-generic-of-jjs-nasal-spray-for-depression/">Reuters (KFGO 게재)</a>, 2026-12-22 KST</div></div></div>
+    <div class="item"><div class="tag ">건기식</div><div>
+      <div class="t">코스맥스엔비티, 3분기 누적 수출 $61.8M</div><ul><li>건기식 <span class="nb">ODM<sup class="fn">2</sup></span> 코스맥스엔비티의 3분기 누적 수출이 <span class="num">$61.76M</span>로 2025년 연간 $61.85M에 근접했다.</li><li>중국 매출은 2023년 349억원에서 2025년 903억원으로 늘었고, 올해 상반기 미국 수출은 403% 증가했다.</li><li>계열 코스맥스바이오는 1,000만 달러 수출의 탑을 받았다<br><span class="arr">→</span> 건기식 위탁생산의 성장축이 내수에서 수출로 이동.</li></ul>
+      <div class="src"><a href="https://www.hankyung.com/article/202612212301g">한국경제 (회사 발표 기반)</a>, 2026-12-21 14:54</div></div></div>
+<ol class="footnotes"><li><b>BFS</b> Blow-Fill-Seal. 플라스틱 용기를 성형하면서 바로 충전하고 밀봉하는 공정</li><li><b>ODM</b> 고객 브랜드 제품을 개발부터 생산까지 맡는 제조 방식</li></ol>
+  </section>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">5</div><h2>오늘의 딜</h2><small>누가, 무엇을, 왜, 어떤 구조로</small></div>
+    <div class="deal">
+      <div class="dh">DuPont, Kohlberg 보유 Nelipak 인수: $1.625B, EBITDA 약 15배<small>2026-12-21 발표, 종결 2027년 하반기 예정. EBITDA와 마진은 발표 배수로 역산한 계산치</small></div>
+      <div class="db">
+        <div class="facts"><dl>
+          <dt>누가</dt><dd>매수자 DuPont(미국 상장 소재 기업) / 매도자 Kohlberg(PE, 2019년 Mason Wells에서 인수) / 대상 Nelipak(의료기기, 약물전달 무균 포장)</dd>
+          <dt>무엇을</dt><dd>Nelipak 인수(Kohlberg로부터). 2026년 예상 매출 약 $550M, 16개 사업장, 1,800명 이상</dd>
+          <dt>왜</dt><dd>DuPont: 헬스케어 매출 비중을 30% 위로 올리고 대상 시장을 약 23% 넓혀 약 $16B로 확대. Kohlberg: 7년 이상 보유한 자산의 전액 회수</dd>
+        </dl>
+        <ol class="steps"><li>가격: 전액 현금 $1.625B, 통상적 종결 가격 조정 적용. 금융조달 조건은 언급 없음.</li><li>배수: 2026년 예상 조정 EBITDA의 약 15배.<br>역산 EBITDA는 약 $108M, 마진 약 20%(계산치).</li><li>시너지: 제조, 구매 등에서 연 약 $30M 절감. 반영 시 약 12배.</li><li>재원: 보유 현금과 기존 유동성, 필요 시 신규 차입.<br>순레버리지 2배 미만 유지 방침(보도 기준).</li><li>종결: 규제 승인을 거쳐 2027년 하반기. 종결 후 첫 1년에 조정 EPS 증가 예상.</li></ol></div>
+        <div class="flow"><h4>거래 구조</h4><div class="node">Kohlberg (PE)<small>매도자, 2019년 인수 후 약 7년 보유</small></div><div class="arrow"><i></i><span><b>Nelipak 매각</b></span></div><div class="node">DuPont<small>매수자, 전략적 투자자(SI)</small></div><div class="arrow"><i></i><span><b>현금 $1.625B</b> → Kohlberg에 지급</span></div><div class="node">Nelipak<small>EBITDA 약 $108M(역산) → DuPont 헬스케어 편입</small></div><div class="arrow"><i></i><span><b>연 $30M 비용 시너지</b></span></div><div class="node">실질 배수 15배 → 약 12배<small>매수자 관점의 가격 근거</small></div></div>
+        <div class="point"><b>포인트</b> 같은 가격이 매도자에겐 15배, 매수자에겐 12배다. PE 매수자의 미국 중앙값이 12.0배(PwC)이므로, 시너지가 있는 전략적 매수자는 15배까지 낼 여력이 있었던 셈이다(업종 차이는 미반영). 맥쿼리 Exit에서도 매수 후보별 비용 시너지를 당사가 먼저 숫자로 제시해야 이 차이를 가격으로 받을 수 있다. 발표일 DuPont 주가는 2.3% 하락했다(보도 기준).</div>
+        <div class="src"><a href="https://www.manufacturingdive.com/news/dupont-acquire-nelipak-2b-all-cash-healthcare-packaging-deal/886431/">DuPont 보도자료 2026-12-21, 시너지 금액/보유 이력: Manufacturing Dive, 재원/주가: FinancialMarkets.com</a></div>
+      </div>
+    </div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-22 (화요일)</span></div>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">6</div><h2>오늘의 용어</h2><small>glossary.md 미수록 용어만, 예시 1줄 포함</small></div>
+    <div class="terms"><div class="term"><div class="k">시너지 반영 멀티플 <span>Synergy-adjusted (Post-synergy) Multiple</span></div><div class="d">인수가를 "대상 회사 EBITDA + 예상 비용 시너지"로 나눈 배수. 매수자가 자기 주주에게 "실제로는 이만큼 싸게 샀다"고 설명할 때 쓴다. 시너지가 계획대로 나야 성립하는 숫자다.</div><div class="ex">예: Nelipak: $1.625B ÷ (EBITDA $108M + 시너지 $30M) = 약 12배, 시너지 제외 시 15배</div></div><div class="term"><div class="k">비용 시너지 런레이트 <span>Run-rate Cost Synergies</span></div><div class="d">인수 후 통합이 끝나 절감 효과가 100% 나타났을 때의 연간 비용 절감액. 보통 2~3년에 걸쳐 실현되므로 첫해 절감액은 이보다 작고, 통합 비용도 따로 든다.</div><div class="ex">예: 런레이트 $30M, 1년 차 실현율 40% 가정이면 첫해 절감액은 $12M</div></div><div class="term"><div class="k">비특수관계 주주 과반 승인 <span>Majority-of-the-Minority (Unaffiliated Holders) Approval</span></div><div class="d">대주주나 경영진이 매수자 편에 선 거래에서, 이들을 뺀 나머지 주주의 과반 찬성을 따로 받도록 한 조건. 소수주주가 손해 보는 가격으로 끝나는 것을 막고 소송 위험을 줄인다.</div><div class="ex">예: Definitive: 전체 의결권 과반 + 비특수관계 주주 투표의 과반, 두 관문을 모두 통과해야 성사</div></div><div class="term"><div class="k">총 도달 가능 시장 <span>Total Addressable Market, TAM</span></div><div class="d">회사가 이론상 모두 차지한다고 가정할 때의 시장 규모. 인수로 새 제품군이 들어오면 TAM이 커졌다고 설명한다. 실제 점유 가능한 시장과는 다르므로 성장 근거로 쓸 땐 점유율 가정이 필요하다.</div><div class="ex">예: DuPont 헬스케어 TAM 약 23% 확대 → 약 $16B, 역산한 인수 전 규모는 약 $13B(계산치)</div></div><div class="term"><div class="k">생산중단 공시 <span>Disclosure of Production Suspension</span></div><div class="d">상장사가 주요 제품의 생산을 멈출 때 분야, 해당 매출과 비중, 사유, 재개 예정일을 알리는 공시. 행정처분뿐 아니라 설비 공사로 스스로 멈춰도 낸다.</div><div class="ex">예: 국제약품: 점안제 49일 중단, 대상 매출 267억 = 연결 매출의 15.2%</div></div></div>
+  </section>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">7</div><h2>제뉴원 시사점</h2></div>
+    <div class="insight"><div class="link">연결 항목<em>Exit / 설비투자 / 동결건조</em></div><ol><li>Nelipak은 매수자 시너지($30M)를 근거로 PE 중앙값 12배를 웃도는 15배에 팔렸다 → 맥쿼리 Exit 준비 자료에 전략적 매수 후보별 비용 시너지 추정표를 넣어 "시너지 반영 배수"로 협상할 근거를 만든다 (Exit).</li><li>국제약품은 무균 GMP 새 기준(12/29 시행) 공사로 49일을 멈춘다 → 당사 동결건조 라인의 PUPSIT와 작업원 개입 최소화 이행 상태를 확인하고, 증설 심의에 적격성 평가 기간의 생산 손실과 재고 확보 비용을 넣는다. 기준 대응이 늦은 업체의 외주 물량은 수주 기회 (동결건조 / 설비투자).</li></ol></div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-22 (화요일)</span></div>
+<div class="refband">여기부터 참조 (8 언급 기업, 9 기본 개념)</div>
+  <section class="co">
+    <div class="sh"><div class="n" style="background:#6b7280">8</div><h2>언급 기업</h2><small>참조</small></div>
+    <table class="cotab"><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup><tr><th>회사명</th><th>사업군</th><th>규모</th><th>출현 배경</th><th>당사 관계</th></tr><tr><th><div class="cn">DuPont</div><div class="cm">미국, NYSE, 소재</div></th><td>헬스케어/워터 기술과 산업 소재 기업. 의료용 무균 포장 소재 타이벡(Tyvek)을 만든다. 2023년 Spectrum Plastics도 인수.</td><td class="sz">2026년 3분기 매출 $1,868M<div class="szsrc">회사 3분기 실적발표, 2026-11-03</div></td><td>2 PE/Deal, 5 오늘의 딜: 인수자</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">Nelipak</div><div class="cm">미국, 비상장, 의료/제약 포장</div></th><td>의료기기와 약물전달 제품용 무균 차단 포장 제조. 1950년대 네덜란드에서 창업.</td><td class="sz">2026년 예상 매출 약 $550M<div class="szsrc">DuPont 발표치(공시 아님), 2026-12-21</div></td><td>2, 5: 매각 대상</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">Kohlberg</div><div class="cm">미국, 비상장, PE</div></th><td>중견 기업 바이아웃 운용사. Mubadala와 함께 CDMO인 PCI Pharma Services 지분을 인수한 이력이 있다.</td><td class="sz">10호 펀드 $4.3B<div class="szsrc">운용사 공식 사이트(AUM은 미확인)</div></td><td>2, 5: 매도자</td><td><span class="rel pe">PE/투자자</span></td></tr><tr><th><div class="cn">Advent</div><div class="cm">미국, 비상장, PE</div></th><td>글로벌 바이아웃 운용사. 헬스케어를 포함한 5대 섹터 투자. 무균 주사제 CDMO Simtra의 공동 투자자.</td><td class="sz">AUM $109B<div class="szsrc">운용사 공식 사이트, 2026-06-30</div></td><td>2: Definitive 인수자</td><td><span class="rel pe">PE/투자자</span></td></tr><tr><th><div class="cn">Definitive Healthcare</div><div class="cm">미국, NASDAQ, 헬스케어 데이터</div></th><td>병원, 의사, 청구 데이터를 제약/의료기기사 영업 조직에 구독형으로 제공.</td><td class="sz">2026년 1~9월 매출 $165.8M<div class="szsrc">SEC 10-Q, 2026-09-30</div></td><td>2: Take-private 대상</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">국제약품</div><div class="cm">한국, 코스피, 제약</div></th><td>점안제에 강한 중견 제약사. 안산공장에서 자사와 수탁 점안제를 생산하고 점안제동을 신축 중.</td><td class="sz">미조회<div class="szsrc">DART 코드 미등록 (dart_corpcodes.md)</div></td><td>1 국내: 무균 GMP 대응 생산 중단</td><td><span class="rel comp">경쟁/비교대상</span></td></tr><tr><th><div class="cn">대웅제약</div><div class="cm">한국, 코스피, 제약</div></th><td>전문의약품과 보툴리눔 톡신 나보타 제조. 미국은 에볼루스를 통해 판매.</td><td class="sz">미조회<div class="szsrc">DART 코드 미등록 (dart_corpcodes.md)</div></td><td>1 국내: 나보타 매출, 신공장</td><td><span class="rel cust">고객/잠재고객</span></td></tr><tr><th><div class="cn">아미코젠</div><div class="cm">한국, 코스닥, 바이오소재</div></th><td>효소 기술 기반 바이오소재 기업.</td><td class="sz">미조회<div class="szsrc">DART 코드 미등록 (dart_corpcodes.md)</div></td><td>1 국내: 80억 증자, 최대주주 변경</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">보령</div><div class="cm">한국, 코스피, 제약</div></th><td>항암제와 만성질환 전문의약품 제조. 2027년 1월 영업부문을 분사.</td><td class="sz">미조회<div class="szsrc">DART 코드 미등록 (dart_corpcodes.md)</div></td><td>1 국내: 영업 분사</td><td><span class="rel cust">고객/잠재고객</span></td></tr><tr><th><div class="cn">Apiject</div><div class="cm">미국, 비상장, 주사제 기술</div></th><td>BFS 방식 프리필드 주사 용기 기술 기업. 2019년 설립.</td><td class="sz">비공개<div class="szsrc">회사 공개 수치 없음</div></td><td>4 글로벌: YAIRPA 승인</td><td><span class="rel comp">경쟁/비교대상</span></td></tr><tr><th><div class="cn">Hikma</div><div class="cm">영국, LSE, 제네릭/주사제</div></th><td>미국 병원용 제네릭 주사제와 경구 제네릭을 만드는 다국적 제약사.</td><td class="sz">미조회<div class="szsrc">SEC 미등록(런던 상장), 회사 IR 미조회</div></td><td>4 글로벌: 스프라바토 제네릭</td><td><span class="rel comp">경쟁/비교대상</span></td></tr><tr><th><div class="cn">코스맥스엔비티</div><div class="cm">한국, 코스닥, 건기식 ODM</div></th><td>코스맥스그룹의 건강기능식품 위탁생산사. 연결 매출의 60% 이상이 해외.</td><td class="sz">미조회<div class="szsrc">DART 코드 미등록 (dart_corpcodes.md)</div></td><td>4 글로벌: 수출 실적</td><td><span class="rel comp">경쟁/비교대상</span></td></tr></table>
+    <div class="colegend"><span class="rel cust">고객/잠재고객</span><span class="rel comp">경쟁/비교대상</span><span class="rel pe">PE/투자자</span><span class="rel ref">참고</span>, 규모는 공시 원천(DART 사업/분기보고서 / SEC 10-K/10-Q / 회사 IR)에서만 수집. 원천 없으면 "비공개". 기사/증권사 수치 사용 안 함</div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-22 (화요일)</span></div>
+    <section class="long">
+    <div class="sh basic"><div class="n">9</div><h2>기본 개념</h2><small>금일 브리핑에 사용된 경영/금융 용어 · 선택</small></div>
+    <div class="basic-intro">A. 금일 용어 정리(정의, 주요 용례, 예시) → B. 심화(정의, 계산 예시 표, 동일 계열 개념 비교, 적용, 문제 - 정답은 버튼). 업계/기술 용어는 각 섹션 하단 각주.</div>
+    <h4 class="bh">A. 용어 정리 <small style="font-weight:500;color:var(--sub)">본문 용어 클릭 시 이동</small></h4>
+    <div class="bterms"><div class="bt" id="t-trade"><div class="k">트레이드 세일 <span>Trade Sale</span></div><div class="d">PE가 보유 회사를 같은 업종의 사업회사에 파는 것. 오늘 Kohlberg가 DuPont에 Nelipak을 매각.</div><div class="u">▸ PE Exit 경로 비교</div><div class="ex">예: 시너지 매수자 15배 vs PE 매수자 중앙값 12배</div></div><div class="bt" id="t-adjebitda"><div class="k">조정 EBITDA <span>Adjusted EBITDA</span></div><div class="d">소송, 구조조정 같은 일회성 항목을 빼고 다시 계산한 EBITDA. Nelipak 배수의 분모.</div><div class="u">▸ M&A 가격 산정, 대출 약정</div><div class="ex">예: EBITDA 90억 + 일회성 비용 10억 = 조정 100억</div></div><div class="bt" id="t-runrate"><div class="k">비용 시너지 런레이트 <span>Run-rate Cost Synergies</span></div><div class="d">통합이 끝나 절감 효과가 모두 나타났을 때의 연간 금액. DuPont는 약 $30M 제시.</div><div class="u">▸ 매수자의 가격 근거</div><div class="ex">예: 런레이트 30억, 첫해 40% 실현이면 12억</div></div><div class="bt" id="t-allcash"><div class="k">전액 현금 <span>All-cash</span></div><div class="d">인수 대금 전부를 현금으로 주는 방식. 매도자는 매수자 주가 위험을 지지 않는다. 오늘 DuPont, Advent 모두 해당.</div><div class="u">▸ 입찰 제안 비교</div><div class="ex">예: 현금 1,000억 vs 현금 600억 + 주식 400억</div></div><div class="bt" id="t-p2p"><div class="k">상장폐지 인수 <span>Take-private</span></div><div class="d">상장사 주식을 모두 사서 비상장으로 바꾸는 거래. 오늘 Advent와 Definitive.</div><div class="u">▸ 저평가 상장사 인수</div><div class="ex">예: 시총 1,000억, 프리미엄 27%면 1,270억 필요</div></div><div class="bt" id="t-premium"><div class="k">인수 프리미엄 <span>Takeover Premium</span></div><div class="d">직전 주가보다 더 얹어 주는 비율. Definitive는 제안 공개 전 종가 $0.90 대비 약 27%.</div><div class="u">▸ 상장사 인수가 평가</div><div class="ex">예: $1.15 ÷ $0.90 - 1 = 27.8%(보도자료 표기 약 27%)</div></div><div class="bt" id="t-rollover"><div class="k">롤오버 <span>Rollover</span></div><div class="d">기존 주주가 지분을 현금화하지 않고 새 인수 구조에 남기는 것. Definitive 창업자가 전량 롤오버.</div><div class="u">▸ PE 인수 시 경영진 유지</div><div class="ex">예: 지분 100억 중 30억 롤오버면 현금 70억 수령</div></div><div class="bt" id="t-special"><div class="k">특별위원회 <span>Special Committee</span></div><div class="d">이해관계 없는 사외이사로 꾸려 매각 협상을 맡기는 위원회. Definitive는 Rothschild를 자문사로 썼다.</div><div class="u">▸ 대주주나 경영진 참여 거래</div><div class="ex">예: 협상 결과 $1.02 → $1.15, 약 13% 인상</div></div><div class="bt" id="t-secondary"><div class="k">세컨더리 / PE 간 거래 <span>Secondary / Sponsor-to-sponsor</span></div><div class="d">PE가 보유 회사를 다른 PE에 파는 것. 국내 3분기 누적 21건, 미국은 건수의 약 52%.</div><div class="u">▸ PE Exit 경로 비교</div><div class="ex">예: A펀드가 1,000억에 산 회사를 B펀드에 2,000억에 매각</div></div><div class="bt" id="t-cv"><div class="k">컨티뉴에이션 펀드 <span>Continuation Fund</span></div><div class="d">같은 운용사가 새 펀드를 만들어 기존 펀드의 회사를 옮겨 담는 거래. 기존 투자자는 현금 회수와 재투자 중 선택.</div><div class="u">▸ 펀드 만기가 왔지만 더 보유하고 싶을 때</div><div class="ex">예: 지분가치 1,000억 중 LP 70%가 현금 선택 → 700억 신규 모집</div></div><div class="bt" id="t-recap"><div class="k">리캡 <span>Recapitalization</span></div><div class="d">회사 차입을 늘려 그 돈으로 배당해 투자금 일부를 먼저 회수하는 것. 국내에서 증가 중(이투데이).</div><div class="u">▸ 매각 전 중간 회수</div><div class="ex">예: EBITDA 100억, 차입 2배 → 4배면 200억 배당 가능</div></div><div class="bt" id="t-entry"><div class="k">진입 멀티플 중앙값 <span>Median Entry Price</span></div><div class="d">PE가 회사를 살 때 낸 EV/EBITDA의 중앙값. PwC 집계 2026년 미국 12.0배.</div><div class="u">▸ 현재 시장 가격 수준 판단</div><div class="ex">예: 10배, 12배, 15배 세 건이면 중앙값 12배</div></div><div class="bt" id="t-dist"><div class="k">분배금 <span>Distributions</span></div><div class="d">펀드가 매각이나 배당으로 번 돈을 투자자(LP)에게 돌려준 현금. 2026년 2분기 NAV의 3%.</div><div class="u">▸ LP의 회수 압력 판단</div><div class="ex">예: NAV 1,000억, 분기 분배 30억이면 3%</div></div><div class="bt" id="t-nav"><div class="k">순자산가치 <span>Net Asset Value, NAV</span></div><div class="d">펀드가 보유한 회사들의 평가액에서 부채를 뺀 값. 아직 현금화되지 않은 가치.</div><div class="u">▸ 펀드 성과, 세컨더리 가격</div><div class="ex">예: 보유 지분 1,200억 - 차입 200억 = NAV 1,000억</div></div><div class="bt" id="t-third"><div class="k">제3자배정 유상증자 <span>Third-party Allotment</span></div><div class="d">기존 주주가 아닌 특정인에게 새 주식을 파는 증자. 아미코젠 80억.</div><div class="u">▸ 신규 투자자 유치, 경영권 이전</div><div class="ex">예: 720만주 × 1,111원 = 약 80억</div></div><div class="bt" id="t-largest"><div class="k">최대주주 변경 <span>Change of Largest Shareholder</span></div><div class="d">특수관계인을 합친 지분율 1위가 바뀌는 것. 아미코젠은 10.78%로 변경.</div><div class="u">▸ 고객사 지배구조 점검</div><div class="ex">예: 1위 3.70%인 회사는 10%만 확보해도 교체</div></div><div class="bt" id="t-des"><div class="k">출자전환 <span>Debt-to-Equity Swap</span></div><div class="d">빌려준 돈을 갚는 대신 주식을 주는 것. 아미코젠 80억 중 20억.</div><div class="u">▸ 재무구조 개선</div><div class="ex">예: 대여금 20억 ÷ 1,111원 = 약 180만주</div></div><div class="bt" id="t-split"><div class="k">분사 / 회사 분할 <span>Spin-off / Split</span></div><div class="d">사업부를 떼어 별도 법인으로 만드는 것. 보령은 영업부문을 보령파마솔루션으로 분리.</div><div class="u">▸ 사업부별 매각이나 투자 유치 준비</div><div class="ex">예: 매출 1,000억 회사에서 300억 사업부를 신설 법인으로</div></div><div class="bt" id="t-absorb"><div class="k">흡수합병 <span>Absorption Merger</span></div><div class="d">한 회사가 다른 회사를 합치고 상대 법인은 없어지는 합병. 일동제약이 유노비아를 합병.</div><div class="u">▸ 자회사 정리, 관리비 절감</div><div class="ex">예: 관리비 50억 + 20억 → 통합 후 60억</div></div><div class="bt" id="t-halt"><div class="k">생산중단 공시 <span>Production Suspension Disclosure</span></div><div class="d">주요 제품 생산을 멈출 때 매출 비중과 재개일을 알리는 공시. 국제약품 점안제 49일.</div><div class="u">▸ 공급망 위험 점검</div><div class="ex">예: 연매출 267억 × 49/365 = 기간 환산 약 36억(계산치)</div></div><div class="bt" id="t-settle"><div class="k">특허 소송 합의 <span>Patent Settlement</span></div><div class="d">판결 전에 당사자가 조건을 정해 소송을 끝내는 것. 제네릭 출시일을 정하는 경우가 많다. 오늘 J&J와 Hikma.</div><div class="u">▸ 제네릭 출시 일정 예측</div><div class="ex">예: 특허 만료 2년 전 출시를 허용하는 합의</div></div></div>
+    <h4 class="bh">B. 심화</h4>
+<div class="concept">
+      <div class="ch"><div><b>시너지 반영 멀티플<span>Synergy-adjusted Multiple</span></b><div class="quote">"about 15x Nelipak's 2026 forecast adjusted EBITDA, or about 12x including expected run-rate cost synergies (요지)" <em>- DuPont 보도자료, 2026-12-21</em></div></div><span class="time">약 15분</span></div>
+      <div class="cb">
+        <div class="col"><h5>① 정의</h5><p>인수가를 대상 회사 EBITDA에 예상 비용 시너지를 더한 값으로 나눈 배수. 헤드라인 배수가 "얼마에 팔렸나"라면, 이 배수는 "매수자에게 얼마짜리인가"를 보여준다.</p><h5>계산식</h5><div class="formula">시너지 반영 배수 = EV ÷ (EBITDA + 비용 시너지)</div><h5>오늘 수치로</h5><div class="calc">$1,625M ÷ ($108.3M + $30M) = 약 11.7배(발표 약 12배). 시너지를 빼면 15배 (EBITDA는 계산치)</div></div>
+        <div class="col"><h5>③ 많이 쓰는 곳, 당사 적용</h5><ul class="uses"><li>Exit: 매수 후보별 시너지를 추정해 후보마다 낼 수 있는 가격 상한을 계산</li><li>M&A: 볼트온 검토 시 당사가 시너지 몫을 매도자에게 얼마나 넘기는지 확인</li><li>투자 심의: 시너지 실현율 50%일 때도 감당할 배수인지 점검</li><li>비교 딜 DB: 헤드라인 배수와 시너지 반영 배수를 다른 열에 기록</li></ul></div>
+        <div class="example"><h5>①-1 계산 예시: Nelipak 발표 수치로 매수자/매도자의 시너지 배분을 역산하고, 당사(가정)에 적용</h5><div class="exnote">①~③은 발표 수치와 역산치, 12.0배는 PwC 미국 바이아웃 중앙값. ④ 이후는 "PE가 샀다면 12.0배를 냈을 것"이라는 가정이 들어간 단순화 모델(통합비용, 세금, 할인 제외). 당사 수치는 전부 가정.</div>
+          <table><tr><th>단계</th><th>입력값(가정)</th><th>계산</th><th>결과</th><th>설명</th></tr><tr><td class="st">① EBITDA 역산</td><td>가격 $1,625M, 배수 15배</td><td class="f">1,625 ÷ 15</td><td class="r">$108.3M</td><td>발표 배수가 "약 15배"라 오차 있음</td></tr><tr><td class="st">② 시너지 반영 배수</td><td>비용 시너지 $30M</td><td class="f">1,625 ÷ (108.3 + 30)</td><td class="r">11.75배</td><td>발표치 "약 12배"와 일치</td></tr><tr><td class="st">③ PE 매수자 가격</td><td>12.0배</td><td class="f">108.3 × 12.0</td><td class="r">$1,300M</td><td>시너지가 없는 매수자의 가정 가격</td></tr><tr><td class="st">④ 추가 지불액</td><td>③과 실제 가격</td><td class="f">1,625 - 1,300</td><td class="r">$325M</td><td>시너지 매수자가 더 낸 금액</td></tr><tr><td class="st">⑤ 시너지 가치</td><td>$30M × 12.0배</td><td class="f">30 × 12.0</td><td class="r">$360M</td><td>절감액을 같은 배수로 환산</td></tr><tr><td class="st">⑥ 매도자 몫</td><td>④ ÷ ⑤</td><td class="f">325 ÷ 360</td><td class="r">90.3%</td><td>시너지 가치 대부분이 매도자에게 넘어간 셈</td></tr><tr><td class="st">⑦ 당사: PE 매수자</td><td>EBITDA 600억, 12배</td><td class="f">600 × 12</td><td class="r">EV 7,200억</td><td>기준 가격</td></tr><tr><td class="st">⑧ 당사: SI 매수자</td><td>시너지 100억, 매도자 몫 50%</td><td class="f">7,200 + 100 × 12 × 50%</td><td class="r">EV 7,800억</td><td>헤드라인 13.0배, 시너지 반영 11.1배</td></tr><tr class="total"><td class="st">⑨ 지분가치</td><td>순차입금 2,000억</td><td class="f">7,800 - 2,000 vs 7,200 - 2,000</td><td class="r">5,800억 vs 5,200억</td><td>시너지 협상으로 회수액 600억 차이</td></tr></table><div class="inputs"><b>당사에 적용할 때 바꿔 넣을 입력값</b><ul><li>당사 정상화 조정 EBITDA와 순차입금(실사 기준)</li><li>매수 후보별 비용 시너지: 원료 공동구매, 라인 이관, 관리비 중복 제거</li><li>매도자 몫(%): 입찰 경쟁이 셀수록 올라감. 비교 딜로 범위 설정</li></ul></div></div>
+        <div class="fam"><h5>② 개념 맵: 인수 가격을 읽는 배수들</h5>
+          <table><tr><th>지표</th><th>공식</th><th>언제 쓰나</th><th>한계</th></tr><tr><th>헤드라인 멀티플</th><td class="f">EV ÷ EBITDA</td><td>비교 딜과 가격 비교</td><td class="lim">매수자별 시너지 차이를 못 봄</td></tr><tr><th>시너지 반영 멀티플</th><td class="f">EV ÷ (EBITDA + 시너지)</td><td>매수자의 지불 여력 판단</td><td class="lim">시너지가 안 나면 의미 없음</td></tr><tr><th>통합비용 포함 배수</th><td class="f">(EV + 통합비용) ÷ (EBITDA + 시너지)</td><td>총 투자 관점의 심의</td><td class="lim">통합비용 추정이 어려움</td></tr><tr><th>EV/Sales</th><td class="f">EV ÷ 매출</td><td>이익이 작거나 적자인 회사</td><td class="lim">수익성 차이 무시</td></tr><tr><th>EV/EBIT</th><td class="f">EV ÷ 영업이익</td><td>설비가 많은 회사 비교</td><td class="lim">감가상각 정책에 좌우</td></tr></table></div>
+        <div class="quiz"><h5>④ 개념 확인 (기초 → 응용 → 당사 적용), 풀어본 뒤 정답 확인</h5><div class="q"><b>Q1.</b> Nelipak의 비용 시너지가 $30M이 아니라 $50M이라면 시너지 반영 배수는? (EBITDA $108.3M)<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">1,625 ÷ (108.3 + 50) = <b>약 10.3배</b>. 시너지가 커질수록 같은 가격도 매수자에게 싸진다.</div></details></div><div class="q"><b>Q2.</b> 시너지가 계획의 절반($15M)만 실현되면 배수는? 발표치 12배와 비교하면?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">1,625 ÷ (108.3 + 15) = <b>약 13.2배</b>. 약 1.2배 더 비싸게 산 결과가 된다. PwC 조사에서 시너지를 매우 확신한 인수자가 30%뿐인 이유를 생각해 볼 것.</div></details></div><div class="q"><b>Q3.</b> 당사(가정: EBITDA 600억, PE 가격 12배, 시너지 100억)에서 매도자 몫을 50%에서 80%로 올리면 EV와 헤드라인 배수는?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">7,200 + 100 × 12 × 80% = <b>8,160억, 13.6배</b>. 시너지 반영 배수는 8,160 ÷ 700 = 약 11.7배로 매수자에게는 여전히 PE 가격 12배보다 낮다.</div></details></div></div><div class="quiz q2"><h5>⑤ 실무 적용 (당사 업무 상황에서 이 개념을 쓰는 법), 모범답안 + 체크포인트</h5><div class="q"><b>P1.</b> [M&A, 가정] 당사가 소형 주사제 CDMO(EBITDA 50억)를 검토 중이고 매도자는 600억(12배)을 요구한다. 예상 비용 시너지는 연 15억, 통합비용은 일회성 20억, 당사의 내부 한도는 10배다. 살 수 있나?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">(600 + 20) ÷ (50 + 15) = <b>약 9.5배</b>로 한도 안이다. 10배 한도의 최대 가격은 65 × 10 - 20 = 630억이라 여유는 30억뿐이다. <br><b>실무 체크포인트</b> ① 시너지 15억을 항목별로 담당 부서가 확인 ② 실현율 50%면 620 ÷ 57.5 = 약 10.8배로 한도 초과 ③ 여유분은 가격 인상보다 실적 연동 대가로 제시</div></details></div><div class="q"><b>P2.</b> [Exit 준비, 가정] 맥쿼리가 매수 후보로 해외 CDMO, 국내 제약사, PE를 본다. 당사 전략기획팀은 어떤 자료를 준비해야 하나?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">후보별로 "겹치는 비용"이 다르므로 <b>후보 유형별 시너지 추정표</b>를 만든다. 해외 CDMO는 원료 구매와 영업망, 국내 제약사는 자체 라인 폐쇄와 이관, PE는 원칙적으로 0(포트폴리오에 CDMO가 있으면 예외). <br><b>실무 체크포인트</b> ① 금액, 실현 시점, 통합비용을 한 줄에 ② 근거 데이터는 실사에서 검증될 수준으로 ③ 경쟁사에 원가 정보가 넘어가지 않게 단계별 공개</div></details></div><div class="q"><b>P3.</b> [고객사 협상, 가정] 고객사가 대형사에 인수된 뒤 구매 시너지를 이유로 연 100억 수탁 계약의 단가를 5% 낮춰 달라고 한다. 당사 원가는 80억이다. 어떻게 대응하나?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">매출은 5억 줄지만 이익은 20억에서 15억으로 <b>25% 감소</b>한다. 같은 이익을 지키려면 물량이 약 1/3 늘어야 한다(변동비만 있다고 단순화, 단위당 이익 15 → 20 필요). <br><b>실무 체크포인트</b> ① 단가 인하는 물량 증가, 계약 기간 연장과 교환 ② 최소 구매량 조항 요구 ③ 인수 발표 시점에 계약의 지배권 변경 조항부터 확인</div></details></div></div>
+      </div></div>  </section>
+  <details class="glossary-add"><summary>■ 오늘 추가된 용어 (glossary.md 누적 형식, 생성 작업이 자동 반영)</summary>
+<pre>### 2026-12-22
+| 용어 | 풀이 | 당사 관점 |
+|---|---|---|
+| 시너지 반영 멀티플(Synergy-adjusted (Post-synergy) Multiple) | 인수가를 "대상 회사 EBITDA + 예상 비용 시너지"로 나눈 배수. 매수자가 자기 주주에게 "실제로는 이만큼 싸게 샀다"고 설명할 때 쓴다. 시너지가 계획대로 나야 성립하는 숫자다. | Exit 시 매수자별로 이 배수를 미리 계산하면 매수자가 낼 수 있는 가격 상한이 보인다. 헤드라인 배수와 구분해 비교 딜 DB에 기록 |
+| 비용 시너지 런레이트(Run-rate Cost Synergies) | 인수 후 통합이 끝나 절감 효과가 100% 나타났을 때의 연간 비용 절감액. 보통 2~3년에 걸쳐 실현되므로 첫해 절감액은 이보다 작고, 통합 비용도 따로 든다. | 매수 후보가 당사를 인수할 때 원료 구매 통합, 라인 이관, 관리비 절감으로 줄일 수 있는 금액을 당사가 먼저 추정해 IM 근거로 준비 |
+| 비특수관계 주주 과반 승인(Majority-of-the-Minority (Unaffiliated Holders) Approval) | 대주주나 경영진이 매수자 편에 선 거래에서, 이들을 뺀 나머지 주주의 과반 찬성을 따로 받도록 한 조건. 소수주주가 손해 보는 가격으로 끝나는 것을 막고 소송 위험을 줄인다. | 상장 후 맥쿼리나 경영진이 지분을 남기고 매각하면 요구될 수 있는 절차. 일정과 가격 협상력에 영향 |
+| 총 도달 가능 시장(Total Addressable Market, TAM) | 회사가 이론상 모두 차지한다고 가정할 때의 시장 규모. 인수로 새 제품군이 들어오면 TAM이 커졌다고 설명한다. 실제 점유 가능한 시장과는 다르므로 성장 근거로 쓸 땐 점유율 가정이 필요하다. | Exit 자료에서 동결건조 주사제 CDMO의 TAM과 당사 점유율을 함께 제시해야 성장 여력이 설명됨 |
+| 생산중단 공시(Disclosure of Production Suspension) | 상장사가 주요 제품의 생산을 멈출 때 분야, 해당 매출과 비중, 사유, 재개 예정일을 알리는 공시. 행정처분뿐 아니라 설비 공사로 스스로 멈춰도 낸다. | 당사가 상장하면 라인 개보수도 공시 대상이 될 수 있음. 고객사에는 공시 전에 재고와 대체 공급 계획을 먼저 통지 |
+</pre></details>
+  <div class="ft">※ 요약/링크만 제공, 원문 복사 없음. <b>계산치</b>=기사 수치로 작성자가 산출, <b>추정/보도 기준</b>=미확인. 더벨/인베스트조선/마켓인사이트/링크드인은 사용자 수동 입력분만 반영. 별지(주간 글로벌 트렌드)는 월요일에만 포함.</div>
+</div>
+<div class="fab ret" id="retbtn" onclick="goBack()">↩ 원문으로</div><div class="fab top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ 맨 위</div>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest('a.kw');if(!a)return;sessionStorage.setItem('retY',String(window.scrollY));document.getElementById('retbtn').style.display='block';});
+function goBack(){var y=sessionStorage.getItem('retY');if(y!==null){history.replaceState(null,'',location.pathname);window.scrollTo({top:parseInt(y,10),behavior:'smooth'});}document.getElementById('retbtn').style.display='none';}
+</script>
+</body></html>
