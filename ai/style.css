@@ -199,3 +199,13 @@ section .item .tag.tl-copilot{background:var(--t-copilot);color:#fff;font-weight
 .anytool{font-size:8pt;color:var(--sub);font-weight:500;margin-left:4px;white-space:nowrap}
 .hl-main .tool{font-size:11px}
 @media print{ .tool,.tag[class*="tl-"],.item[class*="tl-"]{-webkit-print-color-adjust:exact;print-color-adjust:exact} }
+
+/* 업무용 세팅 시리즈: 7번 섹션 색(리서치) */
+:root{ --c7:#0e7490; --c7s:#e0f4f8; }
+.s7 .n{background:var(--c7)}
+.s7 .tag{background:var(--c7s);color:var(--c7)}
+.hl.s7 .act{background:var(--c7)}
+section.s7 .sh h2{color:var(--c7)}
+.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:4px 0}
+.tblwrap .tbl.wide{min-width:620px;margin:0}
+.series-h{font-size:9pt;color:var(--sub);margin:2px 0 6px}

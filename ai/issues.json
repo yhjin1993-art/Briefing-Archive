@@ -23,7 +23,9 @@
       "커넥터 파일 전송",
       "Agent Mode in Excel"
     ],
-    "next": "화: pptx 스킬로 시나리오 모델을 경영회의 장표 3장으로"
+    "next": "화: pptx 스킬로 시나리오 모델을 경영회의 장표 3장으로",
+    "series": 1,
+    "path": "d/2026-12-21/"
   },
   {
     "date": "2026-12-22",
@@ -43,6 +45,35 @@
       "피라미드 구조",
       "Space"
     ],
-    "next": "수: 커넥터와 예약 작업으로 메일·일정에서 매일 아침 할 일 목록"
+    "next": "수: 커넥터와 예약 작업으로 메일·일정에서 매일 아침 할 일 목록",
+    "series": 1,
+    "path": "d/2026-12-22-s1/"
+  },
+  {
+    "series": 2,
+    "date": "2026-12-22",
+    "no": 1,
+    "weekday": "화",
+    "title": "업무용 프로젝트 세팅과 시장 리서치 전체 그림",
+    "feature": "Claude 프로젝트(지침·기준 자료) + 웹 검색·리서치 켜기",
+    "research": "국내 의약품 내수와 수출 중 어디로 크나: 지표 쪼개기, 출처 지도, 첫 리서치 프롬프트, 두 출처 대조",
+    "prompts": [
+      "성공 기준과 출처 대조(Research and information gathering)",
+      "목표·맥락·출처·기대(Learn about Copilot prompts)",
+      "새 동료 테스트로 지침 다듬기(Be clear and direct)"
+    ],
+    "skill": "기본 스킬 켜기(Create and edit files)",
+    "connector": "커넥터 연결과 예약 작업(Scheduled) 자리 잡기",
+    "terms": [
+      "프로젝트",
+      "기준 자료",
+      "리서치",
+      "Deep research · Researcher",
+      "스킬",
+      "커넥터",
+      "예약 작업"
+    ],
+    "next": "내수·수출 지표 읽기: 통계를 엑셀로 받아 AI에 읽히기, HS 코드로 의약품 찾기",
+    "path": "d/2026-12-22/"
   }
 ]
