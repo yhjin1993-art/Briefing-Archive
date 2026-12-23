@@ -1,79 +1,103 @@
 [
-  {
-    "date": "2026-12-21",
-    "no": 1,
-    "weekday": "월",
-    "title": "Claude Sheets로 기획 트래커와 시나리오 모델 만들기",
-    "feature": "Claude Sheets",
-    "prompts": [
-      "여러 자료를 말머리로 나눠 분석시키기(Long context prompting)",
-      "경쟁 가설 기반 구조화 리서치(Research and information gathering)"
-    ],
-    "skill": "xlsx",
-    "connector": "커넥터 파일 전송(Transfer files with connectors)",
-    "terms": [
-      "Claude Sheets",
-      "connected sheets",
-      "피벗 테이블",
-      "dynamic sheets",
-      "인용 먼저(ground in quotes)",
-      "자기 교정",
-      "xlsx 스킬",
-      "입력 셀",
-      "커넥터 파일 전송",
-      "Agent Mode in Excel"
-    ],
-    "next": "화: pptx 스킬로 시나리오 모델을 경영회의 장표 3장으로",
-    "series": 1,
-    "path": "d/2026-12-21/"
-  },
-  {
-    "date": "2026-12-22",
-    "no": 2,
-    "weekday": "화",
-    "title": "pptx 스킬로 시나리오 모델을 경영회의 장표 3장으로",
-    "feature": "파일 만들기(Create and edit files) + pptx 스킬",
-    "prompts": [
-      "장표는 디자인 요소까지 요청(Document creation)",
-      "금지 대신 이유와 할 일(Add context, Control the format)"
-    ],
-    "skill": "pptx",
-    "connector": "예약 작업으로 매주 리서치 메모",
-    "terms": [
-      "pptx 스킬",
-      "시각 점검",
-      "피라미드 구조",
-      "Space"
-    ],
-    "next": "수: 커넥터와 예약 작업으로 메일·일정에서 매일 아침 할 일 목록",
-    "series": 1,
-    "path": "d/2026-12-22-s1/"
-  },
-  {
-    "series": 2,
-    "date": "2026-12-22",
-    "no": 1,
-    "weekday": "화",
-    "title": "업무용 프로젝트 세팅과 시장 리서치 전체 그림",
-    "feature": "Claude 프로젝트(지침·기준 자료) + 웹 검색·리서치 켜기",
-    "research": "국내 의약품 내수와 수출 중 어디로 크나: 지표 쪼개기, 출처 지도, 첫 리서치 프롬프트, 두 출처 대조",
-    "prompts": [
-      "성공 기준과 출처 대조(Research and information gathering)",
-      "목표·맥락·출처·기대(Learn about Copilot prompts)",
-      "새 동료 테스트로 지침 다듬기(Be clear and direct)"
-    ],
-    "skill": "기본 스킬 켜기(Create and edit files)",
-    "connector": "커넥터 연결과 예약 작업(Scheduled) 자리 잡기",
-    "terms": [
-      "프로젝트",
-      "기준 자료",
-      "리서치",
-      "Deep research · Researcher",
-      "스킬",
-      "커넥터",
-      "예약 작업"
-    ],
-    "next": "내수·수출 지표 읽기: 통계를 엑셀로 받아 AI에 읽히기, HS 코드로 의약품 찾기",
-    "path": "d/2026-12-22/"
-  }
+ {
+  "date": "2026-12-21",
+  "no": 1,
+  "weekday": "월",
+  "title": "Claude Sheets로 기획 트래커와 시나리오 모델 만들기",
+  "feature": "Claude Sheets",
+  "prompts": [
+   "여러 자료를 말머리로 나눠 분석시키기(Long context prompting)",
+   "경쟁 가설 기반 구조화 리서치(Research and information gathering)"
+  ],
+  "skill": "xlsx",
+  "connector": "커넥터 파일 전송(Transfer files with connectors)",
+  "terms": [
+   "Claude Sheets",
+   "connected sheets",
+   "피벗 테이블",
+   "dynamic sheets",
+   "인용 먼저(ground in quotes)",
+   "자기 교정",
+   "xlsx 스킬",
+   "입력 셀",
+   "커넥터 파일 전송",
+   "Agent Mode in Excel"
+  ],
+  "next": "화: pptx 스킬로 시나리오 모델을 경영회의 장표 3장으로",
+  "series": 1,
+  "path": "d/2026-12-21/"
+ },
+ {
+  "date": "2026-12-22",
+  "no": 2,
+  "weekday": "화",
+  "title": "pptx 스킬로 시나리오 모델을 경영회의 장표 3장으로",
+  "feature": "파일 만들기(Create and edit files) + pptx 스킬",
+  "prompts": [
+   "장표는 디자인 요소까지 요청(Document creation)",
+   "금지 대신 이유와 할 일(Add context, Control the format)"
+  ],
+  "skill": "pptx",
+  "connector": "예약 작업으로 매주 리서치 메모",
+  "terms": [
+   "pptx 스킬",
+   "시각 점검",
+   "피라미드 구조",
+   "Space"
+  ],
+  "next": "수: 커넥터와 예약 작업으로 메일·일정에서 매일 아침 할 일 목록",
+  "series": 1,
+  "path": "d/2026-12-22-s1/"
+ },
+ {
+  "series": 2,
+  "date": "2026-12-22",
+  "no": 1,
+  "weekday": "화",
+  "title": "업무용 프로젝트 세팅과 시장 리서치 전체 그림",
+  "feature": "Claude 프로젝트(지침·기준 자료) + 웹 검색·리서치 켜기",
+  "research": "국내 의약품 내수와 수출 중 어디로 크나: 지표 쪼개기, 출처 지도, 첫 리서치 프롬프트, 두 출처 대조",
+  "prompts": [
+   "성공 기준과 출처 대조(Research and information gathering)",
+   "목표·맥락·출처·기대(Learn about Copilot prompts)",
+   "새 동료 테스트로 지침 다듬기(Be clear and direct)"
+  ],
+  "skill": "기본 스킬 켜기(Create and edit files)",
+  "connector": "커넥터 연결과 예약 작업(Scheduled) 자리 잡기",
+  "terms": [
+   "프로젝트",
+   "기준 자료",
+   "리서치",
+   "Deep research · Researcher",
+   "스킬",
+   "커넥터",
+   "예약 작업"
+  ],
+  "next": "내수·수출 지표 읽기: 통계를 엑셀로 받아 AI에 읽히기, HS 코드로 의약품 찾기",
+  "path": "d/2026-12-22/"
+ },
+ {
+  "series": 2,
+  "date": "2026-12-23",
+  "no": 2,
+  "weekday": "수",
+  "title": "통계 엑셀을 AI에 읽히고 HS 번호로 의약품 수출 찾기",
+  "feature": "파일 올려 분석하기(Create and edit files) + Copilot Analyst",
+  "research": "어떤 의약품이 어느 나라로 더 팔리나: HS 번호(3002·3003·3004·2941), K-stat 엑셀 받기, 바이오헬스 범위 차이 검증",
+  "prompts": [
+   "원하는 표를 예시로 보여주기(Use examples effectively)",
+   "길이와 모양을 숫자로(OpenAI Best practices)",
+   "초안·검토·고치기 나누기(Chain complex prompts)"
+  ],
+  "skill": "엑셀 스킬로 원자료와 요약을 한 파일에",
+  "connector": "예약 작업으로 새 수출 발표만 매주 받기",
+  "terms": [
+   "파일 기능",
+   "Analyst",
+   "예약 작업",
+   "dot"
+  ],
+  "next": "제형별 시장: 생산실적의 제형 구분과 허가 정보의 제조원·위탁제조 표시로 위탁생산 흐름 읽기",
+  "path": "d/2026-12-23/"
+ }
 ]

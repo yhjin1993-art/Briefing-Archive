@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 교육 데일리 업무용 세팅 2회차 · 통계 엑셀을 AI에 읽히고 HS 번호로 의약품 수출 찾기</title>
+<link rel="stylesheet" href="../../style.css?v=202612231210">
+</head>
+<body>
+<nav class="ainav"><a class="home" href="../../">AI 교육 데일리</a><a class="on" href="../../">오늘</a><a href="../../archive.html">지난 회차</a><span class="sp"></span><a class="td" href="../../../">Daily Briefing</a></nav>
+<div class="page">
+
+<div class="hd">
+  <div><h1>AI 교육 데일리</h1><div class="sub"><b>통계 엑셀을 AI에 읽히고 HS 번호로 의약품 수출 찾기</b></div></div>
+  <div class="date"><b>2026-12-23</b><span>수요일 · 업무용 세팅 2회차</span></div>
+</div>
+
+<div class="legend"><span class="lg">도구 색</span><span class="tool tl-claude">Claude</span><span class="tool tl-code">Claude Code</span><span class="tool tl-chatgpt">ChatGPT</span><span class="tool tl-copilot">Copilot</span></div>
+
+<div class="headlines"><div class="hl-title">오늘 한눈에</div>
+<div class="hl s1"><div class="hl-main"><b>받은 통계 엑셀을 그대로 올려 읽히기</b><span class="act">세팅·기능</span><span class="tool tl-claude">Claude</span><span class="tool tl-copilot">Copilot</span></div><div class="hl-cond">15분 · 전 요금제</div><div class="hl-mean">AI가 직접 못 여는 통계 조회 화면은 사람이 엑셀로 받아 올리는 것이 가장 정확합니다</div></div>
+<div class="hl s7"><div class="hl-main"><b>HS 번호로 의약품 수출 흐름 찾기</b><span class="act">리서치</span><span class="anytool">어느 도구에서나</span></div><div class="hl-cond">20분 · 무료 통계</div><div class="hl-mean">3004는 완제, 3002는 백신·항체 같은 바이오. 번호로 받아야 품목·나라별 흐름이 보입니다</div></div>
+<div class="hl s3"><div class="hl-main"><b>새 수출 발표만 매주 골라 받기</b><span class="act">스킬·커넥터</span><span class="tool tl-claude">Claude</span></div><div class="hl-cond">10분 · 예약 작업은 Pro 이상</div><div class="hl-mean">월간·분기 발표를 놓치지 않게, 새로 나온 숫자만 표로 받는 예약 작업을 겁니다</div></div>
+</div>
+
+<!-- 1 세팅·기능 -->
+<section class="s1">
+<div class="sh"><div class="n">1</div><h2>세팅·기능 매뉴얼</h2><small><span class="tool tl-claude">Claude</span>받은 통계 파일을 올려 분석시키기</small></div>
+
+<div class="item"><div class="tag">왜</div><div>
+<div class="t">통계 조회 화면은 AI가 직접 못 연다</div>
+<div class="ba">
+<div><h4>웹 검색만 시킬 때</h4>기사에 인용된 합계 숫자만 모아 옵니다. 품목·나라별 칸은 비어 있습니다.</div>
+<div class="a"><h4>엑셀을 올릴 때</h4>내가 고른 조건의 원자료를 그대로 계산합니다. 숫자가 원문과 같습니다.</div>
+</div>
+<ul>
+<li>K-stat, 관세청 통계는 조건을 골라야 숫자가 나오는 화면입니다</li>
+<li>그래서 지난 회차 출처 지도의 (나) 유형은 "받아서 올리기"가 정답</li>
+</ul>
+<div class="src"><a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude">Upload files to Claude</a></div>
+</div></div>
+
+<div class="item"><div class="tag">1단계</div><div>
+<div class="t"><span class="step">1</span>설정에서 파일 기능부터 켠다</div>
+<ul>
+<li>Settings(설정) → Capabilities(기능) → <span class="num">Create and edit files</span>(파일 만들고 고치기)</li>
+<li>엑셀 파일은 이 <span class="kw">파일 기능</span><sup class="fn">1</sup>이 켜져 있어야 올라갑니다</li>
+<li>예전 화면에서는 Code execution and file creation이라는 이름입니다<br><span class="arr">→</span> Team은 기본 켜짐, Enterprise는 관리자 설정을 확인하세요</li>
+</ul>
+<div class="screen"><div class="bar">Settings · Capabilities</div>
+<div class="row"><span>Create and edit files<small>파일을 읽고 계산하고 만들기</small></span><span class="btn hit">켜기</span></div>
+<div class="row"><span>Web search<small>웹에서 찾아보기</small></span><span class="btn">켜짐</span></div>
+</div>
+<div class="cap">재현 화면 · <a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude">실제 안내 보기</a></div>
+</div></div>
+
+<div class="item"><div class="tag">2단계</div><div>
+<div class="t"><span class="step">2</span>채팅 + 메뉴로 엑셀을 올린다</div>
+<ul>
+<li>지난 회차에 만든 "시장 리서치" 프로젝트 안에서 새 채팅</li>
+<li>채팅창 왼쪽 아래 + → <span class="num">Add files or photos</span>(파일이나 사진 추가). 끌어다 놓아도 됩니다</li>
+<li>한 채팅에 20개까지. 계산할 파일은 30MB 이하로<br><span class="arr">→</span> 파일이 크면 기간을 나눠 두 번 받으세요</li>
+</ul>
+<div class="screen"><div class="bar">채팅 · + 메뉴</div>
+<div class="row"><span>Add files or photos<small>내 컴퓨터에서 파일 고르기</small></span><span class="btn hit">선택</span></div>
+<div class="row"><span>의약품 수출 2021~2025<small>K-stat에서 받은 엑셀</small></span><span class="btn">올림</span></div>
+</div>
+<div class="cap">재현 화면 · <a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude">실제 안내 보기</a></div>
+<div class="note">회사 내부 자료는 회사가 허용한 도구와 요금제에서만 올리세요. 오늘 쓰는 공개 통계는 걱정 없습니다.</div>
+</div></div>
+
+<div class="item"><div class="tag">3단계</div><div>
+<div class="t"><span class="step">3</span>첫 마디는 "무엇이 들었는지 말해"</div>
+<ul>
+<li>바로 분석시키면 머리글이나 단위를 잘못 읽을 수 있습니다</li>
+<li>첫 답에서 시트, 열, 단위, 기간이 맞는지 눈으로 확인</li>
+</ul>
+<div class="prompt"><button class="copy">복사</button>올린 파일을 분석하기 전에 먼저 무엇이 들어 있는지 설명해줘.
+1. 시트 이름과 시트마다 담긴 내용
+2. 열 이름과 각 열의 단위(달러, 원, 킬로그램)
+3. 들어 있는 기간과 품목 번호
+4. 빈칸이나 합계 줄처럼 계산할 때 조심할 부분
+아직 계산은 하지 말고 설명만 해줘.</div>
+<div class="src">어느 도구에서나 쓸 수 있습니다</div>
+</div></div>
+
+<div class="item tl-copilot"><div class="tag">4단계</div><div>
+<div class="t"><span class="tool tl-copilot">Copilot</span>회사가 Copilot만 허용하면 Analyst로</div>
+<ul>
+<li>microsoft365.com에 회사 계정으로 → Agents(에이전트) → <span class="num">Analyst</span></li>
+<li><span class="kw">Analyst</span><sup class="fn">2</sup> 시작 화면 + → Attach content(자료 첨부)로 엑셀 올리기</li>
+<li>Analyst가 안 보이면 관리자가 켜지 않은 것입니다<br><span class="arr">→</span> 3단계 프롬프트를 그대로 붙여 넣으면 됩니다</li>
+</ul>
+<div class="src"><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-analyst-in-microsoft-365-copilot">Get started with Analyst in Microsoft Copilot</a></div>
+</div></div>
+
+<div class="item"><div class="tag">막힐 때</div><div>
+<div class="t">막히면 이 표부터 보세요</div>
+<table class="tbl">
+<tr><th style="width:38%">증상</th><th>원인과 해결</th></tr>
+<tr><td>엑셀이 안 올라감</td><td>1단계 Create and edit files를 켜지 않음</td></tr>
+<tr><td>숫자를 엉뚱하게 읽음</td><td>머리글이 두세 줄. "3번째 줄부터 데이터"라고 말해 주기</td></tr>
+<tr><td>합계가 두 배로 나옴</td><td>파일 안의 합계 줄까지 더함. "합계 줄은 빼고 계산"</td></tr>
+<tr><td>한 시트에 표가 여러 개</td><td>한 시트에 표 하나로 받거나, 어느 표를 볼지 지정</td></tr>
+<tr><td>파일이 너무 큼</td><td>기간을 나눠 받기. 필요 없는 열은 빼고 받기</td></tr>
+</table>
+<div class="src"><a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude">Create and edit files with Claude</a></div>
+</div></div>
+
+<ol class="footnotes">
+<li><b>파일 기능</b> Claude가 뒤에서 계산 도구를 돌려 표를 읽고 새 파일을 만드는 기능. 그 과정을 독자가 볼 필요는 없습니다</li>
+<li><b>Analyst</b> Copilot에서 올린 표를 계산하고 추세를 찾아 주는 분석 담당 기능</li>
+</ol>
+</section>
+
+<!-- 2 리서치 -->
+<section class="s7">
+<div class="sh"><div class="n">2</div><h2>리서치</h2><small>오늘의 질문: 어떤 의약품이 어느 나라로 더 팔리고 있나</small></div>
+
+<div class="item"><div class="tag">질문</div><div>
+<div class="t">"수출 잘되나?"를 숫자 3개로 쪼갠다</div>
+<ul>
+<li>HS 번호별 연간 수출액(완제, 바이오, 원료 따로)</li>
+<li>번호마다 수출 상위 5개 나라와 그 비중</li>
+<li>범위: 2021~2025년 연간 + 올해 1~11월, 달러 기준<br><span class="arr">→</span> 나라별로 늘어난 제품이 위탁생산 수요의 단서가 됩니다</li>
+</ul>
+</div></div>
+
+<div class="item"><div class="tag">출처 지도</div><div>
+<div class="t">의약품은 HS 번호 4개부터 본다</div>
+<ul>
+<li><b>HS 코드</b>는 수출입 통계에서 품목을 찾는 번호. 앞 4자리는 세계 공통</li>
+<li>원료의약품은 한 번호에 모이지 않고 성분마다 흩어져 있습니다</li>
+</ul>
+<table class="tbl">
+<tr><th style="width:14%">번호</th><th style="width:48%">들어가는 것</th><th>CDMO 관점</th></tr>
+<tr><td>3002</td><td>백신, 항혈청, 면역 제품, 세포 배양물, 혈액 제제</td><td>바이오의약품 수출의 중심</td></tr>
+<tr><td>3004</td><td>투여량 단위나 소매 포장으로 만든 의약품</td><td>완제 수출</td></tr>
+<tr><td>3003</td><td>투여량 단위로 나누지 않은 의약품</td><td>벌크 상태 수출</td></tr>
+<tr><td>2941</td><td>항생제</td><td>원료의약품의 일부만</td></tr>
+</table>
+<div class="note">국내 10자리 세부 번호와 원료 성분별 번호는 관세청 품목분류에서 확인 필요. 2022년 분류 개정 때 일부 진단키트가 30류 밖으로 옮겨져, 연도 비교 때 주의합니다(2차 출처).</div>
+<div class="src"><a href="https://unstats.un.org/unsd/classifications/Econ/Detail/EN/32/30">UN HS 30류 분류</a> · <a href="https://www.customs.go.jp/yusyutu/2023_01_01/data/j_30.htm">일본 관세 30류 표</a> · <a href="https://m.dailypharm.com/user/news/40973">데일리팜, 분류 개정과 수출 감소</a></div>
+</div></div>
+
+<div class="item"><div class="tag">출처 지도</div><div>
+<div class="t">월간은 보도자료, 품목·나라는 엑셀로</div>
+<div class="tblwrap"><table class="tbl wide">
+<tr><th style="width:19%">보고 싶은 것</th><th style="width:22%">어디서</th><th style="width:9%">무료·유료</th><th style="width:15%">갱신</th><th>AI가 직접 보나</th></tr>
+<tr><td>이번 달 바이오헬스 수출</td><td>산업통상부 월간 수출입 동향</td><td>무료</td><td>매월 초</td><td>(가) 보도자료</td></tr>
+<tr><td>품목·나라별 수출</td><td>한국무역협회 K-stat</td><td>무료</td><td>월간</td><td>(나) 국내통계 → 한국무역 → 품목 수출입 → 총괄. 품목 분류 HSK(한국 10자리 번호) 고르고 번호 입력, 금액 기준. 엑셀 저장 위치는 확인 필요</td></tr>
+<tr><td>품목·나라별 수출</td><td>관세청 수출입무역통계</td><td>무료</td><td>매월 15일경 전월분 정정</td><td>(나) 조회 후 엑셀. 메뉴 순서는 확인 필요</td></tr>
+<tr><td>의약품·화장품·의료기기 수출 동향</td><td>한국보건산업진흥원</td><td>무료</td><td>분기·연간</td><td>(가) 보도자료·보고서</td></tr>
+<tr><td>연간 생산·수출·수입 실적</td><td>식품의약품안전처</td><td>무료</td><td>연 1회</td><td>(가) 보도자료</td></tr>
+<tr><td>나라별 시장 전망</td><td>시장조사 회사 보고서</td><td>유료</td><td>보고서마다</td><td>(다) 구독 중이면 파일 올리기, 아니면 공개 요약만</td></tr>
+</table></div>
+<div class="src"><a href="https://stat.kita.net/stat/guide/guide_19.screen">K-stat 이용 안내</a> · <a href="https://www.tradedata.go.kr">관세청 수출입무역통계</a> · <a href="https://www.data.go.kr/data/15100475/openapi.do">관세청 품목별 국가별 수출입실적 설명</a> · <a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view">산업통상부 11월 수출입 동향</a></div>
+</div></div>
+
+<div class="item"><div class="tag">프롬프트</div><div>
+<div class="t">엑셀을 올린 뒤 그대로 붙여 넣기<span class="anytool">어느 도구에서나</span></div>
+<ul>
+<li>1번 섹션 3단계로 파일 내용을 확인한 다음에 씁니다</li>
+</ul>
+<div class="prompt"><button class="copy">복사</button>올린 파일은 한국무역협회 K-stat에서 받은 우리나라 의약품 수출 자료야.
+
+[범위] 2021년부터 2025년까지 연간, 그리고 올해 1~11월. 품목 번호 3002(바이오), 3003, 3004(완제). 단위는 달러.
+[할 일]
+1. 품목 번호별 연도별 수출액 표
+2. 번호마다 수출 상위 5개 나라와 비중
+3. 전년 대비 증가율
+
+[결과 표의 열] 연도 / 품목 번호 / 품목 / 나라 / 수출액 / 단위 / 증가율 / 출처 / 기준 시점
+
+[규칙]
+1. 숫자마다 출처 이름, 기준 연도, 단위를 적어라.
+2. 파일에 있던 숫자와 네가 계산한 숫자를 구분해 표시해라.
+3. 웹에서 산업통상부와 한국보건산업진흥원 발표를 찾아 내 파일 합계와 비교하고, 숫자가 다르면 둘 다 적고 차이 이유를 추정이라고 밝혀 적어라.
+4. 확인 못 한 칸은 비워 두고 지어내지 마라.
+
+표 아래에 "어느 제품이 어느 나라로 가장 빨리 늘고 있나"를 결론 한 줄로 써줘.</div>
+</div></div>
+
+<div class="item"><div class="tag">검증</div><div>
+<div class="t">같은 "바이오헬스"도 기관마다 범위가 다르다</div>
+<ul>
+<li>산업통상부는 의약품+의료기기. 11월 <span class="num">13.3억 달러</span>, 전년 같은 달보다 9.2% 감소</li>
+<li>보건산업진흥원은 화장품까지 포함. 그중 의약품만 1~9월 89.3억 달러</li>
+<li>둘을 나란히 놓으면 틀립니다. 이름이 아니라 범위를 확인<br><span class="arr">→</span> 표 머리에 "범위: 의약품만" 처럼 포함 품목을 적어 두세요</li>
+</ul>
+<div class="src">산업통상부 수치는 공식 보도자료 검색으로 확인 · 진흥원 수치는 2026년 10월 27일 발표를 보도한 기사로 확인(2차 출처, 원문 대조 권장) · <a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view">산업통상부 11월 수출입 동향</a> · <a href="https://dailymedi.com/news/news_view.php?wr_id=941915">데일리메디(진흥원 발표)</a></div>
+</div></div>
+
+<div class="item"><div class="tag">결과물</div><div>
+<div class="t">결과는 이 틀 한 장으로 받는다</div>
+<div class="tblwrap"><table class="tbl wide">
+<tr><th style="width:20%">품목(번호)</th><th>2021</th><th>2023</th><th>2025</th><th>올해 1~11월</th><th style="width:22%">상위 나라 3곳</th><th>출처</th></tr>
+<tr><td>바이오(3002)</td><td>(빈칸)</td><td>(빈칸)</td><td>(빈칸)</td><td>(빈칸)</td><td>나라 · 비중</td><td>K-stat</td></tr>
+<tr><td>완제(3004)</td><td>(빈칸)</td><td>(빈칸)</td><td>(빈칸)</td><td>(빈칸)</td><td>나라 · 비중</td><td>K-stat</td></tr>
+<tr><td>벌크(3003)</td><td>(빈칸)</td><td>(빈칸)</td><td>(빈칸)</td><td>(빈칸)</td><td>나라 · 비중</td><td>K-stat</td></tr>
+</table></div>
+<ul><li>표 아래 두 줄: 가장 빨리 크는 제품과 나라, CDMO 수요에 주는 뜻</li></ul>
+</div></div>
+</section>
+
+<!-- 3 프롬프트 -->
+<section class="s2">
+<div class="sh"><div class="n">3</div><h2>고수의 프롬프트</h2><small>Anthropic, OpenAI 공식 프롬프트 가이드에서</small></div>
+
+<div class="item"><div class="tag">프롬프트 1</div><div>
+<div class="t">원하는 표를 한 줄 예시로 보여 준다<span class="anytool">어느 도구에서나</span></div>
+<div class="prompt"><button class="copy">복사</button>결과 표는 아래 예시와 똑같은 모양으로 만들어줘. 숫자는 예시가 아니라 올린 파일에서 가져와.
+[예시 시작]
+연도: 2025 / 품목 번호: 3004 / 품목: 완제의약품 / 나라: 미국 / 수출액: (파일 값) / 단위: 천 달러 / 출처: K-stat
+[예시 끝]</div>
+<div class="why"><div class="wh">잘 먹히는 이유</div><ul>
+<li>가이드는 예시를 형식을 맞추는 가장 확실한 방법이라고 합니다</li>
+<li>실제 업무와 닮은 예시일수록 정확해집니다</li>
+<li>"숫자는 파일에서"를 붙여 예시 숫자를 베끼지 않게 합니다</li>
+</ul></div>
+<div class="src"><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Anthropic 프롬프트 가이드, Use examples effectively</a></div>
+</div></div>
+
+<div class="item"><div class="tag">업무 변형</div><div>
+<div class="t">길이와 모양을 숫자로 정해 준다<span class="anytool">어느 도구에서나</span></div>
+<div class="prompt"><button class="copy">복사</button>위 분석을 경영회의용 한 장 메모로 바꿔줘.
+- 결론 2문장
+- 표 1개, 줄은 5개 이내
+- CDMO 위탁생산 수요에 주는 뜻 3줄
+- 보고서 말투로, 숫자마다 출처와 기준 연도</div>
+<div class="why"><div class="wh">잘 먹히는 이유</div><ul>
+<li>OpenAI 가이드: 맥락, 결과, 길이, 형식, 말투를 구체적으로</li>
+<li>"짧게" 대신 "2문장"처럼 숫자로 정하라고 권합니다</li>
+<li>하지 말 것보다 할 것을 적는 편이 잘 따릅니다</li>
+</ul></div>
+<div class="src"><a href="https://help.openai.com/en/articles/6654000-prompt-engineering-best-practices-for-chatgpt">OpenAI, Best practices for prompt engineering</a></div>
+</div></div>
+
+<div class="item"><div class="tag">활용법</div><div>
+<div class="t">초안, 검토, 고치기를 세 번에 나눈다<span class="anytool">어느 도구에서나</span></div>
+<ul>
+<li>가이드가 꼽는 흔한 방식: 초안 → 기준으로 검토 → 고쳐 쓰기</li>
+<li>리서치 프롬프트로 표를 받은 뒤 두 번째 메시지로 이것을 씁니다</li>
+</ul>
+<div class="prompt"><button class="copy">복사</button>방금 만든 표를 아래 기준으로 검토해줘.
+1. 모든 숫자에 출처, 기준 연도, 단위가 있다.
+2. 달러와 원화가 섞이지 않았다.
+3. 품목 번호별 합계가 파일의 합계와 같다.
+기준마다 통과 또는 실패를 표로 보여 주고, 실패한 곳만 고친 표를 다시 줘.</div>
+<div class="src"><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Anthropic 프롬프트 가이드, Chain complex prompts</a></div>
+</div></div>
+</section>
+
+<!-- 4 스킬·커넥터 -->
+<section class="s3">
+<div class="sh"><div class="n">4</div><h2>Skills · 커넥터</h2><small>받은 숫자를 파일로 남기고, 새 발표를 놓치지 않기</small></div>
+
+<div class="item"><div class="tag">스킬</div><div>
+<div class="t"><span class="tool tl-claude">Claude</span>엑셀 스킬로 원자료와 요약을 한 파일에</div>
+<ul>
+<li>기본 엑셀 스킬이 켜져 있으면 "엑셀 파일로"라는 말로 됩니다</li>
+<li>원자료 시트를 남겨야 나중에 숫자를 되짚어 볼 수 있습니다</li>
+</ul>
+<div class="prompt tl-claude"><button class="copy">복사</button>오늘 분석 결과를 엑셀 파일 하나로 만들어줘.
+시트 1: 올린 원자료 그대로
+시트 2: 품목 번호별 연도별 수출액 요약
+시트 3: 번호별 상위 5개 나라와 비중
+시트 4: 출처와 기준 시점, 확인 못 한 칸 목록
+요약 시트의 숫자는 원자료 시트에서 계산되게 해줘.</div>
+<div class="src"><a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">Use skills in Claude</a></div>
+</div></div>
+
+<div class="item"><div class="tag">커넥터</div><div>
+<div class="t"><span class="tool tl-claude">Claude</span>예약 작업으로 새 수출 발표만 받기</div>
+<ul>
+<li>왼쪽 <span class="num">Scheduled</span>(예약) → New task(새 작업) → 아래 글 붙여 넣기</li>
+<li>주기에 "매월"은 없으니 매주로 걸고 "새 발표가 없으면 없음"이라고 시킵니다</li>
+<li><span class="kw">예약 작업</span><sup class="fn">1</sup>은 Pro 이상</li>
+</ul>
+<div class="prompt tl-claude"><button class="copy">복사</button>매주 화요일 오전 9시에 지난 7일 사이 새로 나온 아래 발표를 찾아줘.
+산업통상부 월간 수출입 동향, 한국보건산업진흥원 보건산업 수출 동향, 식품의약품안전처 의약품 생산·수출 실적.
+새 발표가 있으면 의약품과 바이오헬스 숫자만 표로: 발표 날짜 / 기관 / 기간 / 범위(포함 품목) / 수출액 / 단위 / 증감률 / 원문 링크.
+새 발표가 없으면 "새 발표 없음" 한 줄만 써줘. 확인 안 된 숫자는 쓰지 마.</div>
+<div class="note">기관마다 "바이오헬스" 범위가 달라 범위 칸을 꼭 남깁니다.</div>
+<div class="src"><a href="https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork">Schedule recurring tasks</a></div>
+</div></div>
+
+<div class="item"><div class="tag">비교</div><div>
+<div class="t">세 도구에서 통계 파일 올려 분석하기</div>
+<div class="tblwrap"><table class="tbl wide">
+<tr><th style="width:15%">도구</th><th style="width:24%">기능 이름</th><th style="width:31%">어디서</th><th>되는 요금제</th></tr>
+<tr class="tl-claude"><td><span class="tool tl-claude">Claude</span></td><td>Create and edit files(파일 기능)</td><td>설정에서 켜고 채팅 + → Add files or photos</td><td>전 요금제. 계산할 파일은 30MB 이하</td></tr>
+<tr class="tl-chatgpt"><td><span class="tool tl-chatgpt">ChatGPT</span></td><td>Data analysis(데이터 분석)</td><td>채팅 + → Add photos or files</td><td>Free도 되지만 한도가 낮음. 표 파일은 약 50MB. 머리글 한 줄 권장</td></tr>
+<tr class="tl-copilot"><td><span class="tool tl-copilot">Copilot</span></td><td>Analyst</td><td>Agents → Analyst → + → Attach content</td><td>회사 계정, 관리자 허용 필요. 필요한 라이선스는 확인 필요</td></tr>
+</table></div>
+<div class="src"><a href="https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt">Data analysis with ChatGPT</a> · <a href="https://help.openai.com/en/articles/8555545-file-uploads-faq">ChatGPT 파일 올리기 안내</a> · <a href="https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-analyst-in-microsoft-365-copilot">Analyst 시작하기</a></div>
+</div></div>
+
+<ol class="footnotes">
+<li><b>예약 작업</b> 정해 둔 시간마다 Claude가 같은 일을 알아서 하는 기능. 주기는 매시간, 매일, 매주, 평일, 수동 중에서 고릅니다</li>
+</ol>
+</section>
+
+<!-- 5 실습 -->
+<section class="s4">
+<div class="sh"><div class="n">5</div><h2>실습</h2><small>"시장 리서치" 프로젝트 안에서</small></div>
+
+<div class="item"><div class="tag">5분</div><div>
+<div class="t">내가 볼 HS 번호 목록 만들기<span class="anytool">어느 도구에서나</span></div>
+<div class="prompt"><button class="copy">복사</button>의약품 수출입 통계를 볼 때 쓸 HS 번호 목록을 표로 만들어줘.
+대상: 3002, 3003, 3004, 그리고 원료의약품 중 항생제(2941)와 내가 관심 있는 성분 [성분 이름: ].
+열: 번호 / 들어가는 것 / 빠지는 것 / CDMO 관점의 뜻 / 출처 링크.
+관세청이나 세계관세기구 같은 공식 자료로 확인한 것만 쓰고, 못 찾은 칸은 비워 둬.</div>
+<ul><li><span class="arr">→</span> 완료 기준: 번호 4개 이상, 줄마다 출처 링크가 달린 표를 프로젝트 기준 자료에 올렸다</li></ul>
+</div></div>
+
+<div class="item"><div class="tag">15분</div><div>
+<div class="t"><span class="tool tl-claude">Claude</span>K-stat 엑셀로 첫 수출 메모 만들기</div>
+<div class="prompt tl-claude"><button class="copy">복사</button>지금 올린 엑셀은 K-stat에서 받은 품목 번호 3004(완제의약품)의 나라별 수출 자료야.
+1. 먼저 파일에 무엇이 들었는지 설명해줘.
+2. 그다음 최근 5년 수출액 추이와 상위 5개 나라를 표로 정리해줘.
+3. 마지막으로 경영회의 한 장 메모로: 결론 2문장, 표 1개, CDMO에 주는 뜻 3줄.
+숫자마다 출처와 기준 연도를 달고, 확인 못 한 칸은 비워 둬.</div>
+<ul><li><span class="arr">→</span> 완료 기준: 메모에 결론, 표, 출처, 빈칸 표시가 모두 있고 숫자 하나를 원본 엑셀에서 눈으로 맞춰 봤다</li></ul>
+</div></div>
+</section>
+
+<!-- 6 새 소식 -->
+<section class="s5">
+<div class="sh"><div class="n">6</div><h2>새 소식</h2><small>어제 이후, 세 도구 모두 확인</small></div>
+
+<div class="item tl-claude"><div class="tag tl-claude">Claude</div><div>
+<div class="t">프로젝트끼리 메시지 주고받기(베타)<span class="dt">12/22</span></div>
+<ul>
+<li>한 프로젝트의 Claude가 다른 프로젝트에 묻고 답을 받아 옵니다</li>
+<li>Pro, Max, Ultra. 처음 보낼 때 허락을 묻고, Project settings → General에서 끕니다</li>
+</ul>
+<div><span class="arr">→</span> <span class="use m">쓸모 보통</span> 리서치 프로젝트의 결과를 보고서 프로젝트로 넘길 때 씁니다</div>
+<div class="src"><a href="https://claude.com/changelog/projects-can-message-each-other">Projects can now message each other</a></div>
+</div></div>
+
+<div class="item tl-chatgpt"><div class="tag tl-chatgpt">ChatGPT</div><div>
+<div class="t"><span class="kw">dot</span><sup class="fn">1</sup>이 회의를 받아 적고 할 일 정리<span class="dt">12/22</span></div>
+<ul>
+<li>모두 동의하면 컴퓨터 소리로 회의를 받아 적고 메모와 할 일을 남깁니다</li>
+<li>Business, Enterprise의 macOS 데스크톱 앱. Enterprise는 관리자가 먼저 켜야 합니다</li>
+</ul>
+<div><span class="arr">→</span> <span class="use l">쓸모 낮음</span> 리서치와는 거리가 있고 회사 허용이 필요합니다</div>
+<div class="src"><a href="https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes">ChatGPT Business release notes</a></div>
+</div></div>
+
+<div class="item tl-copilot"><div class="tag tl-copilot">Copilot</div><div>
+<div class="t">새 발표 없음(최신 12/15)</div>
+<ul>
+<li>12/15: Researcher 보고서를 PowerPoint, PDF 등으로 내보내기(지난 회차 소개)</li>
+</ul>
+<div><span class="arr">→</span> <span class="use m">쓸모 보통</span> 오늘은 1번 섹션 4단계의 Analyst를 먼저 써 보세요</div>
+<div class="src"><a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes">Microsoft 365 Copilot 릴리스 노트</a></div>
+</div></div>
+
+<ol class="footnotes">
+<li><b>dot</b> ChatGPT가 먼저 챙겨 주는 비서 기능의 이름</li>
+</ol>
+</section>
+
+<!-- 7 마무리 -->
+<section class="s6">
+<div class="sh"><div class="n">7</div><h2>마무리</h2></div>
+<div class="insight"><div class="link">오늘 정리<em>2회차</em></div><div>
+<ol>
+<li>통계 조회 화면은 엑셀로 받아 올리고, 첫 마디로 파일 내용을 확인시킵니다</li>
+<li>의약품 수출은 HS 번호(3002 바이오, 3004 완제)로 받아 품목·나라별로 봅니다</li>
+<li>"바이오헬스" 같은 이름보다 포함 범위를 먼저 확인하고 표에 적습니다</li>
+</ol>
+<div class="next"><b>다음 회차</b> 제형별 시장: 생산실적의 제형 구분과 허가 정보의 제조원·위탁제조 표시로 위탁생산 흐름 읽기</div>
+<div class="prog"><span>로드맵 <b>2</b> / 10회</span><span>업무용 세팅 시리즈</span></div>
+</div></div>
+</section>
+
+<div class="ft">출처
+<ol>
+<li><a href="https://support.claude.com/en/articles/8241126-upload-files-to-claude">Claude, Upload files to Claude</a> · <a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude">Create and edit files with Claude</a></li>
+<li><a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude">Claude, Use skills in Claude</a> · <a href="https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork">Schedule recurring tasks</a></li>
+<li><a href="https://claude.com/changelog/projects-can-message-each-other">Claude 변경 로그, Projects can now message each other</a></li>
+<li><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Anthropic, Prompting best practices</a></li>
+<li><a href="https://help.openai.com/en/articles/6654000-prompt-engineering-best-practices-for-chatgpt">OpenAI, Best practices for prompt engineering</a> · <a href="https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt">Data analysis with ChatGPT</a> · <a href="https://help.openai.com/en/articles/8555545-file-uploads-faq">File uploads</a> · <a href="https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes">ChatGPT Business release notes</a></li>
+<li><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-analyst-in-microsoft-365-copilot">Microsoft, Get started with Analyst</a> · <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes">Copilot 릴리스 노트</a></li>
+<li><a href="https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172476/view">산업통상부, 2026년 11월 수출입 동향</a> · <a href="https://dailymedi.com/news/news_view.php?wr_id=941915">데일리메디, 진흥원 3분기 바이오헬스 수출 발표</a></li>
+<li><a href="https://stat.kita.net/stat/guide/guide_19.screen">한국무역협회 K-stat 이용 안내</a> · <a href="https://www.tradedata.go.kr">관세청 수출입무역통계</a> · <a href="https://www.data.go.kr/data/15100475/openapi.do">관세청 품목별 국가별 수출입실적 설명</a></li>
+<li><a href="https://unstats.un.org/unsd/classifications/Econ/Detail/EN/32/30">UN HS 30류 분류</a> · <a href="https://www.customs.go.jp/yusyutu/2023_01_01/data/j_30.htm">일본 관세 30류 표</a> · <a href="https://m.dailypharm.com/user/news/40973">데일리팜, HS 개정과 의약품 수출</a></li>
+</ol>
+</div>
+
+</div>
+<script>
+document.querySelectorAll('.prompt .copy').forEach(function(b){b.addEventListener('click',function(){var t=b.parentNode.cloneNode(true);t.querySelector('.copy').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.classList.add('done');setTimeout(function(){b.textContent='복사';b.classList.remove('done')},1500)})})});
+</script>
+</body>
+</html>
