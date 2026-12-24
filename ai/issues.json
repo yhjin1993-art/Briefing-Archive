@@ -99,5 +99,27 @@
   ],
   "next": "제형별 시장: 생산실적의 제형 구분과 허가 정보의 제조원·위탁제조 표시로 위탁생산 흐름 읽기",
   "path": "d/2026-12-23/"
+ },
+ {
+  "series": 2,
+  "date": "2026-12-24",
+  "no": 3,
+  "weekday": "목",
+  "title": "제형별 시장과 위탁생산 흐름을 허가 정보로 읽기",
+  "feature": "Claude in Chrome으로 조회 화면 읽히기 + ChatGPT 앱 안 브라우저",
+  "research": "어느 제형이 커지고 위탁생산은 누가 맡나: 생산실적의 바이오 제제 구분, 의약품안전나라 품목 화면의 제형·위탁제조업체·품목 생산실적, 품목 수와 생산액 구분 검증",
+  "prompts": [
+   "지시에 이유 붙이기(Add context to improve performance)",
+   "긴 자료는 위에, 질문은 아래(Long context prompting)",
+   "멈출 곳 정하기(Balancing autonomy and safety)"
+  ],
+  "skill": "대화로 제형 묶기 스킬 만들기",
+  "connector": "Claude in Chrome 조회를 예약 작업으로 매주",
+  "terms": [
+   "확장 프로그램",
+   "권한 모드"
+  ],
+  "next": "경쟁 CDMO 파악: 공시와 IR 자료에서 수주, 증설, 가동률, 제형별 설비를 뽑아 비교표 만들기",
+  "path": "d/2026-12-24/"
  }
 ]
