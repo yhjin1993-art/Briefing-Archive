@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta name="robots" content="noindex,nofollow"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>전략기획팀 Daily Briefing | 2026-12-26</title>
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css');
+:root{
+  --ink:#111827; --sub:#6b7280; --line:#e5e7eb; --bg:#fff; --soft:#f9fafb;
+  --navy:#0f3b66; --navy-soft:#e8f0f8;
+  --c1:#1d4ed8; --c1s:#e8eefc;   /* PE/Deal (섹션 2) */
+  --c2:#0f766e; --c2s:#e3f3f1;   /* 국내 (섹션 1) */
+  --c3:#6d28d9; --c3s:#efe9fb;   /* 리포트 (섹션 3) */
+  --c4:#b45309; --c4s:#fdf1e0;   /* 글로벌 (섹션 4) */
+  --hl:#fff3b0; --warn:#92400e; --warn-soft:#fef3c7;
+}
+*{box-sizing:border-box}
+.nb{white-space:nowrap}
+html,body{margin:0;background:#eef0f3;color:var(--ink);
+  font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:10.5pt;line-height:1.5;letter-spacing:-0.01em;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit;text-decoration:none;border-bottom:1px solid #cbd5e1}
+a:hover{border-color:var(--navy)}
+.page{background:var(--bg);width:210mm;margin:14px auto;padding:12mm 14mm 12mm;position:relative}
+.page section+section{margin-top:22px;padding-top:16px;border-top:2px solid var(--line)}
+.mini{display:flex;justify-content:space-between;font-size:8pt;color:var(--sub);border-bottom:1px solid var(--line);padding-bottom:4px;margin-bottom:12px}
+.mini b{color:var(--ink)}
+
+/* 헤더 */
+.hd{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:12px}
+.hd h1{margin:0;font-size:20pt;font-weight:800;letter-spacing:-0.03em}
+.hd .sub{font-size:9pt;color:var(--sub);margin-top:2px}
+.hd .date{text-align:right}
+.hd .date b{display:block;font-size:16pt;font-weight:800}
+.hd .date span{font-size:9pt;color:var(--sub)}
+.note{font-size:8.5pt;color:var(--warn);background:var(--warn-soft);padding:5px 10px;border-radius:6px;margin-bottom:12px}
+
+/* 오늘 한눈에 - 누가 → 누구를 → 어떻게 */
+.headlines{border:1.5px solid var(--ink);border-radius:10px;padding:8px 12px 6px;margin-bottom:16px}
+.hl-title{font-size:8.5pt;font-weight:800;color:var(--sub);letter-spacing:.02em;margin-bottom:4px}
+.hl{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:6px 0;border-top:1px solid var(--line)}
+.hl:first-of-type{border-top:none}
+.hl-main{font-size:11.5pt;font-weight:800;letter-spacing:-0.02em;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.hl-main .act{font-size:9pt;font-weight:700;color:#fff;background:var(--navy);padding:1px 7px;border-radius:4px}
+.hl.s1 .act{background:var(--c1)} .hl.s2 .act{background:var(--c2)} .hl.s4 .act{background:var(--c4)} .hl.s3 .act{background:var(--c3)}
+.hl-cond{font-size:9.5pt;font-weight:700;color:var(--navy);white-space:nowrap;text-align:right}
+.hl-mean{grid-column:1/-1;font-size:9.5pt;color:#374151;text-wrap:pretty}
+/* 경영/금융 용어 표시 */
+.kw{border-bottom:1.5px dotted var(--navy);cursor:pointer;padding-bottom:0;white-space:nowrap;color:var(--navy);font-weight:600}
+.kw:hover{background:var(--navy-soft)}
+.bt:target{border-color:var(--navy);box-shadow:0 0 0 3px var(--navy-soft);background:#fffdf0}
+.fab{position:fixed;right:18px;z-index:50;background:var(--navy);color:#fff;font-size:9.5pt;font-weight:700;padding:8px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.18);cursor:pointer;user-select:none}
+.fab.top{bottom:18px}
+.fab.ret{bottom:60px;display:none;background:#b45309}
+sup.fn{white-space:nowrap}
+/* 각주 */
+sup.fn{font-size:7pt;color:var(--navy);font-weight:800;margin-left:1px}
+.footnotes{margin:6px 0 0;padding:6px 10px 6px 24px;background:var(--soft);border-radius:6px;font-size:8.5pt;color:#4b5563}
+.footnotes li{margin:1px 0}
+.footnotes b{color:var(--ink)}
+
+/* 한눈에 보기 */
+.glance{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.tile{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.tile .k{font-size:8pt;color:var(--sub);font-weight:600;letter-spacing:0}
+.tile .v{font-size:15pt;font-weight:800;letter-spacing:-0.03em;line-height:1.15;margin:2px 0}
+.tile .d{font-size:8pt;color:var(--sub)}
+
+/* 섹션 */
+section{margin-bottom:16px}
+.sh{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.sh .n{width:22px;height:22px;border-radius:6px;color:#fff;font-weight:800;font-size:10pt;display:flex;align-items:center;justify-content:center}
+.sh h2{margin:0;font-size:12.5pt;font-weight:800;letter-spacing:-0.02em}
+.sh small{font-size:8.5pt;color:var(--sub);font-weight:500;margin-left:2px}
+.s1 .n{background:var(--c1)} .s2 .n{background:var(--c2)} .s3 .n{background:var(--c3)} .s4 .n{background:var(--c4)}
+.s1 .tag{background:var(--c1s);color:var(--c1)} .s2 .tag{background:var(--c2s);color:var(--c2)}
+.s3 .tag{background:var(--c3s);color:var(--c3)} .s4 .tag{background:var(--c4s);color:var(--c4)}
+
+/* 기사 카드 */
+.item{display:grid;grid-template-columns:62px 1fr;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:none}
+.tag{font-size:8pt;font-weight:700;padding:3px 0;border-radius:5px;text-align:center;height:fit-content;letter-spacing:0}
+.tag.manual{background:var(--warn-soft);color:var(--warn)}
+.tag.ref{background:#f3f4f6;color:#6b7280}
+.item .t{font-size:11pt;font-weight:700;line-height:1.35;margin-bottom:3px;letter-spacing:-0.02em;text-wrap:balance}
+.item ul{margin:0 0 4px;padding-left:14px;color:#374151}
+.item li{margin:1px 0;text-wrap:pretty}
+.arr{color:var(--navy);font-weight:800}
+.item .src{font-size:8.5pt;color:var(--sub)}
+.item .src a{border:none;color:var(--navy)}
+.num{background:var(--hl);padding:0 3px;border-radius:3px;font-weight:700;color:var(--ink)}
+.empty{font-size:9pt;color:var(--sub);background:var(--soft);padding:6px 10px;border-radius:6px}
+
+/* 오늘의 딜 */
+.deal{border:1.5px solid var(--navy);border-radius:10px;overflow:hidden}
+.deal .dh{background:var(--navy);color:#fff;padding:8px 12px;font-weight:800;font-size:12pt;letter-spacing:-0.02em}
+.deal .dh small{display:block;font-weight:500;font-size:8.5pt;opacity:.85;margin-top:1px}
+.deal .db{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.deal .facts{padding:10px 12px;border-right:1px solid var(--line)}
+.deal .facts dl{margin:0;display:grid;grid-template-columns:52px 1fr;gap:3px 8px}
+.deal .facts dt{font-weight:800;color:var(--navy);font-size:9.5pt}
+.deal .facts dd{margin:0;font-size:9.5pt}
+.deal .flow{padding:10px 12px;background:var(--soft)}
+.deal .flow h4{margin:0 0 6px;font-size:9pt;color:var(--sub);font-weight:700}
+.node{background:#fff;border:1.5px solid var(--navy);border-radius:7px;padding:5px 8px;font-size:9pt;font-weight:700;text-align:center}
+.node small{display:block;font-weight:500;color:var(--sub);font-size:8pt}
+.arrow{display:flex;align-items:center;gap:6px;margin:4px 0 4px 18px;font-size:8.5pt;color:#374151}
+.arrow i{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:8px solid var(--navy)}
+.arrow b{color:var(--navy)}
+.steps{margin:8px 0 0;padding-left:16px;font-size:9pt}
+.steps li{margin:2px 0}
+.deal .point{grid-column:1/-1;background:var(--navy-soft);padding:8px 12px;font-size:9.5pt;border-top:1px solid var(--line)}
+.deal .point b{color:var(--navy)}
+.deal .src{grid-column:1/-1;font-size:8.5pt;color:var(--sub);padding:4px 12px 8px}
+
+/* 용어 */
+.terms{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.term{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.term .k{font-weight:800;font-size:10.5pt;letter-spacing:-0.02em}
+.term .k span{font-weight:500;color:var(--sub);font-size:9pt}
+.term .d{font-size:9.5pt;color:#374151;margin-top:2px}
+.term .ex{font-size:9pt;color:var(--navy);margin-top:3px;background:#fff;border-left:3px solid var(--navy);padding:2px 6px}
+
+/* 시사점 */
+.insight{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;border-left:4px solid var(--navy);background:var(--navy-soft);padding:10px 12px;border-radius:0 8px 8px 0}
+.insight .link{font-size:8.5pt;font-weight:800;color:var(--navy);white-space:nowrap;padding-top:2px}
+.insight .link em{display:block;font-style:normal;font-weight:500;color:var(--sub)}
+.insight ol{margin:0;padding-left:16px}
+.insight li{margin:2px 0}
+
+.refband{font-size:8.5pt;font-weight:700;color:#6b7280;background:#f3f4f6;border-radius:6px;padding:4px 10px;margin-bottom:12px;letter-spacing:.02em}
+/* 오늘 등장한 회사 */
+.cotab{border-collapse:collapse;width:100%;font-size:9pt;table-layout:fixed}
+.cotab col.c1{width:17%}.cotab col.c2{width:37%}.cotab col.c3{width:15%}.cotab col.c4{width:16%}.cotab col.c5{width:15%}
+.cotab th,.cotab td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.cotab tr:first-child th{background:var(--soft);color:var(--sub);font-size:8.5pt;font-weight:700}
+.cotab th .cn{font-weight:800;font-size:10pt;letter-spacing:-0.02em}
+.cotab th .cm{font-weight:500;color:var(--sub);font-size:8pt;margin-top:1px}
+.cotab td.sz{color:#374151}
+.cotab .szsrc{font-size:7.5pt;color:var(--sub);margin-top:2px}
+.cotab .szsrc.ok{color:var(--c2)}
+.rel{display:inline-block;font-size:8pt;font-weight:700;padding:2px 7px;border-radius:999px}
+.rel.cust{background:var(--c2s);color:var(--c2)} .rel.comp{background:var(--c4s);color:var(--c4)} .rel.pe{background:var(--c1s);color:var(--c1)} .rel.ref{background:#f3f4f6;color:#6b7280}
+.colegend{font-size:8pt;color:var(--sub);margin-top:6px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+
+/* 기본 개념 - 용어 정리 */
+.bh{margin:10px 0 6px;font-size:10pt;color:#4b5563;font-weight:800}
+.bterms{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.bt{background:#fff;border:1px solid var(--line);border-radius:7px;padding:6px 9px}
+.bt .k{font-weight:800;font-size:10pt;letter-spacing:-0.02em}
+.bt .k span{font-weight:500;color:var(--sub);font-size:8.5pt}
+.bt .d{font-size:9pt;color:#374151;margin-top:1px;text-wrap:pretty}
+.bt .u{font-size:8.5pt;color:var(--navy);margin-top:2px}
+.bt .ex{font-size:8.5pt;color:#374151;margin-top:2px;background:var(--soft);padding:2px 6px;border-radius:4px}
+
+/* 경영 기초 - 의도적으로 톤 다운(회색) */
+.sh.basic .n{background:#9ca3af}
+.sh.basic h2{color:#4b5563;font-weight:700}
+.sh.basic .skip{margin-left:auto;font-size:8pt;color:#6b7280;border:1px solid #d1d5db;border-radius:999px;padding:1px 8px}
+.basic-intro{font-size:9pt;color:#6b7280;margin:-2px 0 8px;padding-left:30px}
+.concept{border-color:#e5e7eb;background:#fcfcfd}
+.concept .ch{background:#f3f4f6}
+.concept .ch b{color:#374151}
+.concept h5{color:#4b5563}
+.concept .fam tr:first-child th{background:#f3f4f6;color:#4b5563}
+/* 오늘의 개념 */
+.concepts{display:grid;grid-template-columns:1fr;gap:10px}
+.concept{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.concept .ch{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--soft);padding:8px 12px;border-bottom:1px solid var(--line)}
+.concept .time{flex:none;font-size:8.5pt;color:#6b7280;border:1px solid #d1d5db;border-radius:999px;padding:2px 9px}
+.concept .quote{font-size:8.5pt;color:#4b5563;margin-top:2px;font-style:italic}
+.concept .quote em{color:var(--sub);font-style:normal}
+.concept .quiz summary{list-style:none;cursor:pointer;display:inline-block;margin-top:3px}
+.concept .quiz summary::-webkit-details-marker{display:none}
+.concept .btn{font-size:8.5pt;font-weight:700;color:#fff;background:#4b5563;border-radius:999px;padding:3px 11px}
+.concept details[open] .btn{background:#9ca3af}
+.concept .ch b{font-size:11.5pt;letter-spacing:-0.02em}
+.concept .ch b span{font-weight:500;color:var(--sub);font-size:9pt;margin-left:4px}
+.concept .cb{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.concept .col{padding:8px 12px;font-size:9.5pt}
+.concept .col+.col{border-left:1px solid var(--line)}
+.concept h5{margin:0 0 2px;font-size:8.5pt;color:var(--navy);font-weight:800;letter-spacing:0}
+.concept p{margin:0 0 6px}
+.concept .formula{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:9pt;background:#f3f4f6;padding:4px 8px;border-radius:5px;margin:2px 0 6px;display:inline-block}
+.concept .calc{background:var(--hl);padding:4px 8px;border-radius:5px;margin:2px 0 6px;font-size:9pt}
+.concept .uses{margin:0;padding-left:14px}
+.concept .fam{grid-column:1/-1;border-top:1px solid var(--line);padding:8px 12px}
+.concept .fam table{border-collapse:collapse;width:100%;font-size:9pt}
+.concept .fam th,.concept .fam td{border:1px solid var(--line);padding:4px 7px;text-align:left;vertical-align:top}
+.concept .fam tr:first-child th{background:var(--navy-soft);color:var(--navy);font-size:8.5pt}
+.concept .fam th{background:var(--soft);white-space:nowrap;font-weight:800}
+.concept .fam td.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:8.5pt;white-space:nowrap}
+.concept .fam td.lim{color:var(--sub)}
+/* ①-1 계산 예시 (Worked Example) */
+.concept .example{grid-column:1/-1;border-top:1px solid var(--line);padding:8px 12px;background:#f7fbf9}
+.concept .example h5{color:var(--c2)}
+.concept .example .exnote{font-size:8.5pt;color:var(--sub);margin:0 0 4px}
+.concept .example table{border-collapse:collapse;width:100%;font-size:9pt}
+.concept .example th,.concept .example td{border:1px solid var(--line);padding:4px 7px;text-align:left;vertical-align:top}
+.concept .example tr:first-child th{background:var(--c2s);color:var(--c2);font-size:8.5pt;white-space:nowrap}
+.concept .example td.st{font-weight:800;white-space:nowrap}
+.concept .example td.f{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:8.5pt}
+.concept .example td.r{font-weight:800;color:var(--navy);white-space:nowrap;background:#fff}
+.concept .example tr.total td{background:var(--hl)}
+.concept .example .inputs{margin:6px 0 0;padding:5px 8px;background:#fff;border:1px dashed #cbd5e1;border-radius:5px;font-size:9pt}
+.concept .example .inputs b{color:var(--c2)}
+.concept .example .inputs ul{margin:2px 0 0;padding-left:14px}
+.concept .quiz{grid-column:1/-1;border-top:1px dashed var(--line);padding:7px 12px;font-size:9.5pt;background:#fffdf5}
+.concept .quiz.q2{background:#f4f8fb}
+.concept .quiz.q2 b{color:var(--acc,#1f5f8b)}
+.concept .quiz .q{margin:4px 0 8px}
+.concept .quiz b{color:var(--warn)}
+.concept .quiz details{margin-top:3px}
+.concept .quiz .ans{margin-top:3px;padding:5px 8px;background:#fff;border:1px solid var(--line);border-radius:5px}
+
+/* 용어집 복붙 */
+.glossary-add{margin-top:14px;padding:8px 10px;background:#fafafa;border:1px dashed #d1d5db;border-radius:6px}
+.glossary-add summary{font-size:8.5pt;color:var(--sub);cursor:pointer;font-weight:600}
+.glossary-add pre{margin-top:6px}
+.glossary-add pre{margin:0;white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:7.5pt;color:#4b5563;line-height:1.35}
+.ft{margin-top:12px;padding-top:6px;border-top:1px solid var(--line);font-size:8pt;color:var(--sub)}
+
+/* 별지 */
+.theme{padding:8px 0;border-top:1px solid var(--line)}
+.theme .t{font-weight:800;font-size:11pt}
+.theme .ours{margin-top:3px;font-size:9.5pt;background:var(--navy-soft);padding:4px 8px;border-radius:5px}
+
+@media print{
+  details{display:block} details summary{list-style:none} details pre{display:block}
+  html,body{background:#fff;font-size:9.5pt;line-height:1.4}
+  .page{width:auto;min-height:auto;margin:0;padding:0 6mm;break-before:page}
+  .page:first-child{break-before:auto}
+  section{margin-bottom:12px}
+  .item,.deal,.term,.insight,.tile,.glossary-add,.concept,.bt,.hl,.cotab tr,.concept .example tr{break-inside:avoid}
+  section{break-inside:avoid}  /* 섹션이 한 페이지에 안 들어가면 통째로 다음 페이지. 8·9처럼 한 페이지 넘는 섹션만 내부 분할 */
+  section.co,section.long{break-inside:auto}
+  .sh,.bh,.hl-title,.cotab tr:first-child{break-after:avoid}
+  .headlines{break-inside:avoid}
+  .cotab{font-size:8.5pt} .cotab th,.cotab td{padding:4px 6px}
+  .colegend{break-before:avoid}
+  .concept .quiz details{display:block} .concept .quiz summary{display:none} .concept .quiz .ans{display:block}
+  .concept .btn{display:none}
+  .fab{display:none!important}
+  .kw{color:inherit;font-weight:inherit}
+  a{border:none}
+}
+</style></head><body><!--bnav--><style>.bnav{position:sticky;top:0;z-index:50;display:flex;gap:4px;align-items:center;flex-wrap:wrap;padding:8px 12px;background:#fff;border-bottom:1px solid #e5e7eb;font-family:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:13px}.bnav a{padding:5px 12px;border-radius:999px;border:none!important;box-shadow:none!important;background:none;text-decoration:none;color:#374151;font-weight:700}.bnav a:hover{background:#f3f4f6}.bnav a.on{background:#0f3b66!important;color:#fff!important}.bnav .home{color:#111827;font-weight:800;margin-right:6px}.bnav .sp{flex:1}.bnav .td{color:#0f3b66}.bnav form{margin:0 4px 0 8px}.bnav input{font:inherit;font-size:13px;width:220px;max-width:46vw;padding:6px 12px;border:1px solid #d1d5db;border-radius:999px;background:#f9fafb;color:#111827;outline:none}.bnav input:focus{border-color:#0f3b66;background:#fff}@media print{.bnav{display:none!important}}</style><nav class="bnav"><a class="home" href="../../">Briefing Archive</a><a class="on" href="../../#daily">일간</a><a class="" href="../../#weekly">주간</a><a class="" href="../../#monthly">월간</a><a class="" href="../../#quarterly">분기</a><a class="" href="../../#annual">연간</a><a class="" href="../../glossary.html">용어집</a><form action="../../search.html" method="get"><input name="q" type="search" placeholder="지난 브리핑 검색" autocomplete="off"></form><span class="sp"></span><a class="td" href="../../latest/">오늘 브리핑</a></nav><!--/bnav-->
+<div class="page">
+  <div class="hd">
+    <div><h1>전략기획팀 Daily Briefing</h1><div class="sub">수집 범위: 최근 24시간, 전략기획팀</div></div>
+    <div class="date"><b>2026-12-26</b><span>토요일 (비영업일)</span></div>
+  </div>
+<div class="note">수집 창 2026-12-25 06:30 ~ 2026-12-26 06:30 (KST). 비영업일(토요일, 전일 성탄절) 생성분: 메일은 다음 영업일(12/28 월) 브리핑에 날짜별 요약으로 묶여 발송. 수집 창 안의 신규 기사는 확인되지 않아 2(PE/Deal), 3(리포트), 4(글로벌)는 해당 없음. 1번 2건은 직전 창 미반영분 보완(게재 시각 표기). DART API 호출이 이번 실행에서 승인되지 않아 규모는 이전 조회값 또는 공시 기재값만 사용.</div>
+<div class="headlines"><div class="hl-title">오늘 한눈에</div><div class="hl s2"><div class="hl-main"><b>비티젠</b><span class="act">수주</span><b>글로벌 제약사 CMO 3년</b></div><div class="hl-cond">305억(최소)</div><div class="hl-mean">매출의 29%를 한 계약으로 확보.<br>금액은 최소치라 실제 매출은 더 커질 수 있고, 고객명은 2029년까지 비공개.</div></div><div class="hl s2"><div class="hl-main"><b>K-제약바이오</b><span class="act">결산</span><b>2026 기술수출 17건</b></div><div class="hl-cond">약 23조</div><div class="hl-mean">2년 연속 20조 이상(보도 기준). 내년은 약가 개편과 미국 관세가 업계의 가장 큰 변수.</div></div><div class="hl s1"><div class="hl-main"><b>헬스케어 PE</b><span class="act">신규 딜</span><b>수집 창 내 확인 없음</b></div><div class="hl-cond">-</div><div class="hl-mean">성탄 연휴로 투자/회수 보도 공백. 12/28(월) 영업일 보도에서 재점검.</div></div><div class="hl s4"><div class="hl-main"><b>리포트 / 글로벌</b><span class="act">신규</span><b>해당 없음</b></div><div class="hl-cond">-</div><div class="hl-mean">미국/유럽 성탄 휴무. 1~2주 내 신규 리포트도 모두 기반영.</div></div></div>
+  <section class="s2">
+    <div class="sh"><div class="n">1</div><h2>국내 제약, 바이오</h2><small>경쟁사, 고객사, 약가, DART 공시</small></div>
+    <div class="item"><div class="tag ">국내 CMO</div><div>
+      <div class="t">비티젠, 글로벌 제약사 CMO 305억 수주</div><ul><li>동아제약이 자회사 비티젠의 글로벌 제약사 <span class="nb">CMO<sup class="fn">1</sup></span> 계약을 <a class="kw" href="#t-subdisc" title="상장 모회사가 자회사의 중요 결정을 대신 공시 - 클릭하면 기본 개념으로 이동">자회사의 주요경영사항</a>으로 공시했다.</li><li>계약액 <span class="num">305억</span>은 <a class="kw" href="#t-mincv" title="고객이 최소한 발주하기로 한 하한 금액 - 클릭하면 기본 개념으로 이동">최소 금액</a>이며 고객 요청 시 증액 가능, 기간 3년(2026-12-24 ~ 2029-12-24), <a class="kw" href="#t-adv" title="계약 직후 고객이 미리 내는 대금 - 클릭하면 기본 개념으로 이동">선급금</a> 없음.</li><li>비티젠 2025 별도 매출 1,037억 <a class="kw" href="#t-ratio" title="계약금액 ÷ 최근 사업연도 매출액 - 클릭하면 기본 개념으로 이동">매출액 대비</a> 29.44%<br><span class="arr">→</span> 고객명은 2029-12-24까지 <a class="kw" href="#t-yubo" title="계약 상대방, 금액 등 일부 항목을 기한까지 비공개 - 클릭하면 기본 개념으로 이동">공시 유보</a>.</li></ul>
+      <div class="src"><a href="https://www.specialtimes.co.kr/news/articleView.html?idxno=502098">스페셜타임스 [공시] (보완: 전일 창 내 게재, 전일 브리핑 미반영)</a>, 2026-12-24 11:36</div></div></div>
+    <div class="item"><div class="tag ">국내 결산</div><div>
+      <div class="t">2026 기술수출 17건, 약 23조 (보도 기준)</div><ul><li>뉴스1은 2026년 국내 제약바이오 <a class="kw" href="#t-techexp" title="신약 후보 권리를 해외에 넘기고 대가를 받는 계약 - 클릭하면 기본 개념으로 이동">기술수출</a>을 17건, 약 <span class="num">23조</span>로 집계했다.</li><li>국산 첫 <span class="nb">GLP-1<sup class="fn">2</sup></span> 비만약 '에페', 첫 <span class="nb">CAR-T<sup class="fn">3</sup></span> '림카토' 등 국산 신약 4개가 출시됐다.</li><li>14년 만의 <a class="kw" href="#t-yakga" title="제네릭 산정률 53.55%에서 45%로 인하 등 - 클릭하면 기본 개념으로 이동">약가제도 개편</a>과 미국 의약품 <a class="kw" href="#t-tariff" title="미국 232조 의약품 관세 - 클릭하면 기본 개념으로 이동">관세</a> 발효가 업계 불확실성<br><span class="arr">→</span> 제네릭 수탁 단가 압력의 출발점.</li></ul>
+      <div class="src"><a href="https://www.news1.kr/bio/pharmaceutical-bio/6395507">뉴스1 (보완: 창 시작 30분 전 게재)</a>, 2026-12-25 06:00</div></div></div>
+    <div class="empty">수집 창(12/25 06:30 ~ 12/26 06:30) 안에 새로 게재된 국내 제약/바이오 기사, DART 공시는 확인되지 않음(성탄절 휴일 + 토요일). 위 2건은 직전 창 미반영분 보완.</div>
+<ol class="footnotes"><li><b>CMO</b> 위탁생산(Contract Manufacturing Organization). 고객이 개발한 의약품을 대신 생산.</li><li><b>GLP-1</b> 혈당, 식욕을 조절하는 장 호르몬. 이를 흉내 낸 주사제가 비만/당뇨약으로 쓰임.</li><li><b>CAR-T</b> 환자 면역세포(T세포)를 꺼내 암세포를 공격하도록 유전자 조작해 다시 넣는 세포치료제.</li></ol>
+  </section>
+  <section class="s1">
+    <div class="sh"><div class="n">2</div><h2>PE / Deal</h2><small>헬스케어 PE 투자, 회수, 인수금융 (Exit 최우선)</small></div>
+    <div class="empty">해당 없음: 헬스케어 PE 투자/회수, 블록딜, 인수금융 신규 보도를 수집 창 안에서 확인하지 못함(국내 성탄절 휴일, 미국/유럽 성탄 휴무). 더벨/인베스트조선/마켓인사이트는 검색 제외.</div>
+  </section>
+  <section class="s3">
+    <div class="sh"><div class="n">3</div><h2>컨설팅 / IB 리포트</h2><small>MBB, Big 4, IQVIA 등 (발행일 명시)</small></div>
+    <div class="empty">해당 없음: MBB, Big 4, IQVIA의 최근 1~2주 신규 발행분 중 이전 브리핑 미소개 리포트 없음(DCAT 12/10, PwC 12/15, Deloitte 12/17은 기반영).</div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-26</span></div>
+  <section class="s4">
+    <div class="sh"><div class="n">4</div><h2>글로벌 트렌드</h2><small>케미컬 CDMO, 제네릭, 주사제 / 화장품 / 건기식</small></div>
+    <div class="empty">해당 없음: 케미컬 CDMO, 제네릭, 주사제, 화장품, 건기식의 M&A, 라이선싱, 설비투자, 규제 신규 발표를 수집 창 안에서 확인하지 못함(미국/유럽 성탄 휴무).</div>
+  </section>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">5</div><h2>오늘의 딜</h2><small>누가, 무엇을, 왜, 어떤 구조로</small></div>
+    <div class="deal">
+      <div class="dh">비티젠, 글로벌 제약사 CMO 305억 (최소 금액, 3년)<small>2026-12-24 공시 · 전일 창 미반영분 보완 · 동아제약 자회사의 주요경영사항</small></div>
+      <div class="db">
+        <div class="facts"><dl>
+          <dt>누가</dt><dd>비티젠(동아제약 자회사, 의약품 위탁생산) ← 글로벌 제약사(명칭 비공개)</dd>
+          <dt>무엇을</dt><dd>의약품 위탁생산 계약, 최소 305억, 2026-12-24 ~ 2029-12-24</dd>
+          <dt>왜</dt><dd>고객은 자체 설비 없이 3년 공급처를 확보하고, 비티젠은 연 매출 약 10%에 해당하는 물량을 3년간 고정(해석)</dd>
+        </dl>
+        <ol class="steps"><li>계약 체결 당일 상장 모회사 동아제약이 자회사의 주요경영사항으로 공시(비티젠 2025 별도 매출 1,037억 대비 29.44%).</li><li>305억은 최소 금액이다. 고객 요청 시 물량과 금액이 늘어날 수 있다 → 공시 금액은 하한.</li><li>선급금 없이 진행된다. 같은 회사의 12/4 계약(111억)은 선급금 25%였다.</li><li>3년 균등 가정 시 연 약 102억(계산치) = 비티젠 2025 매출의 약 9.8%/년.</li></ol></div>
+        <div class="flow"><h4>거래 구조</h4><div class="node">글로벌 제약사<small>고객명 2029-12-24까지 공시 유보</small></div><div class="arrow"><i></i><span><b>위탁생산 발주</b> 최소 305억, 3년, 선급금 없음</span></div><div class="node">비티젠<small>CMO, 2025 별도 매출 1,037억</small></div><div class="arrow"><i></i><span><b>연결 실적 반영</b> + 자회사의 주요경영사항 공시</span></div><div class="node">동아제약<small>상장 모회사, 공시 제출</small></div></div>
+        <div class="point"><b>포인트</b> "최소 금액 + 증액 옵션" 구조는 수탁사가 하방(최소 매출)을 확보하고 상방은 고객 수요에 맡기는 방식. 선급금이 없는 대신 최소 금액이 가동률 계획의 바닥이 된다. 당사 수주잔고도 최소 보장분과 증액 기대분을 나눠 집계해야 Exit 실사에서 할인되지 않는다.</div>
+        <div class="src"><a href="https://www.specialtimes.co.kr/news/articleView.html?idxno=502098">스페셜타임스 [공시] 2026-12-24 11:36 / 폴리뉴스 2026-12-07(12/4 계약 조건)</a></div>
+      </div>
+    </div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-26</span></div>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">6</div><h2>오늘의 용어</h2><small>glossary.md 미수록 용어만, 예시 1줄 포함</small></div>
+    <div class="terms"><div class="term"><div class="k">자회사 주요경영사항 공시 <span>Subsidiary Material Matters Disclosure</span></div><div class="d">상장 모회사가 주요 자회사의 계약, 투자, 증자 같은 중요한 결정을 대신 공시하는 것. 자회사가 비상장이어도 모회사 투자자 판단에 영향을 주기 때문이다. 동아제약이 비티젠의 CMO 계약을 이 형식으로 냈다.</div><div class="ex">예: 비티젠 매출 1,037억, 계약 305억 → 29.44%로 공시 대상</div></div><div class="term"><div class="k">최소 계약금액 <span>Minimum Contract Value</span></div><div class="d">위탁생산 계약에서 고객이 최소한 이만큼은 발주하기로 약속한 하한 금액. 고객 요청에 따라 늘어날 수 있지만 줄지는 않는다. 공시 금액이 최소치면 실제 매출은 더 클 수 있다.</div><div class="ex">예: 최소 305억, 고객 증액 시 400억 예상이면 최소 보장 비중 76%</div></div><div class="term"><div class="k">매출액 대비 계약 비율 <span>Contract-to-Revenue Ratio</span></div><div class="d">계약금액 ÷ 최근 사업연도 매출액. 단일판매·공급계약 공시 의무 판단 기준(통상 10%, 대규모법인 5%)이자 계약이 회사 규모에 비해 얼마나 큰지 보여준다. 다년 계약은 연 단위로 나눠 봐야 실제 크기가 보인다.</div><div class="ex">예: 305억 ÷ 1,037억 = 29.4%, 3년으로 나누면 연 9.8%</div></div><div class="term"><div class="k">고객 집중도 <span>Customer Concentration</span></div><div class="d">매출 중 상위 고객(1곳, 상위 5곳 등)이 차지하는 비중. 높으면 그 고객 한 곳이 떠날 때 매출이 크게 흔들려 매수자가 가치를 할인한다. 공시 유보로 고객명이 가려지면 외부에서 판단하기 더 어렵다.</div><div class="ex">예: 상위 1개 고객이 매출 30%면, 이탈 시 고정비 때문에 영업이익은 30% 넘게 감소</div></div></div>
+  </section>
+  <section>
+    <div class="sh"><div class="n" style="background:var(--navy)">7</div><h2>제뉴원 시사점</h2></div>
+    <div class="insight"><div class="link">연결 항목<em>Exit / 수율·가동률</em></div><ol><li>비티젠은 매출 29% 규모 계약을 "최소 금액 + 증액 옵션"으로 확보했다. 당사 Exit 자료에서도 수주잔고를 최소 보장분과 증액 기대분으로 나눠 제시해야 매수자가 할인 없이 인정한다 (Exit).</li><li>같은 회사의 계약이 선급금 25%(12/4)와 0%(12/24)로 갈렸다. 당사 수탁 계약 조건(최소 금액, 선급금, 기간)을 고객별 표로 표준화해 가동률 계획과 단가 협상에 연결 (수율·가동률).</li></ol></div>
+  </section>
+  <div class="ft">※ 요약/링크만 제공, 원문 복사 없음. <b>계산치</b>=기사 수치로 작성자가 산출, <b>추정/보도 기준</b>=미확인. 더벨/인베스트조선/마켓인사이트/링크드인은 사용자 수동 입력분만 반영. 별지(주간 글로벌 트렌드)는 월요일에만 포함.</div>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-26</span></div>
+<div class="refband">여기부터 참조 (8 언급 기업, 9 기본 개념)</div>
+  <section class="co">
+    <div class="sh"><div class="n" style="background:#6b7280">8</div><h2>언급 기업</h2><small>참조</small></div>
+    <table class="cotab"><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup><tr><th>회사명</th><th>사업군</th><th>규모</th><th>출현 배경</th><th>당사 관계</th></tr><tr><th><div class="cn">비티젠</div><div class="cm">한국, 비상장(동아제약 자회사), CMO</div></th><td>동아 계열 의약품 위탁생산(CMO) 자회사. 2026년 12/4(111억), 12/24(305억) 등 글로벌 고객 수탁 계약을 연속 공시.</td><td class="sz">2025 별도 매출 1,037억<div class="szsrc">동아제약 자회사 주요경영사항 공시(2026-12-24) 기재값</div></td><td>1 국내 / 5 오늘의 딜: 305억 CMO 계약</td><td><span class="rel comp">경쟁/비교군</span></td></tr><tr><th><div class="cn">동아제약</div><div class="cm">한국, 상장, 제약</div></th><td>일반의약품, 건강기능식품 중심 제약사. 2026-10 동아쏘시오홀딩스와 합병(보도 기준). 비티젠의 모회사로 공시 제출.</td><td class="sz">미조회<div class="szsrc">DART 코드 미등록 (dart_corpcodes.md)</div></td><td>1 국내: 자회사 계약 공시 제출</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">글로벌 제약사(비공개)</div><div class="cm">국적 미공개</div></th><td>비티젠 305억 CMO 계약 상대방. 상호, 제품은 2029-12-24까지 공시 유보.</td><td class="sz">비공개<div class="szsrc">공시 유보</div></td><td>1 국내 / 5 오늘의 딜</td><td><span class="rel cust">고객/잠재고객</span></td></tr><tr><th><div class="cn">삼성바이오로직스</div><div class="cm">한국, KOSPI, 바이오 CDMO</div></th><td>바이오의약품 CDMO. 스위스 펩타이드 CDMO PolyPeptide 인수(약 2.7조, 보도 기준) 진행.</td><td class="sz">2025 연결 매출 4조5,570억, 영업이익 2조692억<div class="szsrc">DART 사업보고서 rcept 20260515001658 (이전 실행 조회값, 금일 재조회 못함)</div></td><td>1 국내 결산: 국내 최대 제약바이오 M&A</td><td><span class="rel comp">경쟁/비교군</span></td></tr><tr><th><div class="cn">PolyPeptide Group</div><div class="cm">스위스, SIX 상장, 펩타이드 CDMO</div></th><td>합성 펩타이드 원료(GLP-1 등) 위탁개발생산. 삼성바이오로직스 공개매수 대상.</td><td class="sz">미조회<div class="szsrc">회사 IR 연차보고서(유럽 상장, 수동 조회 필요)</div></td><td>1 국내 결산: 삼성바이오 2.7조 M&A 대상</td><td><span class="rel ref">참고</span></td></tr><tr><th><div class="cn">한미약품</div><div class="cm">한국, KOSPI, 제약</div></th><td>개량신약, 비만/대사질환 신약 개발사. 국산 첫 GLP-1 비만약 '에페' 허가(2026-10).</td><td class="sz">미조회<div class="szsrc">DART 코드 미등록 (dart_corpcodes.md)</div></td><td>1 국내 결산: 국산 신약, 기술수출 상위사</td><td><span class="rel cust">고객/잠재고객</span></td></tr><tr><th><div class="cn">큐로셀</div><div class="cm">한국, KOSDAQ, 세포치료제</div></th><td>CAR-T 세포치료제 개발사. 국산 첫 CAR-T '림카토' 허가(2026-04).</td><td class="sz">미조회<div class="szsrc">DART 코드 미등록 (dart_corpcodes.md)</div></td><td>1 국내 결산: 국산 신약 4개 중 1</td><td><span class="rel ref">참고</span></td></tr></table>
+    <div class="colegend"><span class="rel cust">고객/잠재고객</span><span class="rel comp">경쟁/비교대상</span><span class="rel pe">PE/투자자</span><span class="rel ref">참고</span>, 규모는 공시 원천(DART 사업/분기보고서 / SEC 10-K/10-Q / 회사 IR)에서만 수집. 원천 없으면 "비공개". 기사/증권사 수치 사용 안 함</div>
+  </section>
+</div>
+<div class="page">
+<div class="mini"><span><b>전략기획팀 Daily Briefing</b></span><span>2026-12-26</span></div>
+    <section class="long">
+    <div class="sh basic"><div class="n">9</div><h2>기본 개념</h2><small>금일 브리핑에 사용된 경영/금융 용어 · 선택</small></div>
+    <div class="basic-intro">A. 금일 용어 정리(정의, 주요 용례, 예시) → B. 심화(정의, 계산 예시 표, 동일 계열 개념 비교, 적용, 문제 - 정답은 버튼). 업계/기술 용어는 각 섹션 하단 각주.</div>
+    <h4 class="bh">A. 용어 정리 <small style="font-weight:500;color:var(--sub)">본문 용어 클릭 시 이동</small></h4>
+    <div class="bterms"><div class="bt" id="t-subdisc"><div class="k">자회사의 주요경영사항 <span>Subsidiary Material Matters Disclosure</span></div><div class="d">상장 모회사가 주요 자회사의 중요 계약, 투자 등을 대신 공시하는 형식. 오늘 동아제약이 비티젠 CMO 계약을 이 형식으로 냈다.</div><div class="u">▸ 거래소 수시공시, 상장 계열사 IR</div><div class="ex">예: 자회사 매출 1,037억 대비 29.44% 계약 → 모회사가 공시</div></div><div class="bt" id="t-mincv"><div class="k">최소 금액 <span>Minimum Contract Value</span></div><div class="d">고객이 최소한 발주하기로 약속한 하한. 고객 요청 시 증액될 수 있다. 비티젠 305억이 최소 금액.</div><div class="u">▸ CMO 수주 공시, 공급계약서</div><div class="ex">예: 최소 305억, 실제 발주 360억이면 증액분 55억</div></div><div class="bt" id="t-ratio"><div class="k">매출액 대비 계약 비율 <span>Contract-to-Revenue Ratio</span></div><div class="d">계약금액 ÷ 최근 사업연도 매출액. 공시 기준이자 계약 크기의 척도. 다년 계약은 연환산 비율도 함께 본다.</div><div class="u">▸ 단일판매·공급계약 공시, 수주 보고</div><div class="ex">예: 305억 ÷ 1,037억 = 29.4%, 연환산 9.8%</div></div><div class="bt" id="t-yubo"><div class="k">공시 유보 <span>Confidential Treatment of Disclosure</span></div><div class="d">계약 상대방 보호 등을 이유로 상호, 금액 등 일부를 정해진 기한까지 공개하지 않는 것. 비티젠은 2029-12-24까지.</div><div class="u">▸ 수주 공시, 라이선스 공시</div><div class="ex">예: 유보 기한 3년 → 2029-12-24 고객명 공개</div></div><div class="bt" id="t-adv"><div class="k">선급금 <span>Advance Payment</span></div><div class="d">계약 직후 고객이 대금 일부를 미리 내는 돈. 비티젠 12/4 계약은 25%, 12/24 계약은 없음.</div><div class="u">▸ 수탁 계약 결제 조건</div><div class="ex">예: 111억 × 25% = 27.8억 선수령</div></div><div class="bt" id="t-techexp"><div class="k">기술수출 <span>Technology Export (Out-licensing)</span></div><div class="d">신약 후보의 개발, 판매 권리를 해외 회사에 넘기고 업프론트, 마일스톤을 받는 계약. 2026년 17건 약 23조(보도 기준).</div><div class="u">▸ 바이오 IR, 연말 결산 기사</div><div class="ex">예: 총액 23조 중 대부분은 조건부 마일스톤</div></div><div class="bt" id="t-yakga"><div class="k">약가제도 개편 <span>Drug Pricing Reform</span></div><div class="d">14년 만의 개편. 제네릭 산정률을 53.55%에서 45%로 낮추고 기등재 약은 2027-04부터 단계 인하.</div><div class="u">▸ 약가 정책, 제약사 실적 전망</div><div class="ex">예: 오리지널 1,000원이면 제네릭 상한 535원 → 450원</div></div><div class="bt" id="t-tariff"><div class="k">관세 <span>Section 232 Pharmaceutical Tariffs</span></div><div class="d">미국 무역확장법 232조 의약품 관세. 특허약 기본 100%, 제네릭 제외(보도 기준).</div><div class="u">▸ 미국향 수출, 생산지 결정</div><div class="ex">예: 특허약 $10M 수출 시 관세 최대 $10M</div></div><div class="bt" id="t-backlog"><div class="k">수주잔고 <span>Backlog</span></div><div class="d">계약은 끝났지만 아직 매출로 잡히지 않은 일감 총액. 아래 계산 예시에서 커버리지 산정에 사용.</div><div class="u">▸ CDMO 실적 발표, Exit 자료</div><div class="ex">예: 잔고 2,850억 ÷ 매출 3,000억 = 0.95년치</div></div></div>
+    <h4 class="bh">B. 심화</h4>
+<div class="concepts"><div class="concept">
+      <div class="ch"><div><b>매출액 대비 계약 비율과 연환산 기여<span>Contract-to-Revenue Ratio / Annualized Contribution</span></b><div class="quote">"최근 매출액 103,733,752,800원 대비 29.44%" <em>- 동아제약 자회사의 주요경영사항 공시(스페셜타임스 보도, 2026-12-24)</em></div></div><span class="time">약 15분</span></div>
+      <div class="cb">
+        <div class="col"><h5>① 정의</h5><p>한 건의 수주 계약이 회사 규모에 비해 얼마나 큰지 보는 지표. 공시 기준(통상 매출 10%, 대규모법인 5%)으로 쓰이지만, 다년 계약은 총액 비율만 보면 과대평가되므로 계약 기간으로 나눈 연환산 기여율, 기존 수주잔고와 합친 커버리지를 함께 본다.</p><h5>계산식</h5><div class="formula">비율 = 계약금액 ÷ 최근 매출 / 연환산 기여 = (계약금액 ÷ 기간) ÷ 매출</div><h5>오늘 수치로</h5><div class="calc">305.3억 ÷ 1,037.3억 = 29.4% / 연 101.8억 ÷ 1,037.3억 = 9.8%/년 (계산치)</div></div>
+        <div class="col"><h5>③ 많이 쓰는 곳, 당사 적용</h5><ul class="uses"><li>수주 공시 해석: 총액 비율이 커도 기간이 길면 연 기여는 작다</li><li>Exit 자료: 수주잔고 ÷ 연매출 = 몇 년치 일감 확보인지(커버리지)</li><li>투자 심의: 증설 라인 캐파 대비 확보 계약 비율로 가동률 바닥 산정</li><li>상장 후 공시 의무: 계약 1건이 매출 10%를 넘으면 단일판매·공급계약 공시</li></ul></div>
+        <div class="example"><h5>①-1 계산 예시: 당사 신규 CMO 계약의 크기와 수주 커버리지 (가정)</h5><div class="exnote">수치는 전부 가정이며 설명용으로 단순화한 모델. 실제 평가에서는 항목별 가정을 실사 자료로 대체.</div>
+          <table><tr><th>단계</th><th>입력값(가정)</th><th>계산</th><th>결과</th><th>설명</th></tr><tr><td class="st">① 계약 비율</td><td>직전 매출 3,000억, 신규 계약 최소 450억</td><td class="f">450 ÷ 3,000</td><td class="r">15.0%</td><td>공시 기준 10% 초과(상장사라면 공시 대상)</td></tr><tr><td class="st">② 연환산 기여</td><td>계약 기간 3년, 균등 발주</td><td class="f">450 ÷ 3 ÷ 3,000</td><td class="r">연 150억, 5.0%</td><td>총액 비율 15%의 1/3</td></tr><tr><td class="st">③ 증액 시나리오</td><td>고객 증액 시 총 600억(가정)</td><td class="f">600 ÷ 3 ÷ 3,000</td><td class="r">연 200억, 6.7%</td><td>최소 보장 비중 450/600 = 75%</td></tr><tr><td class="st">④ 수주잔고 합산</td><td>기존 잔고 2,400억 + 신규 450억</td><td class="f">2,400 + 450</td><td class="r">2,850억</td><td>최소 보장분만 합산</td></tr><tr><td class="st">⑤ 커버리지</td><td>잔고 ÷ 연매출</td><td class="f">2,850 ÷ 3,000</td><td class="r">0.95년치</td><td>1년 미만이면 신규 수주 의존도 높음</td></tr><tr class="total"><td class="st">⑥ 내년 매출 가시성</td><td>잔고 중 1년 내 전환 1,200억 + 신규 150억</td><td class="f">1,350 ÷ 3,000</td><td class="r">45%</td><td>내년 매출의 45%가 이미 계약으로 확보</td></tr></table><div class="inputs"><b>당사에 적용할 때 바꿔 넣을 입력값</b><ul><li>당사 실제 직전 사업연도 매출(별도/연결 구분)</li><li>계약별 기간, 최소 금액, 고객 증액 예상치</li><li>수주잔고 중 1년 내 매출 전환 예정분</li></ul></div></div>
+        <div class="fam"><h5>② 개념 맵: 수주 크기를 보는 지표 패밀리</h5>
+          <table><tr><th>지표</th><th>공식</th><th>언제 쓰나</th><th>한계</th></tr><tr><th>계약/매출 비율</th><td class="f">계약금액 ÷ 최근 매출</td><td>공시 기준, 단건 크기</td><td class="lim">기간 무시 → 다년 계약 과대평가</td></tr><tr><th>연환산 기여율</th><td class="f">(계약 ÷ 기간) ÷ 매출</td><td>연 매출 영향</td><td class="lim">발주가 균등하다는 가정</td></tr><tr><th>수주잔고 커버리지</th><td class="f">잔고 ÷ 연매출</td><td>몇 년치 일감인지</td><td class="lim">최소/옵션분 섞이면 과대</td></tr><tr><th>북투빌</th><td class="f">기간 신규 수주 ÷ 기간 매출</td><td>잔고 증가/감소 추세</td><td class="lim">대형 1건에 크게 흔들림</td></tr><tr><th>최소 보장 비중</th><td class="f">최소 금액 ÷ 예상 총액</td><td>수주의 확실성</td><td class="lim">예상 총액이 추정치</td></tr></table></div>
+        <div class="quiz"><h5>④ 개념 확인 (기초 → 응용 → 당사 적용), 풀어본 뒤 정답 확인</h5><div class="q"><b>Q1.</b> 직전 매출 1,600억 회사가 200억 계약을 맺었다. 계약/매출 비율과 상장사 공시 대상(10% 기준) 여부는?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">200 ÷ 1,600 = 12.5% → 10% 이상이므로 공시 대상(대규모법인이면 5% 기준이라 역시 대상).</div></details></div><div class="q"><b>Q2.</b> 같은 305억 계약이 3년짜리와 5년짜리일 때 연 매출 기여(비티젠 매출 1,037억 기준)를 비교하라.<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">3년: 101.8억(9.8%), 5년: 61.0억(5.9%). 총액 비율은 둘 다 29.4%지만 연 기여는 5년 계약이 40% 작다.</div></details></div><div class="q"><b>Q3.</b> 계산 예시에서 고객이 증액하지 않고 기존 잔고 중 300억 계약이 해지되면 커버리지는? (가정)<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">잔고 2,850 - 300 = 2,550억 ÷ 3,000 = 0.85년치. 최소 보장분 기준으로 관리해야 해지 영향이 바로 보인다.</div></details></div></div><div class="quiz q2"><h5>⑤ 실무 적용 (당사 업무 상황에서 이 개념을 쓰는 법), 모범답안 + 체크포인트</h5><div class="q"><b>P1.</b> [Exit 준비, 가정] 매수자 실사팀이 "올해 수주 총액이 매출의 90%"라는 자료를 보고 가치에 반영하려 한다. 당사(매도 측)가 미리 준비할 것은?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">모범답안: 총액을 최소 보장분/증액 기대분, 계약 기간별 연환산, 고객별로 나눈 표를 먼저 제시한다. 매수자는 어차피 해부하므로 먼저 보여줘야 리트레이드를 막는다.<br>실무 체크포인트: ① 최소 금액 조항 유무 ② 해지, 위약 조건 ③ 상위 5개 고객 비중</div></details></div><div class="q"><b>P2.</b> [고객사 협상, 가정] 신규 고객이 "최소 금액 없이 발주 시마다 단가로만 계약"을 원한다. 동결건조 라인 전용 슬롯을 내줘야 하는 상황에서의 대응은?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">모범답안: 전용 슬롯을 주는 대가로 최소 금액(또는 Take-or-pay) 혹은 슬롯 예약 수수료를 요구하고, 둘 다 어렵다면 선급금 비율을 높인다. 비티젠 12/4(선급금 25%) 대 12/24(최소 금액) 조합이 참고 사례.<br>실무 체크포인트: ① 슬롯 기회비용(다른 고객 매출) ② 최소 금액 미달 시 정산 방식 ③ 원가 상승 시 단가 조정 조항</div></details></div><div class="q"><b>P3.</b> [투자 심의, 가정] 동결건조 라인 증설(연 캐파 매출 400억)을 올리면서 근거로 3년 450억 계약(연 150억)을 제시한다. 위원회가 볼 숫자는?<details><summary><span class="btn">정답/해설 보기</span></summary><div class="ans">모범답안: 확보 계약으로 채우는 가동률 = 150 ÷ 400 = 37.5%. 손익분기 가동률(예: 55%, 가정)까지 남은 18%p를 채울 파이프라인과 수주 확률을 같이 제시해야 한다.<br>실무 체크포인트: ① 램프업 기간 고정비 ② 최소 보장분만으로 본 하방 시나리오 ③ 고객 1곳 집중 위험</div></details></div></div>
+      </div></div></div>
+  </section>
+  <details class="glossary-add"><summary>■ 오늘 추가된 용어 (glossary.md 누적 형식, 생성 작업이 자동 반영)</summary>
+<pre>### 2026-12-26
+| 용어 | 풀이 | 당사 관점 |
+|---|---|---|
+| 자회사 주요경영사항 공시(Subsidiary Material Matters Disclosure) | 상장 모회사가 주요 자회사의 계약, 투자, 증자 같은 중요한 결정을 대신 공시하는 것. 자회사가 비상장이어도 모회사 투자자 판단에 영향을 주기 때문이다. 동아제약이 비티젠의 CMO 계약을 이 형식으로 냈다. | 당사가 상장사에 인수되면 당사 수탁 계약이 매수자 공시로 공개될 수 있다. 계약서에 공시 유보 요청 조항을 미리 둔다 |
+| 최소 계약금액(Minimum Contract Value) | 위탁생산 계약에서 고객이 최소한 이만큼은 발주하기로 약속한 하한 금액. 고객 요청에 따라 늘어날 수 있지만 줄지는 않는다. 공시 금액이 최소치면 실제 매출은 더 클 수 있다. | 수주잔고를 최소 보장분과 증액 기대분으로 나눠 관리해야 Exit 자료의 수주 숫자가 할인 없이 인정된다 |
+| 매출액 대비 계약 비율(Contract-to-Revenue Ratio) | 계약금액 ÷ 최근 사업연도 매출액. 단일판매·공급계약 공시 의무 판단 기준(통상 10%, 대규모법인 5%)이자 계약이 회사 규모에 비해 얼마나 큰지 보여준다. 다년 계약은 연 단위로 나눠 봐야 실제 크기가 보인다. | 수주 보고 시 계약 총액 비율과 연환산 비율을 함께 제시해야 과대평가를 막는다 |
+| 고객 집중도(Customer Concentration) | 매출 중 상위 고객(1곳, 상위 5곳 등)이 차지하는 비중. 높으면 그 고객 한 곳이 떠날 때 매출이 크게 흔들려 매수자가 가치를 할인한다. 공시 유보로 고객명이 가려지면 외부에서 판단하기 더 어렵다. | Exit 실사 1순위 질문. 상위 5개 고객 비중과 계약 잔여기간을 한 표로 준비 |
+</pre></details>
+</div>
+<div class="fab ret" id="retbtn" onclick="goBack()">↩ 원문으로</div><div class="fab top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ 맨 위</div>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest('a.kw');if(!a)return;sessionStorage.setItem('retY',String(window.scrollY));document.getElementById('retbtn').style.display='block';});
+function goBack(){var y=sessionStorage.getItem('retY');if(y!==null){history.replaceState(null,'',location.pathname);window.scrollTo({top:parseInt(y,10),behavior:'smooth'});}document.getElementById('retbtn').style.display='none';}
+</script>
+</body></html>
