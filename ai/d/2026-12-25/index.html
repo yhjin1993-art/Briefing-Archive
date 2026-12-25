@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 교육 데일리 업무용 세팅 4회차 · 경쟁 CDMO 비교표를 공시에서 뽑아 엑셀로</title>
+<link rel="stylesheet" href="../../style.css?v=202612251207">
+</head>
+<body>
+<nav class="ainav"><a class="home" href="../../">AI 교육 데일리</a><a class="on" href="../../">오늘</a><a href="../../archive.html">지난 회차</a><span class="sp"></span><a class="td" href="../../../">Daily Briefing</a></nav>
+<div class="page">
+
+<div class="hd">
+  <div><h1>AI 교육 데일리</h1><div class="sub"><b>경쟁 CDMO 비교표를 공시에서 뽑아 엑셀로</b></div></div>
+  <div class="date"><b>2026-12-25</b><span>금요일 · 업무용 세팅 4회차</span></div>
+</div>
+
+<div class="legend"><span class="lg">도구 색</span><span class="tool tl-claude">Claude</span><span class="tool tl-code">Claude Code</span><span class="tool tl-chatgpt">ChatGPT</span><span class="tool tl-copilot">Copilot</span></div>
+
+<div class="headlines"><div class="hl-title">오늘 한눈에</div>
+<div class="hl s1"><div class="hl-main"><b>비교표는 엑셀 안에서 AI가 채운다</b><span class="act">세팅·기능</span><span class="tool tl-claude">Claude</span><span class="tool tl-copilot">Copilot</span></div><div class="hl-cond">15분 · 유료 요금제</div><div class="hl-mean">엑셀 옆 창에 Claude를 붙이고, 공시 PDF를 첨부해 칸을 채우게 합니다</div></div>
+<div class="hl s7"><div class="hl-main"><b>수주·증설·가동률은 공시 3종에서</b><span class="act">리서치</span><span class="anytool">어느 도구에서나</span></div><div class="hl-cond">30분 · 무료 공개 자료</div><div class="hl-mean">수주는 공급계약 공시, 증설은 시설투자 공시와 IR, 가동률은 사업보고서에서 봅니다</div></div>
+<div class="hl s3"><div class="hl-main"><b>경쟁사 새 공시를 매주 받기</b><span class="act">스킬·커넥터</span><span class="tool tl-claude">Claude</span></div><div class="hl-cond">10분 · 유료 요금제</div><div class="hl-mean">비교표 규칙은 스킬로, 새 공시 확인은 예약 작업으로 굳힙니다</div></div>
+</div>
+
+<!-- 1 세팅·기능 -->
+<section class="s1">
+<div class="sh"><div class="n">1</div><h2>세팅·기능 매뉴얼</h2><small><span class="tool tl-claude">Claude</span>Claude for Excel로 엑셀 안에서 비교표 채우기</small></div>
+
+<div class="item"><div class="tag">왜</div><div>
+<div class="t">비교표는 엑셀에 남아야 팀이 고쳐 쓴다</div>
+<div class="ba">
+<div><h4>채팅에서 표를 받을 때</h4>복사해 엑셀에 붙이고 서식을 다시 맞춥니다. 다음 분기엔 처음부터 다시.</div>
+<div class="a"><h4>엑셀 안에서 시킬 때</h4>열어 둔 비교표 시트에 바로 채웁니다. 다음 분기엔 바뀐 칸만 고치게 합니다.</div>
+</div>
+<ul>
+<li>답에 어느 셀을 근거로 했는지 셀 위치가 붙어 나옵니다</li>
+<li>기존 값을 덮어쓰기 전에는 먼저 묻습니다</li>
+</ul>
+<div class="src"><a href="https://claude.com/docs/office-agents/excel">Use Claude for Excel</a></div>
+</div></div>
+
+<div class="item"><div class="tag">1단계</div><div>
+<div class="t"><span class="step">1</span>엑셀에 Claude 추가 기능 설치</div>
+<ul>
+<li>Microsoft AppSource의 Claude for Microsoft 365 → <span class="num">Get it now</span>(지금 받기)</li>
+<li>엑셀 → 홈 → 추가 기능(맥은 도구 → 추가 기능) → Claude → 로그인</li>
+<li><span class="kw">추가 기능</span><sup class="fn">1</sup>은 Pro, Max, Team, Enterprise에서 됩니다<br><span class="arr">→</span> 윈도우·맥 엑셀과 웹 엑셀 가능. 아이패드, 엑셀 2016·2019는 안 됩니다</li>
+</ul>
+<div class="screen"><div class="bar">Microsoft AppSource · Claude for Microsoft 365</div>
+<div class="row"><span>Claude for Microsoft 365<small>Anthropic · Excel, PowerPoint, Word, Outlook</small></span><span class="btn hit">Get it now</span></div>
+</div>
+<div class="cap">재현 화면 · <a href="https://claude.com/docs/office-agents/excel">실제 안내 보기</a></div>
+<div class="note">회사 PC는 관리자가 막아 두었을 수 있습니다. 회사 엑셀에 설치해도 되는지 먼저 확인하세요.</div>
+</div></div>
+
+<div class="item"><div class="tag">2단계</div><div>
+<div class="t"><span class="step">2</span>옆 창 Settings에 고정 지시를 넣는다</div>
+<ul>
+<li>Claude 옆 창 → <span class="num">Settings</span>(설정) → Instructions(지시) 칸에 붙여 넣기</li>
+<li>엑셀에서 하는 모든 대화에 적용. 웹의 프로젝트 지침과는 따로입니다</li>
+</ul>
+<div class="prompt tl-claude"><button class="copy">복사</button>숫자는 천 단위 쉼표를 넣고, 단위는 숫자 칸에 섞지 말고 옆 "단위" 열에 따로 적어줘.
+표를 만들 때는 맨 오른쪽에 "출처"와 "기준 시점" 열을 꼭 둬.
+이미 값이 있는 칸을 바꿀 때는 바꾸기 전에 무엇을 왜 바꾸는지 먼저 알려줘.</div>
+<div class="screen"><div class="bar">Claude 옆 창 · Settings</div>
+<div class="row"><span>Instructions<small>엑셀의 모든 대화에 적용</small></span><span class="btn hit">붙여 넣기</span></div>
+</div>
+<div class="cap">재현 화면 · <a href="https://claude.com/docs/office-agents/excel">실제 안내 보기</a></div>
+</div></div>
+
+<div class="item"><div class="tag">3단계</div><div>
+<div class="t"><span class="step">3</span>공시 PDF를 첨부해 비교표를 채운다</div>
+<ul>
+<li>새 통합 문서를 열고, 옆 창에 경쟁사 사업보고서 PDF를 첨부한 뒤 붙여 넣기</li>
+<li>처음엔 회사 1곳으로 시험해 칸이 맞는지 본 뒤 늘립니다</li>
+</ul>
+<div class="prompt tl-claude"><button class="copy">복사</button>"경쟁사 비교" 시트를 새로 만들고 첨부한 사업보고서로 채워줘.
+열: 회사 / 생산능력 / 단위 / 가동률 / 가동률 계산 기준 / 수주잔고 / 증설 계획 / 제형별 설비 / 출처(보고서 이름과 쪽) / 기준 시점.
+보고서에 없는 칸은 "공시 없음"이라고 쓰고, 내가 확인할 수 있게 근거가 된 쪽 번호를 적어줘.</div>
+<div class="note">공시처럼 믿을 수 있는 파일만 첨부하세요. 바깥 파일에 <span class="kw">숨은 지시</span><sup class="fn">2</sup>가 있을 수 있어, Claude가 확인을 물으면 내용을 읽고 누르세요.</div>
+<div class="src"><a href="https://claude.com/docs/office-agents/excel">Use Claude for Excel, Prompt injection risk</a></div>
+</div></div>
+
+<div class="item tl-copilot"><div class="tag">4단계</div><div>
+<div class="t"><span class="tool tl-copilot">Copilot</span>회사가 Copilot이면 같은 글을 엑셀 Copilot에</div>
+<ul>
+<li>엑셀 리본의 Copilot 아이콘 → 입력창의 Tools(도구) → <span class="num">Edit with Copilot</span></li>
+<li>예전 이름은 Agent Mode. 업무용 Copilot 라이선스 등에서 됩니다</li>
+<li><span class="tool tl-chatgpt">ChatGPT</span> 쪽은 ChatGPT for Excel 추가 기능이 있습니다(4번 비교 표)<br><span class="arr">→</span> 3단계 글을 그대로 붙여 넣으면 됩니다</li>
+</ul>
+<div class="src"><a href="https://support.microsoft.com/en-us/office/agent-mode-in-excel-a2fd6fe4-97ac-416b-b89a-22f4d1357c7a">Get started with Copilot in Excel</a> · <a href="https://support.microsoft.com/en-us/office/frequently-asked-questions-about-agent-mode-in-excel-1cfd906d-40b4-46be-8e2d-65b893e28a02">Copilot in Excel FAQ</a></div>
+</div></div>
+
+<div class="item"><div class="tag">막힐 때</div><div>
+<div class="t">막히면 이 표부터 보세요</div>
+<table class="tbl">
+<tr><th style="width:38%">증상</th><th>원인과 해결</th></tr>
+<tr><td>추가 기능 목록에 Claude가 없음</td><td>설치 뒤 엑셀을 다시 열기. 회사 PC면 관리자 배포가 필요할 수 있음</td></tr>
+<tr><td>지난 대화가 사라짐</td><td>윈도우 일부에서 알려진 문제. 대화는 그 PC에만 저장되니 결과는 시트에 남기기</td></tr>
+<tr><td>PDF가 길어 일부만 읽음</td><td>"사업의 내용" 부분만 PDF로 따로 저장해 첨부</td></tr>
+<tr><td>칸에 근거 없는 숫자가 들어감</td><td>쪽 번호 열을 보고 원문 대조. 없으면 "공시 없음"으로 고치라고 시키기</td></tr>
+<tr><td>아이패드에서 안 보임</td><td>지원하지 않음. PC나 웹 엑셀에서 열기</td></tr>
+</table>
+<div class="src"><a href="https://claude.com/docs/office-agents/excel">Use Claude for Excel, Current limitations</a></div>
+</div></div>
+
+<ol class="footnotes">
+<li><b>추가 기능</b> 엑셀에 덧붙여 까는 작은 기능. 엑셀 오른쪽에 Claude와 대화하는 창이 생깁니다</li>
+<li><b>숨은 지시</b> 파일 안에 몰래 넣어 둔 문장으로 AI를 엉뚱하게 움직이려는 것. 프롬프트 주입이라고도 부릅니다</li>
+</ol>
+</section>
+
+<!-- 2 리서치 -->
+<section class="s7">
+<div class="sh"><div class="n">2</div><h2>리서치</h2><small>오늘의 질문: 경쟁 CDMO는 얼마나 따오고, 늘리고, 돌리나</small></div>
+
+<div class="item"><div class="tag">질문</div><div>
+<div class="t">"경쟁사 요즘 어때?"를 4칸으로 쪼갠다</div>
+<ul>
+<li>수주: 최근 1년 공급계약 건수, 금액, 계약 기간</li>
+<li>증설과 가동률: 생산능력, 새 공장 시점, 실제로 얼마나 도나</li>
+<li>제형별 설비: 원료 배양, 완제 충전, 프리필드시린지, 동결건조 라인<br><span class="arr">→</span> 네 칸을 회사마다 같은 기준으로 채우면 비교표가 됩니다</li>
+</ul>
+</div></div>
+
+<div class="item"><div class="tag">출처 지도</div><div>
+<div class="t">건별은 수시 공시, 체력은 정기 보고서</div>
+<div class="tblwrap"><table class="tbl wide">
+<tr><th style="width:19%">보고 싶은 것</th><th style="width:22%">어디서</th><th style="width:9%">무료·유료</th><th style="width:12%">갱신</th><th>AI가 직접 보나</th></tr>
+<tr><td>수주 건별 금액, 상대방, 기간</td><td>DART·KIND의 단일판매ㆍ공급계약체결 공시</td><td>무료</td><td>수시</td><td>(가) 공시 제목과 보도는 웹 검색으로 찾음. 금액은 원문으로 대조</td></tr>
+<tr><td>생산능력, 생산실적, 가동률, 수주잔고</td><td>DART 사업보고서·반기보고서의 사업의 내용</td><td>무료</td><td>분기·반기·연</td><td>(나) DART에서 회사 이름 검색 → 정기공시에서 보고서 선택 → 사업의 내용 부분을 PDF로 저장해 올리기. 내려받기 메뉴 이름은 확인 필요</td></tr>
+<tr><td>증설 결정, 투자 금액</td><td>신규시설투자등 공시, 각 사 IR 실적 발표 자료</td><td>무료</td><td>수시·분기</td><td>(가) IR 자료는 회사 홈페이지 PDF. 웹에서 못 읽으면 (나)로 받아 올리기</td></tr>
+<tr><td>제형별 설비, 라인 구성</td><td>각 사 IR 자료, 회사 소개 자료</td><td>무료</td><td>회사마다</td><td>(가) 회사가 공개한 만큼만. 없으면 빈칸</td></tr>
+<tr><td>글로벌 점유율, 경쟁사 가동률 추정</td><td>시장조사 회사 보고서</td><td>유료</td><td>보고서마다</td><td>(다) 회사가 구독 중이면 파일 올리기, 아니면 공개 요약만</td></tr>
+</table></div>
+<div class="src">DART는 금융감독원, KIND는 한국거래소 공시 사이트. 공시 이름과 정정 공시 존재는 언론 보도 검색으로 확인(2차 출처) · <a href="https://dart.fss.or.kr">DART</a> · <a href="https://kind.krx.co.kr">KIND</a></div>
+</div></div>
+
+<div class="item"><div class="tag">프롬프트</div><div>
+<div class="t">리서치를 켜고 그대로 붙여 넣기<span class="anytool">어느 도구에서나</span></div>
+<ul>
+<li>Claude는 리서치, <span class="tool tl-chatgpt">ChatGPT</span>는 심층 리서치, <span class="tool tl-copilot">Copilot</span>은 Researcher에서 씁니다(1회차)</li>
+</ul>
+<div class="prompt"><button class="copy">복사</button>국내 상장 CDMO [회사 1: ], [회사 2: ], [회사 3: ]의 경쟁 현황을 조사해줘.
+
+[범위] 2025년 1월~지금. 국내 상장사 공시와 각 사 IR 자료. 원료·완제·바이오의약품 모두.
+[결과 표의 열] 회사 / 생산능력 / 단위 / 가동률 / 가동률 계산 기준 / 최근 1년 공급계약 건수와 합계 / 증설 계획(규모, 가동 예정) / 제형별 설비 / 출처 / 기준 시점
+
+[규칙]
+1. 숫자마다 출처 이름, 기준 연도, 단위를 적어라.
+2. 공급계약은 공시 원문을 우선하고, 정정 공시가 있으면 정정된 금액을 쓰고 그 사실을 적어라.
+3. 출처끼리 숫자가 다르면 둘 다 적고 차이 이유를 추정이라고 밝혀 적어라.
+4. 확인 못 한 칸은 비워 두고 지어내지 마라.
+
+표 아래에 "누가 수주를 늘리고 있고, 누가 설비가 남는가"를 결론 두 줄로 써줘.</div>
+</div></div>
+
+<div class="item"><div class="tag">검증</div><div>
+<div class="t">가동률은 분모부터 맞춘다</div>
+<ul>
+<li>가동률은 리터, 배치, 생산 금액 등 회사마다 계산 기준이 다릅니다</li>
+<li>예: 삼성바이오로직스 2026년 상반기 가동률 <span class="num">69.9%</span>(보도 기준)</li>
+<li>공급계약 금액은 계약 기간 전체 총액이라 연 매출과 바로 비교 못 함<br><span class="arr">→</span> "가동률 계산 기준" 열이 비면 원문 표의 머리글을 직접 확인</li>
+</ul>
+<div class="src">가동률은 언론 보도로 확인(2차 출처, 반기보고서 원문 대조 권장) · <a href="https://ibtomato.com/ExternalView.aspx?no=19285&amp;type=1">IB토마토, 2026년 8월 25일</a></div>
+</div></div>
+
+<div class="item"><div class="tag">결과물</div><div>
+<div class="t">결과는 이 틀 한 장으로 받는다</div>
+<div class="tblwrap"><table class="tbl wide">
+<tr><th style="width:18%">회사</th><th>생산능력</th><th>가동률(기준)</th><th>최근 1년 공급계약</th><th>증설 계획</th><th>제형별 설비</th><th>출처</th></tr>
+<tr><td>삼성바이오로직스</td><td>78.4만 리터</td><td>69.9%(26년 상반기)</td><td>(빈칸)</td><td>(빈칸)</td><td>(빈칸)</td><td>보도, 원문 확인 필요</td></tr>
+<tr><td>A사</td><td>(빈칸)</td><td>(빈칸)</td><td>(빈칸)</td><td>(빈칸)</td><td>(빈칸)</td><td>사업보고서</td></tr>
+<tr><td>B사</td><td>(빈칸)</td><td>(빈칸)</td><td>(빈칸)</td><td>(빈칸)</td><td>(빈칸)</td><td>사업보고서</td></tr>
+</table></div>
+<ul><li>표 아래 두 줄: 수주가 늘어나는 곳, 설비가 남는 곳과 우리에게 주는 뜻</li></ul>
+<div class="src">생산능력 78.4만 리터는 보도로 확인(2차 출처, 기사 날짜와 원문 확인 필요) · <a href="https://kormedi.com/?p=2713778">코메디닷컴</a></div>
+</div></div>
+</section>
+
+<!-- 3 프롬프트 -->
+<section class="s2">
+<div class="sh"><div class="n">3</div><h2>고수의 프롬프트</h2><small>Anthropic 공식 프롬프트 가이드에서</small></div>
+
+<div class="item"><div class="tag">프롬프트 1</div><div>
+<div class="t">숫자를 뽑기 전에 원문 문장부터 옮기게<span class="anytool">어느 도구에서나</span></div>
+<div class="prompt"><button class="copy">복사</button>첨부한 사업보고서에서 생산능력, 생산실적, 가동률, 수주에 관한 문장과 표를 먼저 원문 그대로 옮겨 적어줘. 쪽 번호도 함께.
+그다음, 옮겨 적은 내용만 근거로 비교표의 해당 회사 줄을 채워줘.
+옮겨 적은 내용에 없는 칸은 "공시 없음"으로 둬.</div>
+<div class="why"><div class="wh">잘 먹히는 이유</div><ul>
+<li>가이드: 긴 문서는 관련 부분을 먼저 인용하게 하면 핵심에 집중한다</li>
+<li>근거 문장이 화면에 남아 원문 대조가 빨라집니다</li>
+<li>인용 밖의 숫자가 끼어들 틈이 줄어듭니다</li>
+</ul></div>
+<div class="src"><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Anthropic 프롬프트 가이드, Ground responses in quotes</a></div>
+</div></div>
+
+<div class="item"><div class="tag">업무 변형</div><div>
+<div class="t">"왜 그런가"는 가설 여러 개로 받는다<span class="anytool">어느 도구에서나</span></div>
+<div class="prompt"><button class="copy">복사</button>[회사 이름: ]의 가동률이 낮아진 이유를 조사해줘.
+가설을 3개 이상 세우고(예: 새 공장 가동 초기, 수주 감소, 고객사 품목 변경), 가설마다 뒷받침하는 공시나 보도, 반대 근거, 확신 정도(높음·보통·낮음)를 표로 정리해줘.
+마지막에 가장 그럴듯한 가설 1개와 확인하려면 다음에 볼 자료를 적어줘.</div>
+<div class="why"><div class="wh">잘 먹히는 이유</div><ul>
+<li>가이드는 복잡한 리서치에서 경쟁 가설을 세우고 확신도를 적으라고 권합니다</li>
+<li>한 가지 이유로 몰아가는 답을 막습니다</li>
+<li>"다음에 볼 자료"가 나와 회의 전 확인 목록이 됩니다</li>
+</ul></div>
+<div class="src"><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Anthropic 프롬프트 가이드, Research and information gathering</a></div>
+</div></div>
+
+<div class="item"><div class="tag">활용법</div><div>
+<div class="t">"하지 마" 대신 "이렇게 해"로 쓴다</div>
+<ul>
+<li>가이드는 하지 말 것보다 할 것을 말하라고 권합니다</li>
+<li>"추정하지 마" 보다 아래처럼 빈칸에 쓸 말을 정해 주면 표가 깔끔합니다</li>
+</ul>
+<div class="prompt"><button class="copy">복사</button>공시에서 찾은 숫자는 그대로 쓰고, 공시에 없으면 "공시 없음", 보도에서만 찾았으면 숫자 뒤에 "(보도)"라고 붙여줘.</div>
+<div class="src"><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Anthropic 프롬프트 가이드, Control the format of responses</a></div>
+</div></div>
+</section>
+
+<!-- 4 스킬·커넥터 -->
+<section class="s3">
+<div class="sh"><div class="n">4</div><h2>Skills · 커넥터</h2><small>비교 기준을 굳히고, 새 공시를 매주 받기</small></div>
+
+<div class="item"><div class="tag">스킬</div><div>
+<div class="t"><span class="tool tl-claude">Claude</span>"경쟁사 비교표" 스킬을 대화로 만든다</div>
+<ul>
+<li>새 채팅에 아래 글을 붙여 넣으면 Claude가 질문하며 스킬을 만들어 줍니다</li>
+<li>만든 스킬은 엑셀 옆 창에서도 켜 두면 알아서 씁니다</li>
+</ul>
+<div class="prompt tl-claude"><button class="copy">복사</button>"경쟁사 비교표" 스킬을 만들어줘.
+하는 일: CDMO 회사의 공시나 IR 자료를 받으면 회사 / 생산능력 / 단위 / 가동률 / 가동률 계산 기준 / 공급계약 / 증설 계획 / 제형별 설비 / 출처 / 기준 시점 열로 한 줄을 채운다. 없는 칸은 "공시 없음".
+언제 쓰나: 내가 "경쟁사 비교", "비교표에 추가"라고 하거나 사업보고서를 올릴 때.
+만들기 전에 나에게 필요한 것을 먼저 물어봐줘.</div>
+<div class="src"><a href="https://support.claude.com/en/articles/12599426-how-to-create-a-skill-with-claude-through-conversation">How to create a skill with Claude through conversation</a> · <a href="https://claude.com/docs/office-agents/excel">Claude for Excel, Connectors and Skills</a></div>
+</div></div>
+
+<div class="item"><div class="tag">커넥터</div><div>
+<div class="t"><span class="tool tl-claude">Claude</span>경쟁사 새 공시를 예약 작업으로 매주</div>
+<ul>
+<li>데스크톱 앱의 <span class="num">Scheduled</span>(예약)에 아래 글을 넣습니다</li>
+<li>예약은 내 컴퓨터가 켜져 있고 앱이 열려 있을 때 돕니다</li>
+</ul>
+<div class="prompt tl-claude"><button class="copy">복사</button>매주 월요일 오전 9시에 웹 검색으로 [회사 1: ], [회사 2: ], [회사 3: ]의 지난 7일 공시와 보도를 찾아줘.
+단일판매ㆍ공급계약체결, 신규시설투자등, 정정 공시만 골라 회사 / 공시 이름 / 날짜 / 금액 / 상대방 / 원문 링크 표로.
+새 공시가 없으면 "변동 없음" 한 줄만. 보도에서만 찾은 것은 "(보도)"라고 표시해줘.</div>
+<div class="note">회사 내부 자료는 회사가 허용한 도구와 요금제에서만 다루세요. 오늘 보는 공시는 공개 자료입니다.</div>
+<div class="src"><a href="https://claude.com/docs/cowork/scheduled-tasks">Schedule recurring tasks</a></div>
+</div></div>
+
+<div class="item"><div class="tag">비교</div><div>
+<div class="t">세 도구의 엑셀 안 AI</div>
+<div class="tblwrap"><table class="tbl wide">
+<tr><th style="width:15%">도구</th><th style="width:24%">기능 이름</th><th style="width:31%">어디서</th><th>되는 요금제</th></tr>
+<tr class="tl-claude"><td><span class="tool tl-claude">Claude</span></td><td>Claude for Excel</td><td>AppSource에서 설치 → 엑셀 홈 → 추가 기능</td><td>Pro, Max, Team, Enterprise</td></tr>
+<tr class="tl-chatgpt"><td><span class="tool tl-chatgpt">ChatGPT</span></td><td>ChatGPT for Excel</td><td>엑셀 추가 기능으로 설치(구글 시트도 있음)</td><td>모든 요금제. Free와 Go는 사용량 제한</td></tr>
+<tr class="tl-copilot"><td><span class="tool tl-copilot">Copilot</span></td><td>Copilot in Excel, Edit with Copilot(예전 Agent Mode)</td><td>리본 Copilot 아이콘 → Tools → Edit with Copilot</td><td>업무용 Copilot 라이선스, Microsoft 365 Personal·Family·Premium. 회사 설정에 따라 다름</td></tr>
+</table></div>
+<div class="src"><a href="https://claude.com/docs/office-agents/excel">Claude for Excel</a> · <a href="https://help.openai.com/en/articles/20001063-chatgpt-for-excel-and-google-sheets">ChatGPT for Excel and Google Sheets</a> · <a href="https://support.microsoft.com/en-us/office/frequently-asked-questions-about-agent-mode-in-excel-1cfd906d-40b4-46be-8e2d-65b893e28a02">Copilot in Excel FAQ</a></div>
+</div></div>
+</section>
+
+<!-- 5 실습 -->
+<section class="s4">
+<div class="sh"><div class="n">5</div><h2>실습</h2><small>"시장 리서치" 프로젝트와 엑셀에서</small></div>
+
+<div class="item"><div class="tag">5분</div><div>
+<div class="t">비교할 경쟁사 목록부터 정한다<span class="anytool">어느 도구에서나</span></div>
+<div class="prompt"><button class="copy">복사</button>국내 상장 CDMO 중 바이오의약품 위탁생산, 완제의약품 위탁생산을 하는 회사를 각각 찾아 표로 정리해줘.
+열: 회사 / 상장 시장 / 주력(원료·완제·바이오) / 대표 제형 / 근거 공시나 IR 자료 링크.
+공시나 회사 자료로 확인한 것만 쓰고, 확인 못 한 칸은 비워 둬.</div>
+<ul><li><span class="arr">→</span> 완료 기준: 비교할 3곳을 골라 프로젝트 기준 자료에 올렸다</li></ul>
+</div></div>
+
+<div class="item"><div class="tag">15분</div><div>
+<div class="t"><span class="tool tl-claude">Claude</span>1곳의 사업보고서로 비교표 첫 줄 채우기</div>
+<div class="prompt tl-claude"><button class="copy">복사</button>첨부한 [회사 이름: ] 사업보고서에서 생산능력, 가동률과 계산 기준, 수주잔고, 증설 계획, 제형별 설비에 관한 문장을 먼저 쪽 번호와 함께 그대로 옮겨 적어줘.
+그다음 "경쟁사 비교" 시트에 이 회사 줄을 채우고, 칸마다 근거 쪽 번호를 출처 열에 적어줘.
+없는 칸은 "공시 없음".</div>
+<ul><li><span class="arr">→</span> 완료 기준: 가동률 칸 하나를 원문 쪽에서 눈으로 맞춰 봤다</li></ul>
+</div></div>
+</section>
+
+<!-- 6 새 소식 -->
+<section class="s5">
+<div class="sh"><div class="n">6</div><h2>새 소식</h2><small>지난 영업일 이후, 세 도구 모두 확인</small></div>
+
+<div class="item tl-claude"><div class="tag tl-claude">Claude</div><div>
+<div class="t">새 발표 없음(최신 12/22)</div>
+<ul>
+<li>12/22: 프로젝트끼리 메시지 주고받기(베타, 2회차 소개)</li>
+</ul>
+<div><span class="arr">→</span> <span class="use m">쓸모 보통</span> 오늘은 새 기능 대신 1번 섹션 엑셀 추가 기능부터</div>
+<div class="src"><a href="https://claude.com/changelog">Claude 변경 로그</a></div>
+</div></div>
+
+<div class="item tl-chatgpt"><div class="tag tl-chatgpt">ChatGPT</div><div>
+<div class="t">글로 소리를 만드는 기능 출시(12/23)</div>
+<ul>
+<li>효과음, 배경음, 음악, 말소리를 글로 시켜 만듭니다. 유료 요금제, 웹·데스크톱</li>
+<li>같은 날 GPT-5.6 Sol, Terra 모델이 ChatGPT에서 빠졌습니다</li>
+</ul>
+<div><span class="arr">→</span> <span class="use l">쓸모 낮음</span> 시장 리서치와 거리가 멉니다. 쓰던 모델이 사라졌다면 다른 모델을 고르세요</div>
+<div class="src"><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></div>
+</div></div>
+
+<div class="item tl-copilot"><div class="tag tl-copilot">Copilot</div><div>
+<div class="t">새 발표 없음(최신 12/15)</div>
+<ul>
+<li>12/15: Researcher 보고서를 PowerPoint, PDF 등으로 내보내기(1회차 소개)</li>
+</ul>
+<div><span class="arr">→</span> <span class="use m">쓸모 보통</span> 오늘 비교표 결론을 Researcher로 정리해 PowerPoint로 받을 수 있습니다</div>
+<div class="src"><a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes">Microsoft 365 Copilot 릴리스 노트</a></div>
+</div></div>
+</section>
+
+<!-- 7 마무리 -->
+<section class="s6">
+<div class="sh"><div class="n">7</div><h2>마무리</h2></div>
+<div class="insight"><div class="link">오늘 정리<em>4회차</em></div><div>
+<ol>
+<li>비교표는 엑셀 옆 창의 Claude(또는 엑셀 Copilot)에게 공시 PDF를 주고 채우게 합니다</li>
+<li>수주는 공급계약 공시, 증설은 시설투자 공시와 IR, 가동률은 사업보고서에서 봅니다</li>
+<li>가동률은 계산 기준을, 계약 금액은 계약 기간을 함께 적어야 비교가 됩니다</li>
+</ol>
+<div class="next"><b>다음 회차</b> 글로벌 수요의 선행지표: 해외 허가와 임상 파이프라인으로 앞으로 늘 제형·품목 보기</div>
+<div class="prog"><span>로드맵 <b>4</b> / 10회</span><span>업무용 세팅 시리즈</span></div>
+</div></div>
+</section>
+
+<div class="ft">출처
+<ol>
+<li><a href="https://claude.com/docs/office-agents/excel">Claude, Use Claude for Excel</a> · <a href="https://support.claude.com/en/articles/12599426-how-to-create-a-skill-with-claude-through-conversation">대화로 스킬 만들기</a> · <a href="https://claude.com/docs/cowork/scheduled-tasks">Schedule recurring tasks</a> · <a href="https://claude.com/changelog">Claude 변경 로그</a></li>
+<li><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Anthropic, Prompting best practices</a></li>
+<li><a href="https://help.openai.com/en/articles/20001063-chatgpt-for-excel-and-google-sheets">OpenAI, ChatGPT for Excel and Google Sheets</a> · <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></li>
+<li><a href="https://support.microsoft.com/en-us/office/agent-mode-in-excel-a2fd6fe4-97ac-416b-b89a-22f4d1357c7a">Microsoft, Get started with Copilot in Excel</a> · <a href="https://support.microsoft.com/en-us/office/frequently-asked-questions-about-agent-mode-in-excel-1cfd906d-40b4-46be-8e2d-65b893e28a02">Copilot in Excel FAQ</a> · <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes">Copilot 릴리스 노트</a></li>
+<li><a href="https://dart.fss.or.kr">금융감독원 DART</a> · <a href="https://kind.krx.co.kr">한국거래소 KIND</a></li>
+<li><a href="https://ibtomato.com/ExternalView.aspx?no=19285&amp;type=1">IB토마토, 삼성바이오로직스 가동률 보도(2026.8.25)</a> · <a href="https://kormedi.com/?p=2713778">코메디닷컴, 삼성바이오로직스 생산능력 보도</a></li>
+</ol>
+</div>
+
+</div>
+<script>
+document.querySelectorAll('.prompt .copy').forEach(function(b){b.addEventListener('click',function(){var t=b.parentNode.cloneNode(true);t.querySelector('.copy').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.classList.add('done');setTimeout(function(){b.textContent='복사';b.classList.remove('done')},1500)})})});
+</script>
+</body>
+</html>
