@@ -143,5 +143,26 @@
   ],
   "next": "글로벌 수요의 선행지표: 해외 허가와 임상 파이프라인으로 앞으로 늘 제형·품목 보기",
   "path": "d/2026-12-25/"
+ },
+ {
+  "series": 2,
+  "date": "2026-12-28",
+  "no": 5,
+  "weekday": "월",
+  "title": "해외 허가와 임상으로 다음 수요 미리 보기",
+  "feature": "ChatGPT 심층 리서치(Deep research)를 Sites로 FDA·EMA·ClinicalTrials.gov에 좁히기, 받은 보고서를 Claude 프로젝트에 모으기",
+  "research": "2~3년 뒤 어느 제형의 위탁 수요가 늘까: FDA 신약 허가·Drugs@FDA·Purple Book·EMA CHMP 요약·ClinicalTrials.gov 3상을 제형별로 다시 세기. 검증: 허가 건수의 집계 기관(CDER 46, CBER 포함 58) 맞추기",
+  "prompts": [
+   "자료를 말머리로 나눠 한 번에 준다(Long context prompting)",
+   "\"모르는 것\" 목록을 따로 받는다(Research and information gathering)",
+   "심층 리서치는 질문을 구체적으로 한 번에(OpenAI Deep research)"
+  ],
+  "skill": "선행지표 메모 스킬(대화로 만들기)",
+  "connector": "Clinical Trials 커넥터(ClinicalTrials.gov)",
+  "terms": [
+   "커넥터"
+  ],
+  "next": "정기 리서치 자동화: 예약 작업으로 주간 시장 메모 받기, 리서치 순서를 스킬로 굳히기",
+  "path": "d/2026-12-28/"
  }
 ]
