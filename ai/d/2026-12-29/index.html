@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 교육 데일리 업무용 세팅 6회차 · 주간 시장 메모를 예약 작업으로 매주 받기</title>
+<link rel="stylesheet" href="../../style.css?v=202612281210">
+</head>
+<body>
+<nav class="ainav"><a class="home" href="../../">AI 교육 데일리</a><a class="on" href="../../">오늘</a><a href="../../archive.html">지난 회차</a><span class="sp"></span><a class="td" href="../../../">Daily Briefing</a></nav>
+<div class="page">
+
+<div class="hd">
+  <div><h1>AI 교육 데일리</h1><div class="sub"><b>주간 시장 메모를 예약 작업으로 매주 받기</b></div></div>
+  <div class="date"><b>2026-12-29</b><span>화요일 · 업무용 세팅 6회차</span></div>
+</div>
+
+<div class="legend"><span class="lg">도구 색</span><span class="tool tl-claude">Claude</span><span class="tool tl-code">Claude Code</span><span class="tool tl-chatgpt">ChatGPT</span><span class="tool tl-copilot">Copilot</span></div>
+
+<div class="headlines"><div class="hl-title">오늘 한눈에</div>
+<div class="hl s1"><div class="hl-main"><b>리서치를 예약 작업으로 매주 돌린다</b><span class="act">세팅·기능</span><span class="tool tl-claude">Claude</span></div><div class="hl-cond">15분 · Pro 이상 유료 요금제</div><div class="hl-mean">월요일 아침마다 지난주 시장 변화를 Claude가 알아서 조사해 둡니다</div></div>
+<div class="hl s7"><div class="hl-main"><b>주간 메모는 "바뀐 것만" 받는다</b><span class="act">리서치</span><span class="anytool">어느 도구에서나</span></div><div class="hl-cond">20분 · 무료 공개 자료</div><div class="hl-mean">수출 잠정치, 경쟁사 공시, 해외 허가 세 줄기만 매주 확인합니다</div></div>
+<div class="hl s3"><div class="hl-main"><b>리서치 순서를 스킬로 굳힌다</b><span class="act">스킬·커넥터</span><span class="tool tl-claude">Claude</span></div><div class="hl-cond">10분 · 유료 요금제</div><div class="hl-mean">스킬로 굳혀 두면 예약 작업이 매주 같은 순서와 표 모양으로 씁니다</div></div>
+</div>
+
+<!-- 1 세팅·기능 -->
+<section class="s1">
+<div class="sh"><div class="n">1</div><h2>세팅·기능 매뉴얼</h2><small><span class="tool tl-claude">Claude</span>예약 작업(Scheduled tasks)으로 주간 리서치 돌리기</small></div>
+
+<div class="item"><div class="tag">왜</div><div>
+<div class="t">매주 하는 조사는 사람이 시키지 않는다</div>
+<div class="ba">
+<div><h4>지금</h4>월요일마다 같은 질문을 붙여 넣고, 바쁜 주에는 건너뜁니다.</div>
+<div class="a"><h4>예약 작업 후</h4>정해 둔 시각에 Claude가 조사해 두고, 출근해서 결과만 읽습니다.</div>
+</div>
+<ul>
+<li>클라우드에서 돌아서 컴퓨터가 꺼져 있어도 됩니다</li>
+<li>1회차에서 자리만 잡아 둔 기능에 오늘 실제 일을 얹습니다</li>
+</ul>
+<div class="src"><a href="https://claude.com/docs/cowork/scheduled-tasks">Schedule recurring tasks</a></div>
+</div></div>
+
+<div class="item tl-claude"><div class="tag">1단계</div><div>
+<div class="t"><span class="step">1</span>대화에서 한 번 돌려 보고 그 자리에서 예약</div>
+<ul>
+<li>2번 섹션 프롬프트를 먼저 보통 대화로 한 번 돌려 결과를 봅니다</li>
+<li>마음에 들면 같은 대화에 "매주 월요일 오전 8시에 이걸 돌려줘"</li>
+<li>Claude가 이름·일정·지침을 보여 주면 확인하고 <span class="num">Schedule</span>(예약)<br><span class="arr">→</span> Claude가 세부 사항을 먼저 물어볼 수 있습니다</li>
+</ul>
+<div class="screen"><div class="bar">Claude · 예약 확인</div>
+<div class="row"><span>주간 시장 메모<small>매주 월요일 오전 8:00 · 지침 확인</small></span><span class="btn hit">Schedule</span></div>
+</div>
+<div class="cap">재현 화면 · <a href="https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork">실제 안내 보기</a></div>
+</div></div>
+
+<div class="item tl-claude"><div class="tag">2단계</div><div>
+<div class="t"><span class="step">2</span>직접 채우려면 Scheduled에서 새로 만든다</div>
+<ul>
+<li>왼쪽 <span class="num">Scheduled</span>(예약) → New task(새 작업) → Set up manually(직접 설정)</li>
+<li>채울 칸: 이름, 지침, <span class="kw">승인 방식</span><sup class="fn">1</sup>, 빈도(매시간·매일·매주·평일·수동), 모델(선택)</li>
+<li>왼쪽에 Scheduled가 없으면 주소창에 claude.ai/scheduled-task<br><span class="arr">→</span> 폴더는 고르지 마세요. 고르면 컴퓨터가 켜져 있을 때만 돕니다</li>
+</ul>
+<div class="screen"><div class="bar">Create scheduled task(예약 작업 만들기)</div>
+<div class="row"><span>이름: 주간 시장 메모<small>빈도: Weekly(매주) · 월요일 8:00</small></span><span class="btn hit">Save</span></div>
+</div>
+<div class="cap">재현 화면 · <a href="https://claude.com/docs/cowork/scheduled-tasks">실제 안내 보기</a></div>
+</div></div>
+
+<div class="item tl-claude"><div class="tag">3단계</div><div>
+<div class="t"><span class="step">3</span>지침에 필요한 것을 전부 적는다</div>
+<ul>
+<li>실행할 때마다 새로 시작하므로 지난 대화를 기억하지 못합니다</li>
+<li>볼 사이트 주소, 표의 열, 기간 계산법을 지침 안에 다 넣습니다</li>
+<li>수동 승인일 때는 지침에 적힌 주소나 검색으로 찾은 페이지만 엽니다<br><span class="arr">→</span> 2번 섹션 프롬프트에 주소를 넣어 둔 이유입니다</li>
+</ul>
+<div class="src"><a href="https://claude.com/docs/cowork/scheduled-tasks">Tools a task can use</a></div>
+</div></div>
+
+<div class="item tl-claude"><div class="tag">4단계</div><div>
+<div class="t"><span class="step">4</span>"지금 실행"으로 시험하고 결과를 옮긴다</div>
+<ul>
+<li>Scheduled 화면에서 작업을 열어 지금 실행(Run now)으로 바로 시험</li>
+<li>실행마다 결과가 따로 남고, 지난 실행과 다음 실행이 목록으로 보입니다</li>
+<li>작업을 지우면 결과도 함께 지워질 수 있으니 좋은 메모는 따로 저장<br><span class="arr">→</span> "시장 리서치" 프로젝트 기준 자료에 매주 올려 두기</li>
+</ul>
+<div class="screen"><div class="bar">Scheduled · 주간 시장 메모</div>
+<div class="row"><span>지난 실행 12/28 월 8:00 완료<small>다음 실행 1/4 월 8:00</small></span><span class="btn hit">Run now</span></div>
+</div>
+<div class="cap">재현 화면</div>
+</div></div>
+
+<div class="item"><div class="tag">막힐 때</div><div>
+<div class="t">막히면 이 표부터 보세요</div>
+<table class="tbl">
+<tr><th style="width:38%">증상</th><th>원인과 해결</th></tr>
+<tr><td>Scheduled 메뉴가 없음</td><td>무료 요금제에는 없음. 유료면 claude.ai/scheduled-task 로 들어가기</td></tr>
+<tr><td>회사 계정에서 안 보임</td><td>Team·Enterprise는 관리자가 예약 작업을 켜야 함</td></tr>
+<tr><td>실행이 멈춰 기다림</td><td>커넥터를 "Always ask"(항상 묻기)로 두면 답을 기다리거나 그 도구 없이 끝남(4번 섹션)</td></tr>
+<tr><td>컴퓨터를 끄면 안 돎</td><td>폴더를 골랐거나 "Require this computer"(이 컴퓨터 필요)가 켜짐. 끄거나 Move to cloud(클라우드로 옮기기)</td></tr>
+</table>
+<div class="note">예약 작업은 보는 사람 없이 돕니다. 메일 보내기, 민감한 회사 파일 다루기처럼 되돌리기 어려운 일은 맡기지 마세요.</div>
+<div class="src"><a href="https://claude.com/docs/cowork/scheduled-tasks">Schedule recurring tasks</a> · <a href="https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork">Schedule recurring tasks in Claude Cowork</a></div>
+</div></div>
+
+<ol class="footnotes">
+<li><b>승인 방식</b> 예약 실행 중 Claude가 도구를 쓸 때마다 물을지(Manual, 수동) 묻지 않고 쓸지(Auto, 자동) 정하는 칸. Claude가 대화로 만든 작업은 회사가 허용하면 자동으로 시작합니다</li>
+</ol>
+</section>
+
+<!-- 2 리서치 -->
+<section class="s7">
+<div class="sh"><div class="n">2</div><h2>리서치</h2><small>오늘의 질문: 매주 무엇을 보면 시장 변화를 놓치지 않을까</small></div>
+
+<div class="item"><div class="tag">질문</div><div>
+<div class="t">주간 메모는 세 줄기만 본다</div>
+<ul>
+<li>숫자: 수출 잠정치와 월간 수출입동향의 의약품·바이오헬스</li>
+<li>경쟁: 국내 CDMO의 공급계약, 시설투자 공시</li>
+<li>해외: FDA 신약 허가, EMA 월례 회의 권고<br><span class="arr">→</span> 지난 5회차에서 배운 출처를 주 단위로 다시 도는 것입니다</li>
+</ul>
+</div></div>
+
+<div class="item"><div class="tag">출처 지도</div><div>
+<div class="t">언제 무엇이 나오는지 달력부터 맞춘다</div>
+<div class="tblwrap"><table class="tbl wide">
+<tr><th style="width:19%">보고 싶은 것</th><th style="width:22%">어디서</th><th style="width:9%">무료·유료</th><th style="width:14%">갱신</th><th>AI가 직접 보나</th></tr>
+<tr><td>열흘 단위 수출 속보</td><td>관세청 수출입 현황 잠정치(보도자료)</td><td>무료</td><td>매월 11일·21일, 다음 달 1일</td><td>(가) 총액과 주요 품목은 읽음. 의약품 세부는 (나) 수출입무역통계에서 품목 골라 엑셀로(2회차 방법)</td></tr>
+<tr><td>월간 바이오헬스 수출</td><td>산업통상부 월간 수출입동향(정책브리핑에도 게재)</td><td>무료</td><td>매월 1일 무렵</td><td>(가) 웹 검색·리서치로 읽음</td></tr>
+<tr><td>확정된 월 실적</td><td>관세청 수출입무역통계 확정치</td><td>무료</td><td>매월 15일(전월분)</td><td>(나) 품목·기간 고르기 → 조회 → 엑셀 내려받아 올리기</td></tr>
+<tr><td>의약품 수출 흐름과 전망</td><td>한국보건산업진흥원 보건산업 수출 동향</td><td>무료</td><td>분기·연간</td><td>(가) 보고서와 보도자료를 읽음</td></tr>
+<tr><td>경쟁사 수주·증설</td><td>DART 단일판매ㆍ공급계약체결, 신규시설투자 공시</td><td>무료</td><td>수시</td><td>(가) 검색으로 읽음. 빠짐없이 보려면 (나) 공시 검색에서 보고서명과 기간 고르기</td></tr>
+<tr><td>해외 허가</td><td>FDA Novel Drug Approvals, EMA CHMP 회의 요약</td><td>무료</td><td>수시, EMA는 매월</td><td>(가) 웹 검색·리서치로 읽음</td></tr>
+<tr><td>처방·판매 데이터, 시장 보고서</td><td>데이터·시장조사 회사</td><td>유료</td><td>회사마다</td><td>(다) 회사가 구독 중이면 파일을 올려 분석, 아니면 공개 요약 수치만</td></tr>
+</table></div>
+<div class="src">발표 일정과 제공 내용은 공식 사이트 검색으로 확인 · <a href="https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?mi=10600&amp;bbsId=2280&amp;nttSn=10141577">관세청 수출입무역통계 안내</a> · <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784799">관세청 10월 1~10일 잠정치(정책브리핑)</a> · <a href="https://dart.fss.or.kr/">DART</a> · <a href="https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025">FDA</a> · <a href="https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026">EMA CHMP</a></div>
+</div></div>
+
+<div class="item"><div class="tag">프롬프트</div><div>
+<div class="t">예약 작업 지침에 그대로 붙여 넣기<span class="anytool">어느 도구에서나</span></div>
+<ul>
+<li>Claude 예약 작업 지침 칸에. <span class="tool tl-chatgpt">ChatGPT</span>, <span class="tool tl-copilot">Copilot</span> 예약 작업에도 그대로 씁니다</li>
+</ul>
+<div class="prompt"><button class="copy">복사</button>너는 제약·바이오 CDMO 전략기획 담당자의 주간 시장 메모를 쓴다. 매주 월요일, 지난 7일 동안 새로 나온 것만 조사해줘.
+
+[범위] 지난주 월요일~일요일. 국내 의약품·바이오헬스 수출, 국내 CDMO 공시, 미국·유럽 허가.
+[볼 곳] 관세청 보도자료(customs.go.kr), 정책브리핑(korea.kr), 한국보건산업진흥원(khidi.or.kr), 전자공시(dart.fss.or.kr), fda.gov, ema.europa.eu
+[표] 구분(숫자·경쟁·해외) / 바뀐 것 한 줄 / 숫자와 단위 / 기준 기간 / 잠정·확정 / 출처 이름과 링크
+[규칙]
+1. 숫자마다 출처 이름, 기준 연도·월, 단위(달러·원, 건수)를 적어라.
+2. 한 달치인지 누적인지, 잠정치인지 확정치인지 꼭 적어라.
+3. 출처끼리 숫자가 다르면 둘 다 적고 차이 이유를 추정이라고 밝혀 적어라.
+4. 지난주에 새로 나온 것이 없으면 "새 자료 없음"이라고 쓰고, 지어내지 마라.
+5. 확인 못 한 칸은 비워 둬라.
+
+맨 위에 "이번 주 꼭 볼 것" 두 줄, 맨 아래에 "다음 주 나올 자료와 날짜"를 적어줘.</div>
+</div></div>
+
+<div class="item"><div class="tag">검증</div><div>
+<div class="t">한 달치와 누적, 잠정과 확정을 섞지 않는다</div>
+<ul>
+<li>2026년 10월 한 달 바이오헬스 수출 <span class="num">15.3억 달러</span>(30.2% 증가, 산업통상부)</li>
+<li>1~11월 누적은 165.8억 달러(10.8% 증가, 한국바이오협회 집계 보도. 확인 필요)</li>
+<li>열흘 단위 잠정치는 다음 달 15일 확정치와 다를 수 있습니다<br><span class="arr">→</span> 메모의 "기준 기간"과 "잠정·확정" 칸이 비었으면 원문을 열어 채우기</li>
+</ul>
+<div class="src">10월 수치는 정책브리핑 공식 기사 검색으로 확인 · 누적 수치는 2차 출처 · <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148974754">정책브리핑, 수출 첫 9000억 달러 돌파</a> · <a href="https://www.medifonews.com/news/article.html?no=221043">메디포뉴스(2차 출처)</a></div>
+</div></div>
+
+<div class="item"><div class="tag">결과물</div><div>
+<div class="t">메모는 매주 같은 한 장 모양으로</div>
+<div class="tblwrap"><table class="tbl wide">
+<tr><th style="width:12%">구분</th><th>이번 주 바뀐 것</th><th>숫자·단위</th><th>기준 기간</th><th>잠정·확정</th><th>출처</th></tr>
+<tr><td>숫자</td><td>(빈칸)</td><td>(빈칸)</td><td>예: 12월 1~20일</td><td>잠정</td><td>관세청</td></tr>
+<tr><td>경쟁</td><td>(빈칸)</td><td>(빈칸)</td><td>공시일</td><td>확정</td><td>DART</td></tr>
+<tr><td>해외</td><td>(빈칸)</td><td>(빈칸)</td><td>허가·권고일</td><td>확정</td><td>FDA, EMA</td></tr>
+</table></div>
+<ul><li><span class="arr">→</span> 4주치가 쌓이면 7회차에서 이 표를 그대로 차트로 만듭니다</li></ul>
+</div></div>
+</section>
+
+<!-- 3 프롬프트 -->
+<section class="s2">
+<div class="sh"><div class="n">3</div><h2>고수의 프롬프트</h2><small>Anthropic·OpenAI 공식 안내에서</small></div>
+
+<div class="item"><div class="tag">프롬프트 1</div><div>
+<div class="t">누가 읽고 왜 필요한지 지침 첫 줄에<span class="anytool">어느 도구에서나</span></div>
+<div class="prompt"><button class="copy">복사</button>이 메모는 경영진 회의 전에 전략기획 담당자가 5분 안에 훑어보는 용도야. 그래서 길게 설명하지 말고, 숫자가 바뀐 것과 경쟁사 움직임만 먼저 보여줘. 판단은 내가 하니 "좋다, 나쁘다" 평가는 빼줘.</div>
+<div class="why"><div class="wh">잘 먹히는 이유</div><ul>
+<li>가이드: 하라는 것만 말고 이유와 맥락을 주라고 권합니다</li>
+<li>읽는 사람과 시간이 정해지면 길이가 저절로 줄어듭니다</li>
+<li>보는 사람 없이 도는 예약 작업일수록 효과가 큽니다</li>
+</ul></div>
+<div class="src"><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Anthropic 프롬프트 가이드, Add context to improve performance</a></div>
+</div></div>
+
+<div class="item"><div class="tag">업무 변형</div><div>
+<div class="t">"없으면 없다고" 쓰는 칸을 정해 준다<span class="anytool">어느 도구에서나</span></div>
+<div class="prompt"><button class="copy">복사</button>표의 세 줄(숫자, 경쟁, 해외)은 매주 항상 채워줘. 그 주에 새 자료가 없는 줄은 비워 두지 말고 "새 자료 없음(가장 최근 자료 날짜)"이라고 적어줘. 다른 줄을 늘리거나 빼지 마.</div>
+<div class="why"><div class="wh">잘 먹히는 이유</div><ul>
+<li>가이드: 원하는 결과 모양을 분명히 정해 주라고 권합니다</li>
+<li>조용한 주에 그럴듯한 내용을 채워 넣는 일을 막습니다</li>
+<li>매주 모양이 같아 4주치를 나란히 비교하기 쉽습니다</li>
+</ul></div>
+<div class="src"><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Anthropic 프롬프트 가이드, Control the format of responses</a></div>
+</div></div>
+
+<div class="item"><div class="tag">활용법</div><div>
+<div class="t">한 번 돌려 본 대화에서 예약을 건다</div>
+<ul>
+<li>OpenAI 안내: 먼저 보통 대화로 한 번 해 보고, 그 대화에서 반복할 때를 말하라고 권합니다</li>
+<li>결과를 보고 고친 지침이 그대로 예약됩니다. Claude 1단계와 같은 방식<br><span class="arr">→</span> 처음부터 예약 칸에 쓰지 말고 대화에서 두세 번 다듬기</li>
+</ul>
+<div class="src"><a href="https://developers.openai.com/training/walkthroughs/scheduled-tasks">OpenAI, Scheduled tasks 따라 하기</a> · <a href="https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt">Scheduled tasks in ChatGPT</a></div>
+</div></div>
+</section>
+
+<!-- 4 스킬·커넥터 -->
+<section class="s3">
+<div class="sh"><div class="n">4</div><h2>Skills · 커넥터</h2><small>리서치 순서를 스킬로 굳히고, 예약 작업이 쓸 도구 점검</small></div>
+
+<div class="item"><div class="tag">스킬</div><div>
+<div class="t"><span class="tool tl-claude">Claude</span>"주간 시장 메모" 스킬을 대화로 만든다</div>
+<ul>
+<li>예약 작업은 켜 둔 스킬을 쓸 수 있습니다</li>
+<li>조사 순서와 표 모양을 스킬로 굳히면 지침은 한 줄로 줄어듭니다<br><span class="arr">→</span> 지침: "주간 시장 메모 스킬로 지난주 메모를 써줘"</li>
+</ul>
+<div class="prompt tl-claude"><button class="copy">복사</button>"주간 시장 메모" 스킬을 만들어줘.
+하는 일: 1) 관세청·산업통상부 수출 자료 2) DART 공급계약·시설투자 공시 3) FDA·EMA 허가 순서로 지난 7일 동안 새로 나온 것만 찾는다. 결과는 구분 / 바뀐 것 / 숫자·단위 / 기준 기간 / 잠정·확정 / 출처 표 한 장. 새 자료가 없으면 "새 자료 없음(최근 자료 날짜)".
+언제 쓰나: 내가 "주간 메모", "지난주 시장"이라고 하거나 예약 작업이 부를 때.
+만들기 전에 나에게 필요한 것을 먼저 물어봐줘.</div>
+<div class="src"><a href="https://support.claude.com/en/articles/12599426-how-to-create-a-skill-with-claude-through-conversation">How to create a skill with Claude through conversation</a> · <a href="https://claude.com/docs/cowork/scheduled-tasks">예약 작업이 쓸 수 있는 것</a></div>
+</div></div>
+
+<div class="item"><div class="tag">커넥터</div><div>
+<div class="t"><span class="tool tl-claude">Claude</span>예약 작업이 쓸 커넥터를 미리 점검</div>
+<ul>
+<li>대화로 만든 예약 작업은 연결된 커넥터를 씁니다. 그 대화에서 끈 도구는 빼고</li>
+<li>"Always ask"(항상 묻기)로 둔 도구는 답을 기다리거나 그 도구 없이 끝납니다</li>
+<li>5회차 Clinical Trials 커넥터를 메모에 쓰려면 미리 묻지 않게 바꿔 두기</li>
+</ul>
+<div class="prompt tl-claude"><button class="copy">복사</button>지금 연결된 커넥터 중 "주간 시장 메모" 예약 작업이 쓸 것과 안 쓸 것을 나눠 표로 보여줘. 쓸 것 중에 실행할 때 내 승인을 기다릴 수 있는 도구가 있으면 알려줘.</div>
+<div class="note">회사 메일·드라이브 커넥터는 회사가 허용한 범위에서만 쓰세요. 공개 통계·공시만 보는 메모라면 회사 자료 커넥터는 꺼 두는 편이 안전합니다.</div>
+<div class="src"><a href="https://claude.com/docs/cowork/scheduled-tasks">Choose how a task handles approvals</a></div>
+</div></div>
+
+<div class="item"><div class="tag">비교</div><div>
+<div class="t">세 도구의 예약 작업 한눈에</div>
+<div class="tblwrap"><table class="tbl wide">
+<tr><th style="width:15%">도구</th><th style="width:20%">기능 이름</th><th style="width:33%">어디서</th><th>되는 요금제와 한도</th></tr>
+<tr class="tl-claude"><td><span class="tool tl-claude">Claude</span></td><td>Scheduled tasks(예약 작업)</td><td>대화에서 말로, 또는 왼쪽 Scheduled → New task</td><td>Pro·Max·Ultra·Team·Enterprise. 팀은 관리자 설정</td></tr>
+<tr class="tl-chatgpt"><td><span class="tool tl-chatgpt">ChatGPT</span></td><td>Scheduled tasks(예약 작업)</td><td>대화에서 말로, 또는 사이드바 Scheduled</td><td>켜 둘 수 있는 작업 수: 무료 3개(하루 1번), Plus 5개, Business 10개, Pro 15개. 시작이 최대 5분 늦을 수 있음</td></tr>
+<tr class="tl-copilot"><td><span class="tool tl-copilot">Copilot</span></td><td>Scheduled tasks(예약 작업)</td><td>Copilot Chat에서 보낸 프롬프트 위 Schedule this(예약), 관리는 Task 아이콘 → Scheduled 탭</td><td>Microsoft 365 Copilot 라이선스. 켜 둔 작업 10개, 전체 50개. 끝나면 메일 알림 선택</td></tr>
+</table></div>
+<div class="src"><a href="https://claude.com/docs/cowork/scheduled-tasks">Claude</a> · <a href="https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt">Scheduled tasks in ChatGPT</a> · <a href="https://support.microsoft.com/en-us/microsoft-365-copilot/schedule-your-most-used-copilot-prompts">Schedule your most used Copilot prompts</a></div>
+</div></div>
+</section>
+
+<!-- 5 실습 -->
+<section class="s4">
+<div class="sh"><div class="n">5</div><h2>실습</h2><small>다음 주 월요일 아침에 첫 주간 메모 받기</small></div>
+
+<div class="item"><div class="tag">5분</div><div>
+<div class="t"><span class="tool tl-claude">Claude</span>지난주 메모를 한 번 받고 바로 예약</div>
+<div class="prompt tl-claude"><button class="copy">복사</button>(2번 섹션 프롬프트로 한 번 받아 본 뒤, 같은 대화에)
+좋아. 이 내용을 "주간 시장 메모"라는 이름으로 매주 월요일 오전 8시에 돌려줘. 매번 지난주 월요일~일요일 기준으로 계산하고, 결과 표 모양은 오늘 것과 똑같이 유지해줘.</div>
+<ul><li><span class="arr">→</span> 완료 기준: Scheduled 목록에 다음 실행 날짜가 1/4(월)로 보인다</li></ul>
+</div></div>
+
+<div class="item"><div class="tag">15분</div><div>
+<div class="t"><span class="tool tl-claude">Claude</span>스킬로 바꾸고 "지금 실행"으로 시험</div>
+<div class="prompt tl-claude"><button class="copy">복사</button>(4번 섹션대로 "주간 시장 메모" 스킬을 만든 뒤)
+"주간 시장 메모" 예약 작업의 지침을 이렇게 바꿔줘: "주간 시장 메모 스킬로 지난주 메모를 써줘. 숫자 줄에는 잠정치인지 확정치인지 꼭 적어줘." 바꾼 다음 지금 한 번 실행해줘.</div>
+<ul><li><span class="arr">→</span> 완료 기준: 결과 표의 세 줄이 모두 채워졌고(없으면 "새 자료 없음"), "시장 리서치" 프로젝트에 저장했다</li></ul>
+</div></div>
+</section>
+
+<!-- 6 새 소식 -->
+<section class="s5">
+<div class="sh"><div class="n">6</div><h2>새 소식</h2><small>지난 영업일(12/28) 이후, 세 도구 모두 확인</small></div>
+
+<div class="item tl-claude"><div class="tag tl-claude">Claude</div><div>
+<div class="t">새 발표 없음(최신 12/22)</div>
+<ul>
+<li>12/22: 프로젝트끼리 메시지 주고받기(베타, 지난주 소개)</li>
+</ul>
+<div><span class="arr">→</span> <span class="use m">쓸모 보통</span> 오늘은 1번 섹션 예약 작업부터 걸어 두세요</div>
+<div class="src"><a href="https://claude.com/changelog">Claude 변경 로그</a></div>
+</div></div>
+
+<div class="item tl-chatgpt"><div class="tag tl-chatgpt">ChatGPT</div><div>
+<div class="t">새 발표 없음(최신 12/23)</div>
+<ul>
+<li>12/23: 글로 소리 만들기, GPT-5.6 Sol·Terra 종료(지난주 소개)</li>
+</ul>
+<div><span class="arr">→</span> <span class="use m">쓸모 보통</span> ChatGPT를 쓴다면 4번 표의 예약 작업 한도부터 확인</div>
+<div class="src"><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></div>
+</div></div>
+
+<div class="item tl-copilot"><div class="tag tl-copilot">Copilot</div><div>
+<div class="t">새 발표 없음(최신 12/22) · 예전 예약 기능 종료 예정</div>
+<ul>
+<li>예전 예약 프롬프트(Scheduled prompts)는 종료되어 새 예약 작업으로 다시 만들어야 합니다</li>
+<li>종료일은 Microsoft 안내 페이지마다 달라(2026년 말, 2027년 1월) 확인 필요</li>
+</ul>
+<div><span class="arr">→</span> <span class="use h">쓸모 높음</span> 회사에서 예약 프롬프트를 쓰고 있다면 Scheduled 탭에서 다시 만들기</div>
+<div class="src">Microsoft 공식 문서 검색 결과로 확인 · <a href="https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts-environment">Microsoft 365 Environment for Scheduled Prompts</a> · <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes">Copilot 릴리스 노트</a></div>
+</div></div>
+</section>
+
+<!-- 7 마무리 -->
+<section class="s6">
+<div class="sh"><div class="n">7</div><h2>마무리</h2></div>
+<div class="insight"><div class="link">오늘 정리<em>6회차</em></div><div>
+<ol>
+<li>매주 하는 리서치는 대화로 한 번 돌려 본 뒤 그 자리에서 예약 작업으로 겁니다</li>
+<li>예약 작업은 매번 새로 시작하니 볼 주소, 표의 열, 기간을 지침이나 스킬에 다 넣습니다</li>
+<li>주간 숫자는 한 달치·누적, 잠정·확정을 칸으로 나눠 적어야 섞이지 않습니다</li>
+</ol>
+<div class="next"><b>다음 회차</b> 숫자를 표와 차트로: 받은 통계 파일을 시트와 차트, 한 장 요약으로</div>
+<div class="prog"><span>로드맵 <b>6</b> / 10회</span><span>업무용 세팅 시리즈</span></div>
+</div></div>
+</section>
+
+<div class="ft">출처
+<ol>
+<li><a href="https://claude.com/docs/cowork/scheduled-tasks">Claude, Schedule recurring tasks</a> · <a href="https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork">Schedule recurring tasks in Claude Cowork</a> · <a href="https://support.claude.com/en/articles/12599426-how-to-create-a-skill-with-claude-through-conversation">대화로 스킬 만들기</a> · <a href="https://claude.com/changelog">Claude 변경 로그</a></li>
+<li><a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices">Anthropic, Prompting best practices</a></li>
+<li><a href="https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt">OpenAI, Scheduled tasks in ChatGPT</a> · <a href="https://developers.openai.com/training/walkthroughs/scheduled-tasks">Scheduled tasks 따라 하기</a> · <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></li>
+<li><a href="https://support.microsoft.com/en-us/microsoft-365-copilot/schedule-your-most-used-copilot-prompts">Microsoft, Schedule your most used Copilot prompts</a> · <a href="https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts-environment">Scheduled Prompts 환경 안내</a> · <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes">Copilot 릴리스 노트</a></li>
+<li><a href="https://www.customs.go.kr/kcs/na/ntt/selectNttInfo.do?mi=10600&amp;bbsId=2280&amp;nttSn=10141577">관세청 수출입무역통계 안내</a> · <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156784799">관세청 잠정치 보도자료(정책브리핑)</a> · <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148974754">정책브리핑, 10월 수출입동향 기사</a> · <a href="https://www.medifonews.com/news/article.html?no=221043">메디포뉴스, 바이오·헬스 수출 11월 누적(2차 출처)</a> · <a href="https://dart.fss.or.kr/">DART</a> · <a href="https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025">FDA Novel Drug Approvals</a> · <a href="https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-9-12-november-2026">EMA CHMP 회의 요약</a></li>
+</ol>
+</div>
+
+</div>
+<script>
+document.querySelectorAll('.prompt .copy').forEach(function(b){b.addEventListener('click',function(){var t=b.parentNode.cloneNode(true);t.querySelector('.copy').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.classList.add('done');setTimeout(function(){b.textContent='복사';b.classList.remove('done')},1500)})})});
+</script>
+</body>
+</html>
