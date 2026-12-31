@@ -1,0 +1,113 @@
+{
+ "id": "annual-2026-12-31",
+ "date": "2026-12-31",
+ "kind": "annual",
+ "title": "전략기획팀 Annual Report | 2026",
+ "pages": [
+  {
+   "file": "p1.png",
+   "w": 720,
+   "h": 883,
+   "ref": false
+  },
+  {
+   "file": "p2.png",
+   "w": 720,
+   "h": 776,
+   "ref": false
+  },
+  {
+   "file": "p3.png",
+   "w": 720,
+   "h": 1060,
+   "ref": false
+  },
+  {
+   "file": "p4.png",
+   "w": 720,
+   "h": 1058,
+   "ref": false
+  },
+  {
+   "file": "p5.png",
+   "w": 720,
+   "h": 698,
+   "ref": false
+  }
+ ],
+ "terms": [],
+ "insight": "[Exit] 매각 주축 듀얼트랙. 가격은 비교군(EBITDA 배수 vs 매출 배수)과 출시 시점이 결정. 100% 매각 외 롤오버/리캡 대안 상시 비교. 다음: Exit Readiness 패키지 1Q 완성, 매수자 후보표(제네릭 SI, CRO형 SI, 해외/중동 자본, 국내 중형 PE) 분기마다 갱신 / [M&A] 볼트온은 Exit 스토리(인수분과 기존 사업 성장 분리)를 해치지 않는 소형/할인 자산 위주. 다음: 국내 API 사업, 회생 공장, 소형 주사제 CDMO 후보를 GMP 갭과 가동률로 점수화 / [투자] 증설보다 새 기준 대응 Capex와 유휴 능력 활용이 먼저. 증설은 앵커 물량 확인 후 단계 집행. 다음: 2027 설비투자 심의: GMP 갭 → 유휴 능력 → 앵커 고객 → 증설 순 Go/No-go 표 / [사업] 고객사 단가 인하 요구와 이탈 품목 기회가 공존. 원가 연동 조항과 원가보전 연계 수탁이 수익성 방어선. 다음: 고객사 품목별 인하 시점표, 원가 연동 조항 표준안, 우판 품목 증량 계획",
+ "headlines": [
+  {
+   "who": "삼성바이오로직스",
+   "act": "인수 확정",
+   "target": "PolyPeptide 97.98%",
+   "cond": "2.71조",
+   "meaning": "합성 CDMO 밸류 기준점(매출 약 4배, 산출)과 무차입 증자 재원 선례"
+  },
+  {
+   "who": "SK그룹",
+   "act": "열린 구조 매각",
+   "target": "SK팜테코 (맥쿼리 등 후보)",
+   "cond": "희망 4조원+ (보도 기준)",
+   "meaning": "대주주 맥쿼리의 제조 플랫폼 확장, Exit 시나리오에 플랫폼 결합 후 매각 추가"
+  },
+  {
+   "who": "Webster Equity",
+   "act": "Take-private",
+   "target": "Lifecore (무균주사제 CDMO)",
+   "cond": "최대 $663.7M",
+   "meaning": "당사 최근접 자산의 PE 인수, CVR로 대가 약 35% 조건부, EBITDA 약 34배(산출)"
+  },
+  {
+   "who": "IQVIA",
+   "act": "인수 종결",
+   "target": "Quotient Sciences (Permira 보유)",
+   "cond": "$1.1B (보도 기준)",
+   "meaning": "PE 보유 CDMO의 매수자가 CRO형 SI, 매출 약 5.5배(산출)"
+  },
+  {
+   "who": "Zydus",
+   "act": "인수",
+   "target": "Sintetica (Ardian 보유, 무균 주사제)",
+   "cond": "EV CHF 190M",
+   "meaning": "저성장 주사제 자산 매출 약 2.4배(산출), 제네릭 SI 매수자"
+  },
+  {
+   "who": "Sun Pharma",
+   "act": "전액 현금 인수 종결",
+   "target": "Organon",
+   "cond": "EV $11.75B",
+   "meaning": "제네릭 SI의 대형 차입 인수 소화력, Syndicated Loan $10B+"
+  },
+  {
+   "who": "국내 IPO 시장",
+   "act": "철회 확산",
+   "target": "바이오/제약 공모",
+   "cond": "15곳 중 14곳 공모가 하회",
+   "meaning": "분할 회수가 표준, 매각 주축 듀얼트랙"
+  },
+  {
+   "who": "PE 보유 CDMO",
+   "act": "Exit 대기열",
+   "target": "2020~22 빈티지",
+   "cond": "보유기간 +38%",
+   "meaning": "동시 매물과 비교, 출시 시점과 Exit 준비가 가격 변수"
+  },
+  {
+   "who": "정부",
+   "act": "약가 재평가 개시",
+   "target": "기등재 제네릭 1.2만 품목",
+   "cond": "2027-04~, 45%",
+   "meaning": "위탁 고객사 단가 압력, 우판 품목은 물량 집중"
+  },
+  {
+   "who": "식약처 / 업계",
+   "act": "공공 주문 제조, GMP 상향",
+   "target": "동결건조/무균 주사제",
+   "cond": "12/29 시행",
+   "meaning": "동결건조 수요 공백 확인, 원가 연동 단가와 PPQ 버퍼가 증설 조건"
+  }
+ ],
+ "publishedAt": "2027-01-01T06:58+09:00"
+}
