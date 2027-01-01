@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 교육 데일리 업무용 세팅 9회차 · 엑셀을 넣으면 차트가 뜨는 내 지표 화면</title>
+<link rel="stylesheet" href="../../style.css?v=202701011207">
+</head>
+<body>
+<nav class="ainav"><a class="home" href="../../">AI 교육 데일리</a><a class="on" href="../../">오늘</a><a href="../../archive.html">지난 회차</a><span class="sp"></span><a class="td" href="../../../">Daily Briefing</a></nav>
+<div class="page">
+
+<div class="hd">
+  <div><h1>AI 교육 데일리</h1><div class="sub"><b>엑셀을 넣으면 차트가 뜨는 내 지표 화면</b></div></div>
+  <div class="date"><b>2027-01-01</b><span>금요일 · 업무용 세팅 9회차</span></div>
+</div>
+
+<div class="legend"><span class="lg">도구 색</span><span class="tool tl-claude">Claude</span><span class="tool tl-code">Claude Code</span><span class="tool tl-chatgpt">ChatGPT</span><span class="tool tl-copilot">Copilot</span></div>
+
+<div class="headlines"><div class="hl-title">오늘 한눈에</div>
+<div class="hl s1"><div class="hl-main"><b>코드는 안 읽고 말로만 화면을 만든다</b><span class="act">세팅·기능</span><span class="tool tl-code">Claude Code</span></div><div class="hl-cond">30분 · Pro 이상</div><div class="hl-mean">데스크톱 앱의 Code 탭에서 폴더 하나를 고르고, 원하는 화면을 말하면 Claude가 만들고 미리 보기 창에 띄웁니다</div></div>
+<div class="hl s7"><div class="hl-main"><b>화면에 넣을 지표는 네 개면 충분하다</b><span class="act">리서치</span><span class="anytool">어느 도구에서나</span></div><div class="hl-cond">20분 · 무료 통계</div><div class="hl-mean">월별 수출액, 전년 같은 달 대비, 상위 5개 나라, 바이오헬스 월간 잠정치. 화면 합계는 원본 엑셀 합계와 맞춰 봅니다</div></div>
+<div class="hl s3"><div class="hl-main"><b>매달 새 엑셀을 넣으면 예약 작업이 갱신</b><span class="act">스킬·커넥터</span><span class="tool tl-code">Claude Code</span></div><div class="hl-cond">10분 · 앱이 켜져 있을 때</div><div class="hl-mean">Code 탭의 Scheduled(예약 작업)에 "새 파일이 있으면 화면을 다시 만들어라"를 걸어 둡니다</div></div>
+</div>
+
+<!-- 1 세팅·기능 -->
+<section class="s1">
+<div class="sh"><div class="n">1</div><h2>세팅·기능 매뉴얼</h2><small><span class="tool tl-code">Claude Code</span>데스크톱 앱 Code 탭에서 지표 화면 만들기</small></div>
+
+<div class="item"><div class="tag">왜</div><div>
+<div class="t">매달 차트를 다시 그리는 일을 없앤다</div>
+<div class="ba">
+<div><h4>지금</h4>7회차처럼 매달 새 엑셀을 올리고 차트와 요약을 대화로 다시 받습니다.</div>
+<div class="a"><h4>오늘 이후</h4>폴더에 새 엑셀을 넣고 화면을 열면, 같은 모양의 차트 네 개가 바로 뜹니다.</div>
+</div>
+<ul>
+<li>Claude Code는 내 컴퓨터의 폴더 안에서 파일을 만들고 고치는 Claude입니다</li>
+<li>오늘은 코드를 한 줄도 읽지 않습니다. 말로 시키고, 화면으로 확인합니다</li>
+</ul>
+</div></div>
+
+<div class="item"><div class="tag">기초</div><div>
+<div class="t">이것만 알면 됩니다: 작업 폴더</div>
+<ul>
+<li>작업 폴더는 Claude에게 건네는 서류철입니다. Claude는 그 서류철 안에서만 일합니다</li>
+<li>오늘 만들 화면도 그 폴더 안에 파일로 생깁니다. 파일 안을 열어 볼 필요는 없습니다</li>
+<li>바꿀 것은 폴더 이름 하나. 바탕화면에 "수출 지표 화면" 폴더를 새로 만들고 7회차 엑셀만 넣습니다<br><span class="arr">→</span> 모르는 게 나오면 Claude에게 "방금 그게 무슨 뜻인지 한 줄로 알려줘"라고 묻기</li>
+</ul>
+<div class="note">회사 실적 파일은 회사가 Claude Code 사용을 허용한 경우에만 폴더에 넣으세요. 오늘은 공개 통계(관세청 엑셀)만으로 연습합니다.</div>
+</div></div>
+
+<div class="item tl-code"><div class="tag">1단계</div><div>
+<div class="t"><span class="step">1</span>Code 탭을 열고 폴더를 고른다</div>
+<ul>
+<li>Claude 데스크톱 앱(Mac·Windows) 로그인 → 위쪽 <span class="num">Code</span> 탭</li>
+<li>입력칸 아래 폴더 단추 → Open a folder(폴더 열기) → "수출 지표 화면"</li>
+<li>실행 위치는 <span class="kw">Local</span><sup class="fn">1</sup>(내 컴퓨터)로 둡니다<br><span class="arr">→</span> Pro·Max·Ultra는 바로, Team·Enterprise는 회사 설정에 따름</li>
+</ul>
+<div class="screen"><div class="bar">Claude · Code</div>
+<div class="row"><span>폴더<small>Open a folder · 수출 지표 화면</small></span><span class="btn hit">선택</span></div>
+<div class="row"><span>실행 위치<small>Local · Cloud</small></span><span class="btn">Local</span></div>
+</div>
+<div class="cap">재현 화면 · <a href="https://code.claude.com/docs/en/desktop">실제 안내 보기</a></div>
+</div></div>
+
+<div class="item tl-code"><div class="tag">2단계</div><div>
+<div class="t"><span class="step">2</span>처음엔 "Plan" 모드로 계획만 받는다</div>
+<ul>
+<li>입력칸 아래 모드 선택 → <span class="num">Plan</span>(계획 먼저): 바꾸기 전에 할 일을 글로 보여 줍니다</li>
+<li>계획이 좋으면 Manual(하나씩 묻기)로 바꿔 만들게 합니다. 묻는 것마다 허락하면 됩니다</li>
+</ul>
+<div class="prompt tl-code"><button class="copy">복사</button>이 폴더의 엑셀(관세청 의약품 수출 월별·나라별)로, 더블클릭하면 열리는 지표 화면 하나를 만들고 싶어. 나는 개발자가 아니니 코드는 보여 주지 말고 무엇을 만들지 한국어로만 설명해줘.
+화면 구성: 맨 위에 최근 달 수출액·전년 같은 달 대비·올해 누적 숫자 세 개, 아래에 월별 추이 막대, 상위 5개 나라 막대, 완제(3004)와 바이오(3002) 비교 선.
+인터넷 연결 없이도 열리게, 숫자마다 단위(백만 달러)와 기준 월을 적어줘.
+먼저 계획과 나에게 물어볼 것을 알려줘.</div>
+</div></div>
+
+<div class="item tl-code"><div class="tag">3단계</div><div>
+<div class="t"><span class="step">3</span>만든 화면은 미리 보기 창에서 본다</div>
+<ul>
+<li>"만든 화면을 미리 보기 창에 띄워줘"라고 말하면 <span class="kw">Browser</span><sup class="fn">2</sup> 창에 열립니다</li>
+<li>고칠 점은 화면을 보며 말로: "나라 막대를 큰 순서로", "숫자 글씨를 더 크게"<br><span class="arr">→</span> 이상하면 "방금 바꾼 것 되돌려줘"로 한 걸음 뒤로</li>
+</ul>
+<div class="screen"><div class="bar">Code · Browser</div>
+<div class="row"><span>최근 달 수출액<small>백만 달러 · 기준 월 표시</small></span><span class="btn hit">숫자 세 개</span></div>
+<div class="row"><span>월별 추이 · 상위 5개 나라 · 3004와 3002<small>차트 세 개</small></span><span class="btn">보기</span></div>
+</div>
+<div class="cap">재현 화면</div>
+</div></div>
+
+<div class="item tl-code"><div class="tag">4단계</div><div>
+<div class="t"><span class="step">4</span>다음 달엔 엑셀만 바꿔 넣는다</div>
+<ul>
+<li>마지막에 "새 엑셀을 넣으면 어떻게 갱신하는지 한 줄로 알려줘"라고 묻고 메모</li>
+<li>같은 폴더를 다시 열고 "새 엑셀로 화면을 다시 만들어줘" 한 줄이면 됩니다<br><span class="arr">→</span> 자동으로 하려면 4번 섹션 예약 작업으로</li>
+</ul>
+</div></div>
+
+<div class="item"><div class="tag">막힐 때</div><div>
+<div class="t">막히면 이 표부터 보세요</div>
+<table class="tbl">
+<tr><th style="width:38%">증상</th><th>원인과 해결</th></tr>
+<tr><td>Code 탭이 안 보임</td><td>데스크톱 앱이 아니라 웹에서 연 경우, 또는 회사가 막아 둔 경우. 앱을 최신으로 받고 IT팀에 확인</td></tr>
+<tr><td>허락을 묻는 창이 계속 뜸</td><td>Manual 모드라 정상입니다. 폴더 안 파일 만들기만 묻는다면 Accept edits(편집 자동 허락)로</td></tr>
+<tr><td>영어 설명과 코드가 쏟아짐</td><td>"코드는 보여 주지 말고 한국어로 결과만 말해줘"라고 다시 말하기</td></tr>
+<tr><td>화면 숫자가 엑셀과 다름</td><td>2번 섹션 "검증"대로 합계를 맞춰 보고, 다른 칸을 알려 주며 고치게 하기</td></tr>
+</table>
+<div class="src"><a href="https://code.claude.com/docs/en/desktop">Use Claude Code Desktop</a> · <a href="https://support.claude.com/en/articles/11145838-using-claude-code-with-your-pro-or-max-plan">Claude Code와 Pro·Max 요금제</a></div>
+</div></div>
+
+<ol class="footnotes">
+<li><b>Local</b> 내 컴퓨터에서 실행. 내 폴더의 파일을 바로 씁니다. Cloud는 인터넷 너머에서 실행</li>
+<li><b>Browser</b> Code 탭 안에 붙은 미리 보기 창. 만든 화면을 바로 열어 봅니다</li>
+</ol>
+</section>
+
+<!-- 2 리서치 -->
+<section class="s7">
+<div class="sh"><div class="n">2</div><h2>리서치</h2><small>오늘의 질문: 매달 의약품 수출을 한 화면으로 보려면 무엇을 어디서 넣나</small></div>
+
+<div class="item"><div class="tag">질문</div><div>
+<div class="t">화면 지표는 네 개로 쪼갠다</div>
+<ul>
+<li>월별 의약품 수출액(완제 3004, 바이오 3002)과 전년 같은 달 대비</li>
+<li>상위 5개 수출 나라와 그 순위 변화</li>
+<li>바이오헬스 월간 잠정치(전체 흐름 확인용)<br><span class="arr">→</span> 화면 숫자는 관세청 확정치, 잠정치는 참고 칸으로 따로</li>
+</ul>
+</div></div>
+
+<div class="item"><div class="tag">출처 지도</div><div>
+<div class="t">확정치는 관세청, 잠정치는 산업통상부</div>
+<div class="tblwrap"><table class="tbl wide">
+<tr><th style="width:19%">보고 싶은 것</th><th style="width:22%">어디서</th><th style="width:9%">무료·유료</th><th style="width:14%">갱신</th><th>AI가 직접 보나</th></tr>
+<tr><td>품목·나라별 월 수출액</td><td>관세청 수출입무역통계</td><td>무료</td><td>매월 15일 무렵 전월까지 반영</td><td>(나) 품목 번호·기간·나라 고르기 → 조회 → 엑셀 내려받아 폴더에 넣기</td></tr>
+<tr><td>같은 숫자 대조용</td><td>한국무역협회 무역통계(K-stat)</td><td>무료(일부 회원)</td><td>매월</td><td>(나) 품목 수출입 화면에서 조회 후 내려받기</td></tr>
+<tr><td>바이오헬스 월간 잠정치</td><td>산업통상부 수출입동향(정책브리핑 게재)</td><td>무료</td><td>매월 1일 무렵</td><td>(가) 웹 검색·리서치로 읽음</td></tr>
+<tr><td>연간 추산과 전망</td><td>한국보건산업진흥원 보도자료</td><td>무료</td><td>연 1~2회</td><td>(가) 보도자료로 읽음</td></tr>
+<tr><td>글로벌 시장 규모</td><td>시장조사 회사 보고서</td><td>유료</td><td>회사마다</td><td>(다) 회사가 구독 중이면 파일을 올려 분석, 아니면 공개 요약 수치만</td></tr>
+</table></div>
+<div class="src">모두 검색으로 주소 확인(K-stat 회원 조건은 확인 필요) · <a href="https://www.index.go.kr/unify/idx-info.do?idxCd=2455">관세청 통계 갱신 기준(지표누리)</a> · <a href="https://stat.kita.net/stat/kts/pum/ItemImpExpList.screen">K-stat 품목 수출입</a> · <a href="https://m.korea.kr/briefing/pressReleaseView.do?newsId=156776348">정책브리핑, 8월 수출입동향</a> · <a href="https://khidi.or.kr/board/view?linkId=48938589&amp;menuId=MENU00100">보건산업진흥원 보도자료</a></div>
+</div></div>
+
+<div class="item"><div class="tag">프롬프트</div><div>
+<div class="t"><span class="tool tl-code">Claude Code</span>화면에 넣기 전에 숫자부터 정리시킨다</div>
+<ul>
+<li>Claude 대화, ChatGPT, Copilot에서도 엑셀을 올려 같은 표를 받을 수 있습니다</li>
+</ul>
+<div class="prompt tl-code"><button class="copy">복사</button>이 폴더의 관세청 엑셀로 지표 화면에 들어갈 숫자 표를 먼저 만들어줘. 화면은 아직 만들지 마.
+[범위] 2026년 1월부터 최근 달까지, 한국에서 해외로의 수출. 완제의약품(3004)과 바이오(3002)를 따로. 원료의약품은 빼라.
+[표의 열] 월 / 3004 수출액 / 3002 수출액 / 합계 / 전년 같은 달 대비 / 상위 5개 나라 / 단위 / 출처 파일 이름.
+[규칙]
+1. 숫자마다 출처 이름·기준 연도와 월·단위를 적어라.
+2. 정책브리핑의 바이오헬스 잠정치와 다르면 둘 다 적고, 범위가 달라서인지 추정이라고 밝혀 적어라.
+3. 엑셀에 없는 달은 비워 두고 지어내지 마라.
+4. 달러와 원화를 섞지 마라. 모두 백만 달러로.</div>
+</div></div>
+
+<div class="item"><div class="tag">검증</div><div>
+<div class="t">화면 합계를 엑셀 아래 합계와 맞춘다</div>
+<ul>
+<li>원본 엑셀에서 한 달 치 수출액 칸을 마우스로 끌어 고르면 화면 맨 아래에 <span class="num">합계</span>가 뜹니다</li>
+<li>그 값이 지표 화면의 같은 달 숫자와 같은지 봅니다. 단위(천 달러·백만 달러)부터 맞추기</li>
+<li>참고: 8월 바이오헬스 수출 14.1억 달러(22.3% 증가, 산업통상부). 3004·3002 합과는 범위가 달라 같지 않은 게 정상<br><span class="arr">→</span> 다르면 "8월 합계가 엑셀과 다르다. 어느 칸을 썼는지 보여줘"</li>
+</ul>
+<div class="src"><a href="https://m.korea.kr/briefing/pressReleaseView.do?newsId=156776348">정책브리핑, 2026년 8월 수출입동향</a></div>
+</div></div>
+
+<div class="item"><div class="tag">결과물</div><div>
+<div class="t">화면 한 장의 틀은 이렇게</div>
+<div class="tblwrap"><table class="tbl wide">
+<tr><th style="width:16%">자리</th><th style="width:34%">무엇</th><th>아래 작은 글씨</th></tr>
+<tr><td>맨 위 숫자 3개</td><td>최근 달 수출액 / 전년 같은 달 대비 / 올해 누적</td><td>관세청 확정치, 기준 월, 백만 달러</td></tr>
+<tr><td>가운데 차트 2개</td><td>월별 추이 막대, 상위 5개 나라 막대</td><td>내려받은 날, 품목 번호</td></tr>
+<tr><td>아래 차트 1개</td><td>3004와 3002 비교 선</td><td>원료의약품 제외 표시</td></tr>
+<tr><td>참고 칸</td><td>바이오헬스 잠정치, 연간 추산</td><td>"잠정", 2차 출처면 "확인 필요"</td></tr>
+</table></div>
+<ul><li>연간 추산 예: 보건산업진흥원 2026년 바이오헬스 수출 337억 달러(보도 기준, 2차 출처, 원문 확인 필요)</li></ul>
+<div class="src"><a href="https://dailypharm.com/user/news/345566">데일리팜, 올해 바이오헬스 수출 337억 달러 전망(2차 출처)</a></div>
+</div></div>
+</section>
+
+<!-- 3 프롬프트 -->
+<section class="s2">
+<div class="sh"><div class="n">3</div><h2>고수의 프롬프트</h2><small>Anthropic·OpenAI 공식 안내에서</small></div>
+
+<div class="item"><div class="tag">프롬프트 1</div><div>
+<div class="t"><span class="tool tl-code">Claude Code</span>다 만들었다고 하기 전에 스스로 확인시킨다</div>
+<div class="prompt tl-code"><button class="copy">복사</button>화면을 다 만들었다고 말하기 전에 스스로 확인해줘. 1) 화면의 월별 숫자가 엑셀 합계와 모두 같은지 2) 빈 달이 0으로 바뀌지 않았는지 3) 단위가 모든 차트에서 같은지. 확인 결과를 표로 보여 주고, 틀린 게 있으면 고친 뒤 다시 확인해줘.</div>
+<div class="why"><div class="wh">잘 먹히는 이유</div><ul>
+<li>가이드: Claude에게 돌려 볼 확인 거리를 주라고 합니다</li>
+<li>확인 항목이 정해져 있어 "다 됐다"는 말만 믿지 않아도 됩니다</li>
+<li>빈 달을 0으로 채우는 흔한 실수를 미리 막습니다</li>
+</ul></div>
+<div class="src"><a href="https://code.claude.com/docs/en/best-practices">Claude Code Best practices, Give Claude a check to run</a></div>
+</div></div>
+
+<div class="item"><div class="tag">업무 변형</div><div>
+<div class="t"><span class="tool tl-code">Claude Code</span>뭘 원하는지 모르겠으면 인터뷰를 시킨다</div>
+<div class="prompt tl-code"><button class="copy">복사</button>경영진이 매달 보는 의약품 수출 지표 화면을 만들고 싶은데 무엇을 넣을지 아직 정하지 못했어. 나에게 한 번에 하나씩 질문해서, 화면 구성을 정할 수 있을 만큼 알게 되면 한 장짜리 화면 계획서로 정리해줘. 코드는 아직 만들지 마.</div>
+<div class="why"><div class="wh">잘 먹히는 이유</div><ul>
+<li>가이드의 "먼저 인터뷰하게 하라"를 전략기획 업무로 옮겼습니다</li>
+<li>한 번에 하나씩 물으면 답하기 쉬워 빠지는 게 줄어듭니다</li>
+<li>계획서가 남아 다음 달에도, 팀원에게도 그대로 씁니다</li>
+</ul></div>
+<div class="src"><a href="https://code.claude.com/docs/en/best-practices">Claude Code Best practices, Brainstorm with Claude first</a></div>
+</div></div>
+
+<div class="item"><div class="tag">활용법</div><div>
+<div class="t"><span class="tool tl-chatgpt">ChatGPT</span>ChatGPT는 엑셀로 대시보드를 만들어 Sites로</div>
+<ul>
+<li>OpenAI 안내: 엑셀을 대화에 붙이고 Data 플러그인으로 대시보드를 만든 뒤 Sites로 공유</li>
+<li>안내 요령: 데이터 일부를 주고 행과 열이 무슨 뜻인지 먼저 설명하기<br><span class="arr">→</span> 오늘 2번 섹션 프롬프트의 "표의 열"이 바로 그 설명입니다</li>
+</ul>
+<div class="src"><a href="https://developers.openai.com/codex/use-cases/analyze-data-export">OpenAI, Build a dashboard that stays up to date</a> · <a href="https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites">Creating and using ChatGPT Sites</a></div>
+</div></div>
+</section>
+
+<!-- 4 스킬·커넥터 -->
+<section class="s3">
+<div class="sh"><div class="n">4</div><h2>Skills · 커넥터</h2><small>화면 규칙은 스킬로, 갱신은 예약 작업으로</small></div>
+
+<div class="item"><div class="tag">스킬</div><div>
+<div class="t"><span class="tool tl-code">Claude Code</span>"지표 화면 규칙" 스킬을 말로 만든다</div>
+<ul>
+<li>Code 탭은 Claude 계정에 켜 둔 스킬도 불러 씁니다. 7회차 "보고용 차트 규칙"과 함께</li>
+<li>입력칸에서 빗금(/)을 누르거나 + → Slash commands로 골라 부릅니다<br><span class="arr">→</span> 스킬의 설명서 파일은 Claude가 씁니다. 직접 쓸 필요 없음</li>
+</ul>
+<div class="prompt tl-code"><button class="copy">복사</button>오늘 만든 화면의 규칙을 "지표 화면 규칙" 스킬로 만들어줘.
+하는 일: 통계 엑셀로 지표 화면을 만들 때 항상 1) 맨 위 숫자 세 개 2) 단위와 기준 월 표시 3) 확정치와 잠정치 칸 구분 4) 빈 달은 비워 두기 5) 다 만든 뒤 엑셀 합계와 대조표 보여 주기.
+언제 쓰나: 내가 "지표 화면", "대시보드"라고 할 때.
+만들기 전에 필요한 것을 먼저 물어봐줘.</div>
+<div class="src"><a href="https://code.claude.com/docs/en/desktop">Use Claude Code Desktop, Skills</a></div>
+</div></div>
+
+<div class="item"><div class="tag">예약 작업</div><div>
+<div class="t"><span class="tool tl-code">Claude Code</span>매월 16일, 새 엑셀이 있으면 화면을 다시</div>
+<ul>
+<li>Code 탭 왼쪽 <span class="num">Scheduled</span>(예약 작업) → New task → Advanced settings에서 Only on this computer 켜기 → 폴더 고르기</li>
+<li>주의: 앱이 켜져 있고 컴퓨터가 깨어 있을 때만 돕니다. 놓치면 다음에 켤 때 한 번만 따라잡습니다</li>
+</ul>
+<div class="prompt tl-code"><button class="copy">복사</button>이 폴더에 지난번보다 새로운 관세청 엑셀이 있는지 확인해줘. 없으면 "새 파일 없음"이라고만 남기고 끝내. 있으면 "지표 화면 규칙" 스킬대로 화면을 다시 만들고, 엑셀 합계와 대조표를 만들고, 지난달과 비교해 크게 바뀐 숫자 세 개를 한 줄씩 적어줘.</div>
+<div class="note">처음 만든 뒤 Run now(지금 실행)로 한 번 돌려 허락 창에 답해 두면 다음부터 멈추지 않습니다.</div>
+<div class="src"><a href="https://code.claude.com/docs/en/desktop-scheduled-tasks">Schedule recurring tasks in Claude Code Desktop</a></div>
+</div></div>
+
+<div class="item"><div class="tag">비교</div><div>
+<div class="t">세 도구에서 말로 지표 화면 만들기</div>
+<div class="tblwrap"><table class="tbl wide">
+<tr><th style="width:15%">도구</th><th style="width:22%">기능 이름</th><th style="width:31%">어디서</th><th>되는 요금제와 조건</th></tr>
+<tr class="tl-code"><td><span class="tool tl-code">Claude Code</span></td><td>Claude Code(데스크톱 앱 Code 탭)</td><td>데스크톱 앱 → Code → 폴더 고르기</td><td>Pro·Max·Ultra. Team·Enterprise는 회사 계정 설정에 따름</td></tr>
+<tr class="tl-chatgpt"><td><span class="tool tl-chatgpt">ChatGPT</span></td><td>Sites(공개 베타)</td><td>대화에 엑셀 붙이기 → 대시보드 만들기 → Sites로 공유</td><td>Plus·Pro·Business·Enterprise. Free·Go 안 됨. 유럽·영국 제외, 회사는 관리자 설정</td></tr>
+<tr class="tl-copilot"><td><span class="tool tl-copilot">Copilot</span></td><td>App Builder(종료 예정)</td><td>새로 만들기는 Copilot Cowork와 Copilot Studio로 옮겨 감</td><td>Frontier 프로그램 필요. 엑셀은 참고 자료일 뿐 실시간 연결 아님</td></tr>
+</table></div>
+<div class="src"><a href="https://code.claude.com/docs/en/desktop">Claude Code Desktop</a> · <a href="https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites">ChatGPT Sites</a> · <a href="https://learn.microsoft.com/en-us/copilot/manage/faq-app-builder">FAQ for App Builder</a> · <a href="https://support.microsoft.com/en-us/microsoft-365-copilot/build-apps-with-microsoft-365-copilot-frontier">Build apps with Microsoft Copilot</a></div>
+</div></div>
+</section>
+
+<!-- 5 실습 -->
+<section class="s4">
+<div class="sh"><div class="n">5</div><h2>실습</h2><small>내 첫 "의약품 수출 지표 화면" 만들기</small></div>
+
+<div class="item"><div class="tag">5분</div><div>
+<div class="t"><span class="tool tl-code">Claude Code</span>폴더를 열고 계획만 받기</div>
+<div class="prompt tl-code"><button class="copy">복사</button>(Code 탭에서 "수출 지표 화면" 폴더를 고르고 Plan 모드로 바꾼 뒤)
+이 폴더에 무엇이 있는지 한국어로 세 줄로 알려주고, 이 엑셀로 지표 화면을 만든다면 어떤 순서로 할지 다섯 줄 이내로 계획만 보여줘. 아무것도 바꾸지 마.</div>
+<ul><li><span class="arr">→</span> 완료 기준: 폴더 안 엑셀 이름과 계획 다섯 줄을 받았고 파일은 그대로다</li></ul>
+</div></div>
+
+<div class="item"><div class="tag">15분</div><div>
+<div class="t"><span class="tool tl-code">Claude Code</span>화면을 띄우고 한 달 합계 맞춰 보기</div>
+<div class="prompt tl-code"><button class="copy">복사</button>(1번 섹션 2단계 프롬프트로 화면을 만든 뒤)
+화면을 미리 보기 창에 띄워줘. 그리고 가장 최근 달의 3004 수출액이 원본 엑셀의 어느 시트 어느 줄에서 왔는지 알려줘. 내가 엑셀에서 직접 합계를 확인할게.</div>
+<ul><li><span class="arr">→</span> 완료 기준: 화면이 떴고, 최근 달 숫자 하나를 엑셀 아래 합계로 직접 맞춰 봤다</li></ul>
+</div></div>
+</section>
+
+<!-- 6 새 소식 -->
+<section class="s5">
+<div class="sh"><div class="n">6</div><h2>새 소식</h2><small>지난 영업일(12/31) 이후, 세 도구 모두 확인</small></div>
+
+<div class="item tl-claude"><div class="tag tl-claude">Claude</div><div>
+<div class="t">새 발표 없음(최신 12/22)</div>
+<ul>
+<li>12/22: 프로젝트끼리 메시지를 주고받는 기능(베타, Pro·Max·Ultra)</li>
+</ul>
+<div><span class="arr">→</span> <span class="use m">쓸모 보통</span> 리서치 프로젝트 결과를 보고서 프로젝트로 넘길 때</div>
+<div class="src"><a href="https://claude.com/changelog">Claude 변경 로그</a></div>
+</div></div>
+
+<div class="item tl-chatgpt"><div class="tag tl-chatgpt">ChatGPT</div><div>
+<div class="t">새 발표 없음, 예고 1건(1/5 적용)</div>
+<ul>
+<li>1월 5일: Legacy 모델을 종료하고 모델 선택 설정을 없앰. 쓰던 사람은 새 모델로 자동 전환</li>
+</ul>
+<div><span class="arr">→</span> <span class="use l">쓸모 낮음</span> Legacy를 고정해 쓰던 경우만 답변 말투 변화를 확인</div>
+<div class="src">OpenAI 공식 도움말 검색 결과로 확인 · <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></div>
+</div></div>
+
+<div class="item tl-copilot"><div class="tag tl-copilot">Copilot</div><div>
+<div class="t">새 발표 없음(최신 12/15)</div>
+<ul>
+<li>App Builder 종료 안내: 앱은 Copilot Cowork로 옮겨 계속 편집</li>
+</ul>
+<div><span class="arr">→</span> <span class="use m">쓸모 보통</span> 회사가 Copilot으로 사내 화면을 만들 계획이면 Cowork 쪽을 확인</div>
+<div class="src">Microsoft 공식 문서 검색 결과로 확인 · <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes">Copilot 릴리스 노트</a> · <a href="https://learn.microsoft.com/en-us/copilot/manage/faq-app-builder">FAQ for App Builder</a></div>
+</div></div>
+</section>
+
+<!-- 7 마무리 -->
+<section class="s6">
+<div class="sh"><div class="n">7</div><h2>마무리</h2></div>
+<div class="insight"><div class="link">오늘 정리<em>9회차</em></div><div>
+<ol>
+<li>Code 탭에서 폴더를 고르고 Plan으로 계획을 받은 뒤, 말로만 지표 화면을 만듭니다</li>
+<li>화면 지표는 네 개, 숫자는 관세청 확정치, 화면 합계는 엑셀 아래 합계와 맞춥니다</li>
+<li>화면 규칙은 스킬로, 매달 갱신은 Scheduled 예약 작업으로 굳힙니다</li>
+</ol>
+<div class="next"><b>다음 회차</b> 2주 복습과 팀 공유용 스킬 정리: 지금까지 만든 스킬·지침·예약 작업을 한 장 목록으로, 팀원에게 넘기는 법</div>
+<div class="prog"><span>로드맵 <b>9</b> / 10회</span><span>업무용 세팅 시리즈</span></div>
+</div></div>
+</section>
+
+<div class="ft">출처
+<ol>
+<li><a href="https://code.claude.com/docs/en/desktop">Claude Code, Use Claude Code Desktop</a> · <a href="https://code.claude.com/docs/en/desktop-scheduled-tasks">Schedule recurring tasks in Desktop</a> · <a href="https://code.claude.com/docs/en/best-practices">Best practices</a> · <a href="https://support.claude.com/en/articles/11145838-using-claude-code-with-your-pro-or-max-plan">Claude Code와 요금제</a> · <a href="https://claude.com/changelog">Claude 변경 로그</a></li>
+<li><a href="https://developers.openai.com/codex/use-cases/analyze-data-export">OpenAI, Build a dashboard that stays up to date</a> · <a href="https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites">ChatGPT Sites</a> · <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes</a></li>
+<li><a href="https://learn.microsoft.com/en-us/copilot/manage/faq-app-builder">Microsoft, FAQ for App Builder</a> · <a href="https://support.microsoft.com/en-us/microsoft-365-copilot/build-apps-with-microsoft-365-copilot-frontier">Build apps with Microsoft Copilot</a> · <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes">Copilot 릴리스 노트</a></li>
+<li><a href="https://www.index.go.kr/unify/idx-info.do?idxCd=2455">지표누리, 관세청 무역통계 갱신 기준</a> · <a href="https://stat.kita.net/stat/kts/pum/ItemImpExpList.screen">K-stat</a> · <a href="https://m.korea.kr/briefing/pressReleaseView.do?newsId=156776348">정책브리핑, 2026년 8월 수출입동향</a> · <a href="https://khidi.or.kr/board/view?linkId=48938589&amp;menuId=MENU00100">보건산업진흥원 보도자료</a> · <a href="https://dailypharm.com/user/news/345566">데일리팜(2차 출처)</a></li>
+</ol>
+</div>
+
+</div>
+<script>
+document.querySelectorAll('.prompt .copy').forEach(function(b){b.addEventListener('click',function(){var t=b.parentNode.cloneNode(true);t.querySelector('.copy').remove();navigator.clipboard.writeText(t.textContent.trim()).then(function(){b.textContent='복사됨';b.classList.add('done');setTimeout(function(){b.textContent='복사';b.classList.remove('done')},1500)})})});
+</script>
+</body>
+</html>
